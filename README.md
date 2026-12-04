@@ -148,6 +148,10 @@ Take what fits. Skip the rest.
 
 None of these games is released yet. The recipe is how we work, not a promise that it sells. We will share real numbers here when we have them.
 
+## Licence
+
+The recipe is free to use under [CC BY 4.0](LICENSE). Copy it, change it, use it in your own games, even commercial ones. Just mention Hyperscrap with a link back here.
+
 ## Say hi
 
 - Website: [hyperscrap.com](https://hyperscrap.com/)
