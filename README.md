@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <b>Works with Claude.</b> Add one file to your project and ask Claude to check your game against it.
+</p>
+
+<p align="center">
   <a href="RECIPE.md"><b>Read the recipe</b></a> ·
   <a href="https://hyperscrap.com/">See the games</a> ·
   <a href="https://x.com/hyperscrap">Follow on X</a>
@@ -106,15 +110,31 @@ If you read nothing else, read these. They decide if a game is fun, in this orde
 
 Then the last test: would we want to play it with our friends tonight?
 
-## How to use it
+## Use it with Claude
 
-**With an AI coding agent** (Claude Code, Cursor, Codex and others):
+It is one file. There is nothing to install.
 
-1. Put [`RECIPE.md`](RECIPE.md) in your game's repo.
-2. Ask the agent to score your game against it: yes, no, or unknown for each point, with proof for every yes.
-3. Fix the first three "no" points. Then score again.
+1. Copy [`RECIPE.md`](RECIPE.md) into your game's folder.
+2. Open the folder in [Claude Code](https://claude.com/claude-code).
+3. Paste this:
 
-**By hand:** read "The first twelve", then the part that fits what you are building this week.
+```text
+Read RECIPE.md. Score this game against every point: yes, no or unknown.
+A yes needs proof: a picture, a clip or a measurement.
+Then fix the first three "no" points and score again.
+```
+
+That is the whole setup. Claude now builds your game against the same checks we use.
+
+Want it on every time? Add one line to your `CLAUDE.md`:
+
+```text
+Before you say a feature is done, check it against RECIPE.md and show the proof.
+```
+
+It is plain text, so it works the same way in Cursor, Codex and other coding agents.
+
+**No AI?** Read "The first twelve" above, then the part that fits what you are building this week.
 
 ## Is it only for co-op games?
 
