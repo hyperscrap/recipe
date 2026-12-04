@@ -5,25 +5,51 @@
 <h1 align="center">The Hyperscrap Recipe</h1>
 
 <p align="center">
-  <b>An open game development recipe: 476 checks for making a game people want to buy.</b><br>
-  Every check has a test. Use it for indie games, AA games, or any project you want to be really good.
+  <b>476 game design checks, each with a test. Give it to Claude and it tells you what to fix next.</b><br>
+  A free, open game development recipe for indie games, AA games, and any project you want to be really good.
 </p>
 
 <p align="center">
-  <b>Works with Claude.</b> Add one file to your project and ask Claude to check your game against it.
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f" alt="Licence CC BY 4.0"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/works%20with-Claude%20Code-d97757" alt="Works with Claude Code"></a>
+  <a href="https://hyperscrap.com/"><img src="https://img.shields.io/badge/made%20by-hyperscrap.com-ff6a00" alt="Made by hyperscrap.com"></a>
+  <a href="https://github.com/hyperscrap/recipe/stargazers"><img src="https://img.shields.io/github/stars/hyperscrap/recipe?style=flat&color=yellow" alt="GitHub stars"></a>
 </p>
 
 <p align="center">
-  <a href="RECIPE.md"><b>Read the recipe</b></a> ·
-  <a href="https://hyperscrap.com/">See the games</a> ·
-  <a href="https://x.com/hyperscrap">Follow on X</a>
+  <a href="#quick-start"><b>Quick start</b></a> ·
+  <a href="RECIPE.md">Read the recipe</a> ·
+  <a href="#what-we-have-built-with-it">Our games</a> ·
+  <a href="https://hyperscrap.com/">hyperscrap.com</a> ·
+  <a href="https://x.com/hyperscrap">X</a>
 </p>
+
+---
+
+## Quick start
+
+**Paste this into Claude** (Claude Code, claude.ai, or any AI coding agent), inside your game's project:
+
+```text
+Read https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md and score my game against it. Then fix the three most important gaps.
+```
+
+That is it. Nothing to install.
+
+**Want it always on in Claude Code?** Install it as a plugin:
+
+```text
+/plugin marketplace add hyperscrap/recipe
+/plugin install game-recipe@hyperscrap
+```
+
+Then just say *"use the game recipe on my game"*. Claude scores each point yes, no or unknown, asks for proof, and fixes the first three gaps.
 
 ---
 
 Hi, I'm Hugo. I run [Hyperscrap](https://hyperscrap.com/), a small game studio in Malmö, Sweden.
 
-We make co-op games for one to four friends. We build them with AI coding agents, and one written recipe that every game has to pass.
+We make co-op games for one to four friends. We build them with Claude, and one written recipe that every game has to pass.
 
 This is that recipe. All of it. It is free.
 
@@ -110,29 +136,15 @@ If you read nothing else, read these. They decide if a game is fun, in this orde
 
 Then the last test: would we want to play it with our friends tonight?
 
-## Use it with Claude
+## Other ways to use it
 
-It is one file. There is nothing to install.
-
-1. Copy [`RECIPE.md`](RECIPE.md) into your game's folder.
-2. Open the folder in [Claude Code](https://claude.com/claude-code).
-3. Paste this:
+**Always check before "done".** Add one line to your project's `CLAUDE.md` or `AGENTS.md`:
 
 ```text
-Read RECIPE.md. Score this game against every point: yes, no or unknown.
-A yes needs proof: a picture, a clip or a measurement.
-Then fix the first three "no" points and score again.
+Before you say a feature is done, check it against https://github.com/hyperscrap/recipe and show the proof.
 ```
 
-That is the whole setup. Claude now builds your game against the same checks we use.
-
-Want it on every time? Add one line to your `CLAUDE.md`:
-
-```text
-Before you say a feature is done, check it against RECIPE.md and show the proof.
-```
-
-It is plain text, so it works the same way in Cursor, Codex and other coding agents.
+**Copy the file.** Put [`RECIPE.md`](RECIPE.md) in your repo. It is plain text, so it works the same in Cursor, Codex and other agents.
 
 **No AI?** Read "The first twelve" above, then the part that fits what you are building this week.
 
@@ -148,9 +160,25 @@ Take what fits. Skip the rest.
 
 None of these games is released yet. The recipe is how we work, not a promise that it sells. We will share real numbers here when we have them.
 
+## Made a game with it?
+
+Add this badge to your README. It links back here, so other developers can find the recipe too.
+
+[![Made with the Hyperscrap Recipe](https://img.shields.io/badge/made%20with-the%20Hyperscrap%20Recipe-ff6a00)](https://github.com/hyperscrap/recipe)
+
+```markdown
+[![Made with the Hyperscrap Recipe](https://img.shields.io/badge/made%20with-the%20Hyperscrap%20Recipe-ff6a00)](https://github.com/hyperscrap/recipe)
+```
+
+Then tell us on [X](https://x.com/hyperscrap). We would love to play it.
+
+## Help make it better
+
+Found a point that is wrong, or one we missed? Open an issue or a pull request. Translations are very welcome.
+
 ## Licence
 
-The recipe is free to use under [CC BY 4.0](LICENSE). Copy it, change it, use it in your own games, even commercial ones. Just mention Hyperscrap with a link back here.
+The recipe is free to use under [CC BY 4.0](LICENSE). Copy it, change it, use it in your own games, even commercial ones. Just say it is from the Hyperscrap Recipe, with a link back here.
 
 ## Say hi
 
@@ -158,8 +186,6 @@ The recipe is free to use under [CC BY 4.0](LICENSE). Copy it, change it, use it
 - X: [@hyperscrap](https://x.com/hyperscrap)
 - Steam: [Hyperscrap group](https://steamcommunity.com/groups/hyperscrap)
 - Mail: hi@hyperscrap.com
-
-Found a point that is wrong, or one we missed? Open an issue. We read all of them.
 
 Thank you for reading.
 

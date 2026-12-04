@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "hyperscrap",
+  "description": "Game development tools from Hyperscrap, a small game studio in Malmö, Sweden.",
+  "owner": {
+    "name": "Hyperscrap",
+    "url": "https://hyperscrap.com"
+  },
+  "plugins": [
+    {
+      "name": "game-recipe",
+      "description": "The Hyperscrap Recipe: 476 game design checks, each with a test. Claude scores your game, finds the three most important gaps and fixes them.",
+      "source": "./",
+      "category": "development",
+      "homepage": "https://github.com/hyperscrap/recipe"
+    }
+  ]
+}

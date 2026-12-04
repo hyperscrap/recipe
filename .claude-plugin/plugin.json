@@ -1,0 +1,13 @@
+{
+  "name": "game-recipe",
+  "description": "The Hyperscrap Recipe: 476 game design checks, each with a test. Claude scores your game, finds the three most important gaps and fixes them.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hyperscrap",
+    "url": "https://hyperscrap.com"
+  },
+  "homepage": "https://github.com/hyperscrap/recipe",
+  "repository": "https://github.com/hyperscrap/recipe",
+  "license": "CC-BY-4.0",
+  "keywords": ["game-development", "gamedev", "game-design", "indie-games", "checklist"]
+}
