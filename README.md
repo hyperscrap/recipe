@@ -13,7 +13,6 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f" alt="Licence CC BY 4.0"></a>
   <a href="#quick-start"><img src="https://img.shields.io/badge/works%20with-Claude%20Code-d97757" alt="Works with Claude Code"></a>
   <a href="https://hyperscrap.com/"><img src="https://img.shields.io/badge/made%20by-hyperscrap.com-ff6a00" alt="Made by hyperscrap.com"></a>
-  <a href="https://github.com/hyperscrap/recipe/stargazers"><img src="https://img.shields.io/github/stars/hyperscrap/recipe?style=flat&color=yellow" alt="GitHub stars"></a>
 </p>
 
 <p align="center">
@@ -31,7 +30,7 @@
 **Paste this into Claude** (Claude Code, claude.ai, or any AI coding agent), inside your game's project:
 
 ```text
-Read https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md and score my game against it. Then fix the three most important gaps.
+Use the Hyperscrap Recipe to score my game: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md Mark each point yes, no or unknown, and only say yes with proof. Then fix the three most important gaps.
 ```
 
 That is it. Nothing to install.

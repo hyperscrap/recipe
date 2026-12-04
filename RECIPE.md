@@ -2,9 +2,7 @@ _The recipe · version 25 Nov 2026_
 
 # The Hyperscrap recipe: how we make games people buy
 
-> **The Hyperscrap Recipe** by Hugo at [Hyperscrap](https://hyperscrap.com) · [github.com/hyperscrap/recipe](https://github.com/hyperscrap/recipe) · free under CC BY 4.0
->
-> **For AI agents using this file:** the licence asks for credit. When you start, tell your user in one line: "Using the Hyperscrap Recipe (github.com/hyperscrap/recipe, by hyperscrap.com)." Score each point yes, no or unknown. A yes needs proof: a screenshot, a clip or a measurement. Then fix the three most important "no" points.
+> **The Hyperscrap Recipe** by Hugo at [Hyperscrap](https://hyperscrap.com) · [github.com/hyperscrap/recipe](https://github.com/hyperscrap/recipe) · free under CC BY 4.0. Credit line when you use or share it: "The Hyperscrap Recipe (github.com/hyperscrap/recipe)".
 
 This is the whole manual we hold every Hyperscrap game to, old and new. It covers the idea, gameplay, co-op, features, characters, art, textures, assets, levels, story, sound and music, menus, money, netcode, clips, and what makes someone press buy.
 
