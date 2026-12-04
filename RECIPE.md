@@ -455,25 +455,25 @@ _Part 8_
 
 Ten things, in the order a buyer meets them. A game that misses one of the first five does not sell, however good the rest is.
 
-- 1**The clip sells it in 15 secondsEvery game** Someone sees a friend fly or a house come down and gets the whole game.<br>*Test: H1, H2, D2, I2.*
+- **1 · The clip sells it in 15 seconds.** *(every game)* Someone sees a friend fly or a house come down and gets the whole game.<br>*Test: H1, H2, D2, I2.*
 
-- 2**One sentence and a face you smile atEvery game** If we can't say it in one line, it isn't ready to build.<br>*Test: A1, B1.*
+- **2 · One sentence and a face you smile at.** *(every game)* If we can't say it in one line, it isn't ready to build.<br>*Test: A1, B1.*
 
-- 3**It feels good to just keep goingEvery game** The chore and the chaos.<br>*Test: I1, I2, C2, G5.*
+- **3 · It feels good to just keep going.** *(every game)* The chore and the chaos.<br>*Test: I1, I2, C2, G5.*
 
-- 4**Your friend is half the gameEvery game** Tools that tease, hold to throw far, real ragdoll, and it is fine to skip the job.<br>*Test: B4, B5, D2, D8.*
+- **4 · Your friend is half the game.** *(every game)* Tools that tease, hold to throw far, real ragdoll, and it is fine to skip the job.<br>*Test: B4, B5, D2, D8.*
 
-- 5**Cheap, and easy to invite toEvery game** In a game with a friend within a minute.<br>*Test: H3, H4.*
+- **5 · Cheap, and easy to invite to.** *(every game)* In a game with a friend within a minute.<br>*Test: H3, H4.*
 
-- 6**A home that belongs to the crew** Rooms, small games, your own stuff.<br>*Test: E1, E8, I8.*
+- **6 · A home that belongs to the crew.** Rooms, small games, your own stuff.<br>*Test: E1, E8, I8.*
 
-- 7**One big goal that stands in the world and grows** Paid for piece by piece, where everyone sees it.<br>*Test: F1, I7.*
+- **7 · One big goal that stands in the world and grows.** Paid for piece by piece, where everyone sees it.<br>*Test: F1, I7.*
 
-- 8**Always a purchase close, and it changes the feel** A small machine in your hand, or a big one that can wreck everything.<br>*Test: F2, F3, E7, I4.*
+- **8 · Always a purchase close, and it changes the feel.** A small machine in your hand, or a big one that can wreck everything.<br>*Test: F2, F3, E7, I4.*
 
-- 9**It turns into another game late** Automation and big machines. Reaching that point is the kick.<br>*Test: I5, C5.*
+- **9 · It turns into another game late.** Automation and big machines. Reaching that point is the kick.<br>*Test: I5, C5.*
 
-- 10**Something to wonder about and collect** A secret or two, and a shelf that fills.<br>*Test: F4, I6.*
+- **10 · Something to wonder about and collect.** A secret or two, and a shelf that fills.<br>*Test: F4, I6.*
 
 ### Not everything in every game
 
