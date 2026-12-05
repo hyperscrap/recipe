@@ -669,6 +669,8 @@ One style per game. Warm, soft, round and bright. Low poly is allowed, never ugl
 
 - **AR28 · Treasure has its own colour.** What you look for is the only thing in that colour, and it glows a little, so it pops out of a dark wall.<br>*Test: someone new finds the treasure in a still within two seconds.*
 
+- **AR29 · A lamp on F from the first second.** In any game with a dark place, F turns a lamp on and off. Nothing to buy, no battery, no slot, and it never takes the tool out of your hand. It sits a little to the side of the eye so it casts real shadows, and friends see a faint beam where you look.<br>*Test: a new player in a dark place presses F and sees; the tool is still in the hand.*
+
 ## Textures and surfaces
 _Part 13_
 
