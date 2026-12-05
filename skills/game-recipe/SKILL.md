@@ -1,6 +1,6 @@
 ---
 name: game-recipe
-description: Score and improve a video game against the Hyperscrap Recipe, 476 game design checks that each come with a test. Use when designing, building, reviewing or playtesting a game (indie, AA, co-op, Unity, Godot, Unreal or web), when the user asks if their game is fun, ready or good enough, what to fix next, or mentions the Hyperscrap recipe.
+description: Score and improve a video game against the Hyperscrap Recipe, 482 game design checks that each come with a test. Use when designing, building, reviewing or playtesting a game (indie, AA, co-op, Unity, Godot, Unreal or web), when the user asks if their game is fun, ready or good enough, what to fix next, or mentions the Hyperscrap recipe.
 ---
 
 # The Hyperscrap Recipe

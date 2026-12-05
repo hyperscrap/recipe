@@ -1,4 +1,4 @@
-_The recipe · version 25 Nov 2026_
+_The recipe · version 5 Dec 2026_
 
 # The Hyperscrap recipe: how we make games people buy
 
@@ -665,6 +665,10 @@ One style per game. Warm, soft, round and bright. Low poly is allowed, never ugl
 
 - **AR26 · Sell the scale.** A wide picture where the player is 2 % of its height.<br>A landmark far away at the start becomes a place you walk into later.
 
+- **AR27 · Players light the dark.** Lamps you carry or set down glow in one or two colours and light the wall around them. The dark is a job, not a mood.<br>*Test: three lamps set down change what you can see in a dark place.*
+
+- **AR28 · Treasure has its own colour.** What you look for is the only thing in that colour, and it glows a little, so it pops out of a dark wall.<br>*Test: someone new finds the treasure in a still within two seconds.*
+
 ## Textures and surfaces
 _Part 13_
 
@@ -678,7 +682,7 @@ Colour and shape do the work. Texture only adds life up close.
 
 - **TX4 · The same sharpness everywhere.** One number of pixels per metre for the whole game. Start value: 256 per metre. A blurry wall next to a sharp crate is a fault.<br>*Test: a still with a big and a small thing side by side; equally sharp.*
 
-- **TX5 · Three kinds of detail, no more.** A soft shadow in the corners. A soft fade to darker near the ground. A lighter line along the edges. Never grain.<br>*Test: name the three on any object.*
+- **TX5 · Three kinds of detail, plus soft grain on big ground.** A soft shadow in the corners. A soft fade to darker near the ground. A lighter line along the edges. Big surfaces you walk on or dig in also get one soft grain: sand specks, rock pores, plank lines. Low in contrast, big in scale. Small parts stay clean.<br>*Test: from two metres the ground looks like a material; shrunk to 320 px it still reads by colour alone.*
 
 - **TX6 · Wear shows use.** Scuffs where hands and feet go: handles, steps, corners. Wear is lighter than the paint, never brown fog over everything.<br>*Test: you can see which door is used most.*
 
@@ -697,6 +701,8 @@ Colour and shape do the work. Texture only adds life up close.
 - **TX13 · Text on a surface follows the sign rule.** A shop name or a price tag. Nothing that explains.
 
 - **TX14 · It works in grey.** Take the colour away and the main thing still stands out from the background.<br>*Test: a grey version of a still; the goal is still the clearest thing.*
+
+- **TX15 · Holes are soft and deep.** Anything dug, carved or broken has a rounded lip and a dark inside, so a hole reads in one look from above.<br>*Test: in a top-down still you can count the holes.*
 
 ## Assets
 _Part 14_
@@ -728,6 +734,8 @@ Models are few, round and chunky, and built from the same handful of shapes in e
 - **AS12 · Nothing looks unfinished.** No grey boxes. No placeholder look. Nothing that pops in as you move.<br>*Test: every still: does anything look unfinished? Fix the worst first.*
 
 - **AS13 · Nothing hangs in the air.** No floating parts. No tool or hand left in an outside camera shot.
+
+- **AS14 · The tool in your hand is the best-made thing in the game.** It is on screen all the time, so it gets the most parts: vents, a rubber grip, screws, paint worn at the edges.<br>*Test: a still of only the tool holds up at full size.*
 
 ## World and level design
 _Part 15_
@@ -773,6 +781,8 @@ _Part 15_
 - **W16 · More physics.** Seesaws, rope bridges, loose crates, swinging sacks.
 
 - **W17 · Bodies and things share one world.** Slack bodies and loose things collide with each other, so a suitcase can knock a person over. A thrown or hit part knocks down a worker it meets for 3 seconds after the throw.
+
+- **W18 · The shop is the most dressed place.** Around the place you buy: a hut with a funny sign, bunting, props that say who runs it, and a shopkeeper with a pose. Where you work stays clear.<br>*Test: a still of the shop tells a story without a word.*
 
 - **W18 · One value moves everything.** A water level, a tilt, the time of day. Everything loose follows at once.
 
@@ -1146,6 +1156,8 @@ When something has to be a menu, it follows this layout.
 - **U23 · Playing within 60 seconds.** No long intros and no walls of text.
 
 - **U24 · The game takes the player by the hand.** Every moment of the first run has a clear next step, shown in the world or on the one goal line. Never a wall of text. The game points, the player does, the game answers at once.<br>*Test: a new player always knows the next step.*
+
+- **U25 · Numbers live on the tool.** A meter, a small screen or a radar on the thing in your hand shows what a HUD would show.<br>*Test: during a job the HUD shows names and money, nothing else.*
 
 - **U25 · Fix where new players stand still.** Find the places in the first ten minutes where a new player stops, and fix those first.
 

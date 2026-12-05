@@ -5,7 +5,7 @@
 <h1 align="center">The Hyperscrap Recipe</h1>
 
 <p align="center">
-  <b>476 game design checks, each with a test. Give it to Claude and it tells you what to fix next.</b><br>
+  <b>482 game design checks, each with a test. Give it to Claude and it tells you what to fix next.</b><br>
   A free, open game development recipe for indie games, AA games, and any project you want to be really good.
 </p>
 
