@@ -1157,7 +1157,7 @@ When something has to be a menu, it follows this layout.
 
 - **U24 · The game takes the player by the hand.** Every moment of the first run has a clear next step, shown in the world or on the one goal line. Never a wall of text. The game points, the player does, the game answers at once.<br>*Test: a new player always knows the next step.*
 
-- **U25 · Numbers live on the tool.** A meter, a small screen or a radar on the thing in your hand shows what a HUD would show.<br>*Test: during a job the HUD shows names and money, nothing else.*
+- **U25 · One number lives on the tool.** Keep the HUD small and clear, in the corners. Where it fits, the number that belongs to the tool sits on the tool too: a meter, a small screen, a dive watch.<br>*Test: during a job the HUD shows at most four things, and the tool shows its own number.*
 
 - **U25 · Fix where new players stand still.** Find the places in the first ten minutes where a new player stops, and fix those first.
 
