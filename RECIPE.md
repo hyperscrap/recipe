@@ -706,6 +706,8 @@ Colour and shape do the work. Texture only adds life up close.
 
 - **TX15 · Holes are soft and deep.** Anything dug, carved or broken has a rounded lip and a dark inside, so a hole reads in one look from above.<br>*Test: in a top-down still you can count the holes.*
 
+- **TX16 · A sign is an object somebody made.** Decide who made it and build it their way: painted wood, enamel, cut letters, bulbs, neon. The letters are part of the surface and take its light and wear. Never the menu font, never text floating on a flat panel. Worn, a little crooked, real size, about three words, and no two signs side by side alike.<br>*Test: shrunk to 320 px, no sign looks like part of the HUD.*
+
 ## Assets
 _Part 14_
 

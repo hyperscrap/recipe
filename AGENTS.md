@@ -1,6 +1,6 @@
 # For AI agents
 
-This repo is the Hyperscrap Recipe: 483 game design checks, each with a test. It is meant to be used on a game project, not changed by agents.
+This repo is the Hyperscrap Recipe: 484 game design checks, each with a test. It is meant to be used on a game project, not changed by agents.
 
 - The recipe: [`RECIPE.md`](RECIPE.md). Raw link: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
 - How it scores: each point is yes, no or unknown. A yes needs proof (a screenshot, a clip, a measurement or a test that ran). Without proof it is unknown.
