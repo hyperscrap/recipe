@@ -1,7 +1,7 @@
 {
   "name": "game-recipe",
-  "description": "The Hyperscrap Recipe: 484 game design checks, each with a test. Claude scores your game, finds the three most important gaps and fixes them.",
-  "version": "1.3.0",
+  "description": "The Hyperscrap Recipe: 497 game design checks, each with a test. Claude scores your game, finds the three most important gaps and fixes them.",
+  "version": "1.4.0",
   "author": {
     "name": "Hyperscrap",
     "url": "https://hyperscrap.com"

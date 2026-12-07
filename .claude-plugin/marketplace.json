@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "game-recipe",
-      "description": "The Hyperscrap Recipe: 484 game design checks, each with a test. Claude scores your game, finds the three most important gaps and fixes them.",
+      "description": "The Hyperscrap Recipe: 497 game design checks, each with a test. Claude scores your game, finds the three most important gaps and fixes them.",
       "source": "./",
       "category": "development",
       "homepage": "https://github.com/hyperscrap/recipe"

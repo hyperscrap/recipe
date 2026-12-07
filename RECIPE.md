@@ -1,4 +1,4 @@
-_The recipe · version 5 Dec 2026_
+_The recipe · version 7 Dec 2026_
 
 # The Hyperscrap recipe: how we make games people buy
 
@@ -587,6 +587,8 @@ Tivolit and the meteorite game hold our best characters so far.
 
 - **CH17 · Our own characters and voices.** Own characters and jokes. Never copyrighted memes or sounds. Never a real person's voice.
 
+- **CH18 · Short barks, with subtitles.** Characters speak in one to four words at the moment something happens: a warning, a cheer, a complaint. Never a speech. Each bark has a subtitle that can be turned off, and the same line never plays twice in a row.<br>*Test: ten minutes of play; list every bark heard, with its subtitle on screen.*
+
 ### How a character is judged
 
 1. A still of the character alone, in an empty room. Someone smiles, or it is not done.
@@ -749,6 +751,8 @@ Models are few, round and chunky, and built from the same handful of shapes in e
 
 - **AS14 · The tool in your hand is the best-made thing in the game.** It is on screen all the time, so it gets the most parts: vents, a rubber grip, screws, paint worn at the edges.<br>*Test: a still of only the tool holds up at full size.*
 
+- **AS15 · Nature and props come from one studio library.** Trees, plants, rocks, crates, furniture and rooms are built once, with levels of detail and collision, and every game only changes the tint. Like the ground (TX20), a better tree there makes every game better at once.<br>*Test: the game's trees, rocks and props come from the shared library, tinted to its colours; none are one-off grey stand-ins.*
+
 ## World and level design
 _Part 15_
 
@@ -796,7 +800,7 @@ _Part 15_
 
 - **W18 · The shop is the most dressed place.** Around the place you buy: a hut with a funny sign, bunting, props that say who runs it, and a shopkeeper with a pose. Where you work stays clear.<br>*Test: a still of the shop tells a story without a word.*
 
-- **W18 · One value moves everything.** A water level, a tilt, the time of day. Everything loose follows at once.
+- **W25 · One value moves everything.** A water level, a tilt, the time of day. Everything loose follows at once.
 
 - **W19 · A big lever.** A lever that empties everything, easy to pull by mistake.
 
@@ -811,6 +815,8 @@ _Part 15_
 - **W23 · Marks stay.** Cracks, marks and debris stay where they fell.
 
 - **W24 · Growth you can see.** The same camera spot before and after. What you produce lies in a pile you watch grow. The rival or the goal stays on the horizon.<br>*Test: the same wide camera at start and end differs clearly.*
+
+- **W26 · Wide enough for two.** Every door, stair, ramp, jetty and walkway fits two players side by side with room to spare. Steps are even, and there is nothing on the edges to snag on. In co-op a narrow path is a queue, and a queue is not fun.<br>*Test: a walk bench sends two players through every door and up every stair side by side; nobody stops or gets stuck. A still of each stair shows even steps.*
 
 ## Story, humour and tone
 _Part 16_
@@ -1025,7 +1031,7 @@ New findings are written in with their source. A number without a source is mark
 
 - **K5 · Loose world.** Fill the work room with 20 or more loose things and 10 figures that can fall over.<br>Slack bodies and loose things live in the same physics, so a suitcase can knock a person down.<br>Everything loose gets the edge and can be taken, carried and thrown. What you carry shows in your hands and bumps into things.<br>One global value, like a tilt or a level, moves everything loose at once.<br>A big lever that empties everything, easy to pull by mistake.<br>*Test: run through a room; at least ten things have moved.*
 
-- K5b**Hold to throw far** For everything you can throw: things, tools and friends. Same button and same feel in every game.<br>A tap: a small toss, or a drop at your feet. Hold: the power charges, full after about one second. Let go: the throw goes where you aim.<br>Distance follows the charge evenly, from about 2 m to the game's longest throw. Heavy things go shorter and charge slower.<br>The charge shows in the world, not in a HUD meter: the hand pulls back, the thing shakes more and more, and its edge turns toward a warm colour. At full power: a small sound and a short flash.<br>Another button cancels the charge without a throw.<br>You can move and look freely while charging. The camera is never taken.<br>A thrown friend is a real ragdoll and flies as far as the charge says.<br>Online, both players see the charge on the thrower, and the same path and landing.<br>On a controller, the same thing on the trigger.<br>*Test: a clip of three throws of the same thing (tap, half, full) landing clearly at different distances, and a bot that measures distance growing with the charge.*
+- **K5b · Hold to throw far.** For everything you can throw: things, tools and friends. Same button and same feel in every game.<br>A tap: a small toss, or a drop at your feet. Hold: the power charges, full after about one second. Let go: the throw goes where you aim.<br>Distance follows the charge evenly, from about 2 m to the game's longest throw. Heavy things go shorter and charge slower.<br>The charge shows in the world, not in a HUD meter: the hand pulls back, the thing shakes more and more, and its edge turns toward a warm colour. At full power: a small sound and a short flash.<br>Another button cancels the charge without a throw.<br>You can move and look freely while charging. The camera is never taken.<br>A thrown friend is a real ragdoll and flies as far as the charge says.<br>Online, both players see the charge on the thrower, and the same path and landing.<br>On a controller, the same thing on the trigger.<br>*Test: a clip of three throws of the same thing (tap, half, full) landing clearly at different distances, and a bot that measures distance growing with the charge.*
 
 - **K6 · Slack body.** A hit, a throw or a fall makes the body slack at once. Up again within 5 seconds.<br>A real ragdoll, never a stiff figure that spins. The body has joints: head, torso, two arms, two legs, each its own physics part with joint limits. Arms and legs flail, the head lags behind.<br>The body hits the world and other bodies, bounces, slides and ends up lying in a heap. It never passes through walls or floors.<br>Its speed comes from the throw or the blow, in direction and force. Not from a played animation or a made-up spin.<br>Getting up is soft: the body blends back to standing, it does not jump.<br>Online, both players see the same flight and the same landing spot.<br>Every kind of damage leaves its own mark on the body: paint, soot, splashes, glowing skin.<br>Death is a joke: a see-through copy rises 3 to 4 m in one second.<br>Customers and patients are slack bodies too, and can be dragged and thrown. The wrong solution should work.<br>*Test: a clip in motion per game where a figure is thrown, hits something and lands. A still does not count.*
 
@@ -1080,13 +1086,15 @@ _Part 19_
 
 - **SN9 · Sound in clips only when checked.** Waveform and level checked, no clipping. Otherwise the clip is silent and marked "sound not checked".
 
+- **SN10 · The dark has its own sound.** A scary place gets low room tone and rare, odd sounds: a creak far off, something that breathes, a knock behind you. They rise with one danger value and never come on a timer the player can learn.<br>*Test: a clip from safe to danger; the room tone changes before anything is seen.*
+
 ### Music
 
 - **MU1 · Music comes from a thing in the world.** A radio, a speaker, a jukebox. It can be turned off, carried, thrown and broken, and it sounds like where it is.<br>*Test: carry the radio into another room and hear it move.*
 
 - **MU2 · Quiet most of the time.** The game sounds good with no music at all. Music is a spice.<br>*Test: turn the music off; nothing feels missing in the feel of the tools.*
 
-- **MU3 · Three layers during a job.** Calm, busy, panic. Layers come in as the clock runs down or the mess grows, and drop away when it calms.<br>*Test: a job recorded from start to end; you hear all three.*
+- **MU3 · Three layers during a job.** Calm, busy, panic. Layers come in as the clock runs down or the mess grows, and drop away when it calms. The layers are stems in one key that play in sync, so a crossfade never jumps; one danger value sets the mix.<br>*Test: a job recorded from start to end; you hear all three.*
 
 - **MU4 · Silence before the joke.** The music stops dead at a big failure. The quiet is the punchline.<br>*Test: a clip of a collapse where the music cuts.*
 
@@ -1171,9 +1179,13 @@ When something has to be a menu, it follows this layout.
 
 - **U25 · One number lives on the tool.** Keep the HUD small and clear, in the corners. Where it fits, the number that belongs to the tool sits on the tool too: a meter, a small screen, a dive watch.<br>*Test: during a job the HUD shows at most four things, and the tool shows its own number.*
 
-- **U25 · Fix where new players stand still.** Find the places in the first ten minutes where a new player stops, and fix those first.
+- **U27 · Fix where new players stand still.** Find the places in the first ten minutes where a new player stops, and fix those first.
 
 - **U26 · No signs that explain.** Remove signs, arrows with text, notes, floor text, floating labels and boxes that say what to do, where to go or what a thing is.<br>Show it instead: light up the goal, give the thing a clear shape and colour, let it move or make a sound, put it in the player's way, let the first try show what happens.<br>*Test: one still from every room; count the signs. More than one, or a single one that explains, is wrong.*
+
+- **U28 · Padding is measured, not judged by colour.** Every panel has the same air on all four sides. A key row sits on its own line with a thin rule above it. Nothing sits closer than 12 px to an edge at 1080p. Nothing overlaps its neighbour or sticks out of its card, and a picked card does not grow over the others.<br>*Test: measure the distances in the still in pixels and write them down, then put the still side by side with the reference. A still that was only checked for colour has not passed.*
+
+- **U29 · Feedback moves; it is never only small text.** Got paid, picked up, broke, levelled up: the answer is motion, a burst, a sound and the thing itself changing. A word may come with it, never alone.<br>*Test: hide all text in a clip of the five most common events; each one is still understood.*
 
 ## Economy, progression and length
 _Part 21_
@@ -1210,7 +1222,7 @@ _Part 21_
 
 ### Length
 
-- **EC14 · At least two hours.** Players can get their money back under two hours. Upgrades must not run out. Don't fill the time with empty content.<br>*Test: a bot plays through and measures the time.*
+- **EC14 · At least two hours.** Players can get their money back under two hours. Upgrades must not run out. Don't fill the time with empty content. It holds with four players too, where the work goes faster (CO18).<br>*Test: a bot plays through with one and with four players and measures the time; both are over two hours.*
 
 - **EC15 · Two hours without repeating.** Something new keeps arriving.<br>*Test: a list of what is new every twenty minutes.*
 
@@ -1412,6 +1424,13 @@ _Part 24_
 8. If something is aimed at, the white edge is on the thing itself, with no box. It reads against its background, and the chip does not cover a small thing.
 9. No tool or hand is left in an outside camera shot. No part hangs in the air.
 10. What the game says it is showing agrees with what you see.
+11. Any UI in the still is measured in pixels against the padding rules (U28) and set side by side with the reference.
+
+### Stills and the machine
+
+- **Q10 · Stills come from a headless run.** The game renders its own stills and clips from the command line, with its camera drawn by hand, so they work with the screen locked and nobody at the desk. The same shot is taken the same way every time.<br>*Test: lock the screen, run the still command, open the stills.*
+
+- **Q11 · Keep the machine free.** Heavy jobs (full builds, full test runs, renders) wait in one queue, one at a time per project. Old builds, caches and raw takes are cleaned before disk runs low.<br>*Test: before a build, free disk is above the size of two builds.*
 
 ### Reviews that never stop
 
@@ -1428,6 +1447,7 @@ _Part 24_
 3. Finished art and finished sound.
 4. The Windows build runs.
 5. A stranger can play from start to end.
+6. Every upload goes to a private draft page first. It goes public only when a person says so.
 
 ## Proof, and when a game differs
 _Part 25_
