@@ -708,6 +708,14 @@ Colour and shape do the work. Texture only adds life up close.
 
 - **TX16 · A sign is an object somebody made.** Decide who made it and build it their way: painted wood, enamel, cut letters, bulbs, neon. The letters are part of the surface and take its light and wear. Never the menu font, never text floating on a flat panel. Worn, a little crooked, real size, about three words, and no two signs side by side alike.<br>*Test: shrunk to 320 px, no sign looks like part of the HUD.*
 
+- **TX17 · Ground is two surfaces meeting by height.** Grass grows between the stones, sand fills the gaps between pebbles, moss sits in the joints. Where two grounds meet, the higher one wins at the edge; they never fade into each other like a crossfade.<br>*Test: a still at 1.7 m where two grounds meet; you can say which one lies on top.*
+
+- **TX18 · The ground is projected in the world, in metres.** Ground, rocks and walls take their pattern from world position, from above on flat ground and from three sides on rocks. A stone is the same size on every mesh, and nothing stretches on a slope.<br>*Test: a still of a steep rock and the flat ground beside it; no stretched pattern, the same grain size on both.*
+
+- **TX19 · Wet is a state of the same ground.** Wet ground is darker and shinier, the lows fill with puddles first, and porous ground (sand, mud, joints) darkens more than stone. Sand by the water is wet; sand up the beach is dry.<br>*Test: a dry and a wet still of the same spot; the puddles sit in the low spots only.*
+
+- **TX20 · One shared ground library.** Every game takes its sand, grass, dirt, stone and planks from the same studio library and only changes the tint. A better surface there makes every game better at once.<br>*Test: the game's ground materials come from the shared library, tinted to its role colours.*
+
 ## Assets
 _Part 14_
 
