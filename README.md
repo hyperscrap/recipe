@@ -171,6 +171,26 @@ Add this badge to your README. It links back here, so other developers can find 
 
 Then tell us on [X](https://x.com/hyperscrap). We would love to play it.
 
+## FAQ
+
+**What is the Hyperscrap Recipe?**
+A free, open game design checklist: 497 checks, each with a test you can prove with a screenshot, clip or measurement. It is made by Hyperscrap, a small co-op game studio in Malmö, Sweden.
+
+**How do I use Claude Code to make a better game?**
+Paste the [quick-start prompt](#quick-start) into Claude Code inside your game project, or install the plugin with `/plugin marketplace add hyperscrap/recipe` and then `/plugin install game-recipe@hyperscrap`. Claude scores each point yes, no or unknown and fixes the three biggest gaps.
+
+**Does it work with Cursor, Codex or other AI agents?**
+Yes. `RECIPE.md` is plain Markdown, so any AI coding agent can read it.
+
+**Does it work with Unity, Godot or Unreal?**
+Yes. The checks are about what the player sees and feels, not about the engine.
+
+**Is it free for commercial games?**
+Yes. It is CC BY 4.0. Credit it as "The Hyperscrap Recipe (github.com/hyperscrap/recipe)".
+
+**What games are made with it?**
+Our own six co-op games: Spearfishing Simulator, Hot Beans, Do Not Feed the Meteorite, Tivolit, Multi-Planetary and Mild Panic. All are in development, see [what we have built with it](#what-we-have-built-with-it). Made one yourself? [Tell us](#made-a-game-with-it).
+
 ## Help make it better
 
 Found a point that is wrong, or one we missed? Open an issue or a pull request. Translations are very welcome.
