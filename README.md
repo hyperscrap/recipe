@@ -65,6 +65,8 @@ A point only gets a yes when the test is proven with a picture, a clip or a meas
 
 It covers the idea, gameplay, co-op, characters, art, levels, story, sound, menus, money, netcode, clips, and what makes someone press buy.
 
+**New: the trailer recipe.** [`TRAILERS.md`](TRAILERS.md) is what we learned from 112 trailers of games like ours: how long, what goes in the first second, how to write the few words on screen, four templates (co-op chaos, loops, horror, cozy) and a checklist an AI can follow to cut a trailer from your gameplay recordings.
+
 ## What we have built with it
 
 Every game here is held to the same recipe. They are all in development. Click a picture to see more.
