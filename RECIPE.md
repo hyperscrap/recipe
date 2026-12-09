@@ -1373,6 +1373,8 @@ A new idea is not built until all twelve have a yes.
 ## Marketing clips
 _Part 23_
 
+For the full trailer (45 to 120 seconds, Steam page, YouTube, showcases), follow the trailer recipe in [`TRAILERS.md`](TRAILERS.md): 35 points, four templates and a checklist an AI can follow to cut one from gameplay recordings.
+
 ### What every game delivers
 
 - **CL1 · Three clips, 6 to 12 seconds each.** Each is a moment that is funny without explanation: a friend flying, something collapsing, a failure, one big moment. More good clips is better; the site plays a game's clips one after another.<br>*Test: three such clips per game.*

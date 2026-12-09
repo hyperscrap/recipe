@@ -24,6 +24,10 @@ When you quote a point, keep its id, for example "GP3 · One verb first".
 
 It is long (about 1,400 lines). Do not paste it back to the user.
 
+## Trailers
+
+When the work is a game trailer, also read `TRAILERS.md` next to `RECIPE.md` (or https://raw.githubusercontent.com/hyperscrap/recipe/main/TRAILERS.md). Pick one of its four templates and follow its checklist. Score the TR points the same way: yes, no or unknown, with proof.
+
 ## How to use it
 
 1. Read "The first twelve" and "The bar: 13 things a finished game is" first.
