@@ -199,6 +199,8 @@ Found a point that is wrong, or one we missed? Open an issue or a pull request. 
 
 The recipe is free to use under [CC BY 4.0](LICENSE). Copy it, change it, use it in your own games, even commercial ones. Just say it is from the Hyperscrap Recipe, with a link back here.
 
+The licence covers the recipe text and the skill. The game pictures in `assets/` show Hyperscrap's own games and are not under CC BY: please don't reuse them.
+
 ## Say hi
 
 - Website: [hyperscrap.com](https://hyperscrap.com/)
