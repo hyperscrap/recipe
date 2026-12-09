@@ -5,7 +5,7 @@
 <h1 align="center">The Hyperscrap Recipe</h1>
 
 <p align="center">
-  <b>497 game design checks, each with a test. Give it to Claude and it tells you what to fix next.</b><br>
+  <b>507 game design checks, each with a test. Give it to Claude and it tells you what to fix next.</b><br>
   A free, open game development recipe for indie games, AA games, and any project you want to be really good.
 </p>
 
@@ -174,7 +174,7 @@ Then tell us on [X](https://x.com/hyperscrap). We would love to play it.
 ## FAQ
 
 **What is the Hyperscrap Recipe?**
-A free, open game design checklist: 497 checks, each with a test you can prove with a screenshot, clip or measurement. It is made by Hyperscrap, a small co-op game studio in Malmö, Sweden.
+A free, open game design checklist: 507 checks, each with a test you can prove with a screenshot, clip or measurement. It is made by Hyperscrap, a small co-op game studio in Malmö, Sweden.
 
 **How do I use Claude Code to make a better game?**
 Paste the [quick-start prompt](#quick-start) into Claude Code inside your game project, or install the plugin with `/plugin marketplace add hyperscrap/recipe` and then `/plugin install game-recipe@hyperscrap`. Claude scores each point yes, no or unknown and fixes the three biggest gaps.

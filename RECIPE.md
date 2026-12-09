@@ -718,6 +718,12 @@ Colour and shape do the work. Texture only adds life up close.
 
 - **TX20 · One shared ground library.** Every game takes its sand, grass, dirt, stone and planks from the same studio library and only changes the tint. A better surface there makes every game better at once.<br>*Test: the game's ground materials come from the shared library, tinted to its role colours.*
 
+- **TX21 · Paint the level, then texture it.** One soft colour map covers the whole level: lush, dry and damp patches, worn yards, banks along the water. The tiled ground only adds grain on top. Paths come from the map, not from random noise, and where a path meets grass the edge stays crisp.<br>*Test: a still from high above; you can tell the yard, the path and the river bank apart by colour alone, and no two patches look alike.*
+
+- **TX22 · Paths are laid by hand.** Built paths and squares are stones in a pattern: rectangles in rows, each stone its own tone, sunken joints, a darker kerb along the edge.<br>*Test: a still at 1.7 m; the path reads as a path at a glance and looks laid, not printed.*
+
+- **TX23 · A painted picture keeps its picture.** Signs, posters and photo boards keep their painted texture even in a flat-colour look. Flat colour per face turns a picture into patches.<br>*Test: the same sign in both looks; the picture reads in both.*
+
 ## Assets
 _Part 14_
 
@@ -752,6 +758,16 @@ Models are few, round and chunky, and built from the same handful of shapes in e
 - **AS14 · The tool in your hand is the best-made thing in the game.** It is on screen all the time, so it gets the most parts: vents, a rubber grip, screws, paint worn at the edges.<br>*Test: a still of only the tool holds up at full size.*
 
 - **AS15 · Nature and props come from one studio library.** Trees, plants, rocks, crates, furniture and rooms are built once, with levels of detail and collision, and every game only changes the tint. Like the ground (TX20), a better tree there makes every game better at once.<br>*Test: the game's trees, rocks and props come from the shared library, tinted to its colours; none are one-off grey stand-ins.*
+
+- **AS16 · Two looks in the library, one per game.** Every shared tree, plant and prop exists in a true-to-life and a stylised version. A game picks one and uses it everywhere.<br>*Test: a sheet of the library in both looks; nothing is missing a twin the games use.*
+
+- **AS17 · One thing per room makes you look twice.** Not plain furniture: a pet rock in a dog bed, an octopus climbing out of a bucket. It moves a little (sways, shivers, blinks) and reacts when touched.<br>*Test: a still of every room; name the odd thing in each.*
+
+- **AS18 · Props from AI images: one object, no words, no glass.** The concept image shows one object on white, three-quarter view, with no text anywhere. Glass comes out solid, so the idea must work without it. Each generation and its cost is written down.<br>*Test: the cost log has a line for every model, and no model has fake letters or an opaque window.*
+
+- **AS19 · A build carries only what the game uses.** The game lists the surfaces, trees and props its code names, and the build packs only those.<br>*Test: the build size before and after a library grows is the same.*
+
+- **AS20 · Nothing renders inside out.** Every new model is seen once in light before it ships. Trunks, stems and tubes that come out black are faces turned inward, not dark paint.<br>*Test: a lit row of every new model; nothing is black that should have colour.*
 
 ## World and level design
 _Part 15_
@@ -1431,6 +1447,10 @@ _Part 24_
 - **Q10 · Stills come from a headless run.** The game renders its own stills and clips from the command line, with its camera drawn by hand, so they work with the screen locked and nobody at the desk. The same shot is taken the same way every time.<br>*Test: lock the screen, run the still command, open the stills.*
 
 - **Q11 · Keep the machine free.** Heavy jobs (full builds, full test runs, renders) wait in one queue, one at a time per project. Old builds, caches and raw takes are cleaned before disk runs low.<br>*Test: before a build, free disk is above the size of two builds.*
+
+- **Q12 · A look change wins side by side, or it waits.** Before a new ground, shader or model replaces the old one, both go side by side in the same shot at full size. If the new one is not clearly better, keep the old one and say so.<br>*Test: every look change has a before/after still, and the after wins.*
+
+- **Q13 · Scratch renders stay out of the repo.** Test stills and renders go to a scratch folder that version control ignores, so an automatic save never ships a gigabyte of test pictures.<br>*Test: the repo's ignore file covers the scratch folder, and its size did not jump after a render day.*
 
 ### Reviews that never stop
 
