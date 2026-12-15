@@ -1,10 +1,10 @@
-_The recipe · version 7 Dec 2026_
+_The recipe · version 16 Dec 2026_
 
 # The Hyperscrap recipe: how we make games people buy
 
 > **The Hyperscrap Recipe** by Hugo at [Hyperscrap](https://hyperscrap.com) · [github.com/hyperscrap/recipe](https://github.com/hyperscrap/recipe) · free under CC BY 4.0. Credit line when you use or share it: "The Hyperscrap Recipe (github.com/hyperscrap/recipe)".
 
-This is the whole manual we hold every Hyperscrap game to, old and new. It covers the idea, gameplay, co-op, features, characters, art, textures, assets, levels, story, sound and music, menus, money, netcode, clips, and what makes someone press buy.
+This is the whole manual we hold every Hyperscrap game to, old and new. It covers the idea, gameplay, co-op, features, characters, art, textures, assets, levels, story, sound and music, menus, money, netcode, games in the browser, clips, and what makes someone press buy.
 
 Every point has a test. A game gets a yes only when the test is proven with a picture, a clip or a measurement. "It looks right in the code" does not count.
 
@@ -1369,6 +1369,43 @@ A new idea is not built until all twelve have a yes.
 - **N12 · The tone holds.** Silly, warm and safe to stream. No real people or brands.<br>*Test: nothing in the idea can stop the store page or a streamer.*
 
 - **N13 · English first.** Name, pitch, goods, price tags and jokes are written in English first and must be funny to a native speaker. Other languages are translations.<br>*Test: every word in the game read aloud in English; nothing sounds translated, and the name can be said and spelled after hearing it once.*
+
+## Games in the browser
+_Part 22e_
+
+From a night of putting our games on a web portal. A browser game is held to the same bar as a game on Steam. The player should never feel they are in a web page.
+
+### Input that feels right
+
+- **WB1 · Raw mouse, no smoothing.** In first and third person the camera reads raw mouse movement: pointer lock with `unadjustedMovement: true` where the browser has it, so the system's mouse acceleration is off. The game adds no smoothing, no easing and no lag on the camera. One sensitivity setting, and the same feel on every frame rate.<br>*Test: move the mouse slowly and quickly over the same distance on a mouse pad; the camera turns the same angle both times, and there is no drift after the hand stops.*
+
+- **WB2 · No jumps in the mouse.** The first movement after pointer lock, and any single jump far bigger than the frames around it, is thrown away. A browser sometimes sends one wild value.<br>*Test: lock and unlock the mouse twenty times; the camera never snaps.*
+
+- **WB3 · Input lands in the next frame.** Keys and mouse are read as events and used in the very next frame. Nothing waits for a fixed physics step, a network message or a timer. Physics can run at a fixed rate, but the camera and the player's own hands move every drawn frame.<br>*Test: film the screen and the mouse with a slow-motion phone camera; from click to the first change on screen takes no more than three frames at 60 fps.*
+
+- **WB4 · Even frame pacing.** One `requestAnimationFrame` loop drives everything, and time between frames comes from its timestamp. No `setTimeout` or `setInterval` loops, and no work that blocks a frame now and then (loading, garbage, shader builds mid-game). The game runs at the screen's own rate, 120 or 144 Hz too.<br>*Test: record frame times for one minute of play; no frame takes more than twice the median.*
+
+### Fullscreen as a game mode
+
+- **WB5 · Fullscreen is a game mode, not a video.** One button puts the game in fullscreen, locks the mouse and locks the keyboard (Keyboard Lock with Escape), all from the same click. The fullscreen element is the game, not a page or a player around it. Esc works in the game as the pause key; holding Esc leaves fullscreen, and the browser says so.<br>*Test: press fullscreen; one tap of Esc opens the pause menu and the game stays fullscreen; holding Esc leaves it; nothing of the web page shows at any point.*
+
+- **WB6 · Every key belongs to the game.** In fullscreen, keys like Tab, W with Ctrl, and Alt work as game keys where the browser allows it, and a key the browser keeps is never used for anything that matters. Keyboard Lock only works on the top page in most browsers, so a game inside a frame asks the page around it to lock.<br>*Test: play ten minutes in fullscreen with all the game's keys; the browser never takes one, and no tab closes.*
+
+### Co-op online in one step
+
+- **WB7 · One button to play with a friend.** "Play with a friend" makes a room, copies an invite link and says "Link copied, send it to your friend". No codes to read out, no accounts, no server list. A short code is only a fallback.<br>*Test: a person who has never seen the game invites a friend without help.*
+
+- **WB8 · The friend lands in the game.** Opening the link puts the guest straight into the host's game, in the same place, with at most one click to start sound. No title screen, no menus, no download page on the way. If the room is gone, the link says so and offers to start one.<br>*Test: time from the host's click to both players moving in the same level; under 30 seconds, and the guest clicks once at most.*
+
+- **WB9 · You can see who is with you.** In the game, the friend's name shows, and when someone joins or leaves, a short line says so.<br>*Test: join and leave three times; every time, both players see it.*
+
+### The portal around the game
+
+- **WB10 · Every game has its own age limit.** Each game says its age limit on its page, and a game above the limit is behind an age check before any of its files load. The limit fits the content of that game, not the whole site.<br>*Test: open an age-limited game without passing the check; the game's files are never fetched.*
+
+- **WB11 · Saves follow the player.** The game saves through the portal, so progress is the same on another computer or browser after signing in. Signed out, it saves in the browser and offers to move that save to the account on sign-in.<br>*Test: play on one computer, sign in on another; the save is there. Play signed out, then sign in; nothing is lost.*
+
+- **WB12 · Game files live on their own domain.** The games are served from a different domain than the site with the accounts, inside a frame that is allowed fullscreen, pointer lock and gamepads but cannot read the site's sign-in. The game and the site talk only through a small, checked message channel.<br>*Test: from the game's console, try to read the site's cookies and storage; nothing comes back. Fullscreen, pointer lock and saving still work.*
 
 ## Marketing clips
 _Part 23_

@@ -46,7 +46,7 @@ Use this when there is no game yet, or the user asks to build, design or one-sho
 Use this when the user wants a review, a score, or the next three fixes.
 
 1. Read "The first twelve" and "The bar: 13 things a finished game is" first.
-2. Then read only the sections that match the work in front of you: gameplay, co-op, art, levels, sound, UI, economy, netcode, marketing clips.
+2. Then read only the sections that match the work in front of you: gameplay, co-op, art, levels, sound, UI, economy, netcode, games in the browser, marketing clips.
 3. Skip the co-op points if the game is single player. Say that you skipped them.
 4. Score each point you check: **yes**, **no** or **unknown**.
 5. A yes needs proof: a screenshot, a clip, a measurement or a test the user ran. "It looks right in the code" is not proof. Without proof, the answer is unknown.
