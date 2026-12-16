@@ -64,10 +64,10 @@ Made a browser game and want it on [hyperscrap.com](https://hyperscrap.com/)? Pa
 ```text
 Prepare my game for Hyperscrap, using the Hyperscrap Recipe: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
 
-Read "Games in the browser" (WB1 to WB13). Make the game a web build that runs from its own folder with relative paths and no server of its own. Connect it to the Hyperscrap portal: call init at start and use the player name and room it gives you, save and load through the portal, use the portal's inviteUrl for "Play with a friend", and call quit when the player leaves. Keep it working on its own when there is no portal. Then check WB1 to WB13 and show proof for each: raw mouse, input lag, fullscreen with Esc, invite link, save on another computer.
+Read "Games in the browser" (WB1 to WB13). Make the game a web build that runs from its own folder with relative paths and no server of its own. Connect it to the Hyperscrap portal with the SDK described at https://hyperscrap.com/docs: report loading, await Hyperscrap.ready() and use the name and room it gives you, save and load through Hyperscrap.save and Hyperscrap.load, register the room with Hyperscrap.room and use Hyperscrap.invite() for "Play with a friend", save on "saveNow" and pause on "pause", and call Hyperscrap.quit() when the player leaves. Keep it working on its own when there is no portal. Then check WB1 to WB13 and show proof for each: raw mouse, input lag, fullscreen with Esc, invite link, save on another computer.
 ```
 
-The portal's side of the contract is described on [hyperscrap.com](https://hyperscrap.com/).
+The full contract and the SDK are in the [portal docs](https://hyperscrap.com/docs).
 
 **Want it always on in Claude Code?** Install it as a plugin:
 
@@ -110,7 +110,7 @@ New in December 2026. We put our games on the web, and the browser has its own t
 - **Co-op in one step.** One button copies an invite link. Your friend opens it and lands straight in your game.
 - **A portal that guards the player.** An age limit per game, saves that follow you to any computer, and game files on their own domain away from your account.
 
-- **Ready for the portal.** One small contract: init (name and room), save and load, an invite link, and quit.
+- **Ready for the portal.** One small script: ready (name and room), save and load, an invite link, and quit. See the [portal docs](https://hyperscrap.com/docs).
 
 Every point has a test, like the rest of the recipe. See "Games in the browser" (WB1 to WB13) in [`RECIPE.md`](RECIPE.md).
 
@@ -247,7 +247,7 @@ Yes. `RECIPE.md` is plain Markdown, so any AI that can read a link or a file can
 Yes. One part is only for them: raw mouse and input lag, fullscreen as a game mode, co-op by invite link, age limits, saves and where the game files live.
 
 **How do I get my game onto hyperscrap.com?**
-Paste the [prepare prompt](#3-prepare-a-game-for-hyperscrap) into your game's project. It connects the game to the portal (init, save and load, invite link, quit) and checks the browser points with proof.
+Paste the [prepare prompt](#3-prepare-a-game-for-hyperscrap) into your game's project. It connects the game to the portal with the [SDK](https://hyperscrap.com/docs) (ready, save and load, invite link, quit) and checks the browser points with proof.
 
 **Does it work with Unity, Godot, Unreal or the web?**
 Yes. The points are about what the player sees and feels, not about the engine.
