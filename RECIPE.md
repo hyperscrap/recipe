@@ -1313,6 +1313,8 @@ The pull that keeps a player in the chair and brings them back tomorrow. It is b
 
 - **PL10 · Fair, always.** No pay to win, no loot boxes for money, no fake scarcity or countdown to buy, no punishing streaks, no messages that guilt. The game is played long because it is fun, not because it is hard to leave.<br>*Test: list every reason the game gives to play longer or come back; none costs money, and none punishes a break.*
 
+- **PL11 · A souvenir at the end.** When a run or a session ends, a short card shows what happened: a few stats, the things collected, one highlight (the biggest catch, the worst crash) and the dry award per player. It looks good enough to screenshot. Two buttons: Keep exploring, already chosen, and Return to menu. In a portal game the game also calls `Hyperscrap.end({…})` with the same summary, so the portal can offer what to play next.<br>*Test: finish a run; the card shows within two seconds, has stats, items and a highlight, Keep exploring puts you back in play with one press, and the portal logs the end call.*
+
 ### A game that can grow
 
 A game is never built on one single joke. An idea must pass these six before it counts.
