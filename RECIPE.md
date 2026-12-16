@@ -428,7 +428,7 @@ The first list is in every game. From the second, each game takes what fits.
 8. One secret you see early and reach late.
 9. An end card with one dry award per player.
 10. Two hours of new things on the first run.
-11. Controller and keyboard, a save file, sound and picture settings.
+11. Controller and keyboard, a save file, sound and picture settings, a field of view slider, and no frame cap.
 
 ### Pick what fits
 
@@ -1071,7 +1071,7 @@ New findings are written in with their source. A number without a source is mark
 
 ### Performance
 
-- **PF1 · 60 frames per second.** Steady. An uneven frame rate is a glitch too.
+- **PF1 · 60 frames per second at least.** Steady. 60 is the floor, not the cap. An uneven frame rate is a glitch too.
 
 - **PF2 · No crash in 30 minutes.** And the PC build runs.
 
@@ -1080,6 +1080,8 @@ New findings are written in with their source. A number without a source is mark
 - **PF4 · Cheap light and glow.** A real light only where it must light something. Glow comes from bright colour and bloom. The mirror on wet ground is drawn at half resolution.
 
 - **PF5 · Steady physics.** Physics runs 10 solver passes per step. A falling part keeps the speed it had.
+
+- **PF6 · The game follows the screen, with no cap.** The game draws as fast as the screen refreshes: 60, 120, 144, 165, 240 or 300 Hz and more. No hidden frame cap, and no speed tied to the frame rate. Physics runs on a fixed step with smooth in-between frames, and movement, timers, the camera and the mouse use real elapsed time, so the game plays the same at every rate. A frame cap, if there is one, is a setting the player chooses.<br>*Test: play the same minute at 60 Hz and at 144 Hz or more, and measure the frame rate; it matches the screen. A jump is as high, a throw lands in the same spot, a timer runs out at the same second, and the same mouse move turns the camera the same angle.*
 
 ## Sound and music
 _Part 19_
@@ -1186,6 +1188,8 @@ When something has to be a menu, it follows this layout.
 - **U21 · Centred, with air.** The game shows dimmed and blurred behind. The accent colour only on the button you most often want.
 
 - **U22 · Short, soft motion.** Fade in over 0.15 to 0.3 seconds. Numbers count up. Buttons bounce. Transitions and swipes are soft.
+
+- **U30 · Field of view is a setting in every game.** A field of view slider sits in the picture settings of every game with a 3D camera, from about 60° to 110°, with the game's own value as the default (AR24 for first person). It changes at once while you drag it, is saved, and follows the player to the next session. The hands and the tool in first person keep their own fixed view, so they never stretch.<br>*Test: drag the slider from end to end during play; the view changes live, nothing breaks or clips at either end, and the value is still there after a restart.*
 
 ### Onboarding
 
@@ -1383,7 +1387,7 @@ From a night of putting our games on a web portal. A browser game is held to the
 
 - **WB3 · Input lands in the next frame.** Keys and mouse are read as events and used in the very next frame. Nothing waits for a fixed physics step, a network message or a timer. Physics can run at a fixed rate, but the camera and the player's own hands move every drawn frame.<br>*Test: film the screen and the mouse with a slow-motion phone camera; from click to the first change on screen takes no more than three frames at 60 fps.*
 
-- **WB4 · Even frame pacing.** One `requestAnimationFrame` loop drives everything, and time between frames comes from its timestamp. No `setTimeout` or `setInterval` loops, and no work that blocks a frame now and then (loading, garbage, shader builds mid-game). The game runs at the screen's own rate, 120 or 144 Hz too.<br>*Test: record frame times for one minute of play; no frame takes more than twice the median.*
+- **WB4 · Even frame pacing.** One `requestAnimationFrame` loop drives everything, and time between frames comes from its timestamp. No `setTimeout` or `setInterval` loops, and no work that blocks a frame now and then (loading, garbage, shader builds mid-game). The game runs at the screen's own rate, with no cap (PF6).<br>*Test: record frame times for one minute of play; no frame takes more than twice the median.*
 
 ### Fullscreen as a game mode
 
