@@ -1374,6 +1374,10 @@ From a real playtest of Hot Beans. It holds for every game.
 
 - **K16 · A click on a station never walks you there.** Clicking a station, a machine or a thing to work on never takes over the body and slides the player slowly toward it. If the work needs you close, you are moved into place at once (a snap in one frame, with a short sound), or the click only works within reach and the edge (K2) says so. The player keeps the camera and the keys the whole time.<br>*Test: click every station from just outside reach and from right next to it; the player is never pulled along, and is working within one frame or told plainly it is too far.*
 
+- **K17 · The game notices when you are confused.** It watches for the signs: no progress for a while, walking back and forth, the same useless action again and again, standing at something locked. Then it gives one gentle hint that says what to do next, in the world or on the goal line, never a wall of text. It also tells the portal where it happened (`Hyperscrap.stuck()` in a portal game), so the studio sees where players get lost and fixes that place first.<br>*Test: play each sign on purpose; within 15 seconds the game hints at the next step, and the portal logs the spot.*
+
+- **K18 · Every lock says what opens it.** A locked area or a thing in the way shows the tool it needs and what that tool costs, as a picture of the tool, not a sentence. Trying it with the wrong tool answers with a hint toward the right one. After every milestone the next goal is always on screen.<br>*Test: a new player walks up to every lock and says which tool opens it and where to buy it; after each milestone, a still shows the next goal.*
+
 ## The idea, before we build
 _Part 22d_
 
