@@ -1094,6 +1094,10 @@ New findings are written in with their source. A number without a source is mark
 
 - **PF10 · Measure against the world's own motion.** Waves, a moving deck or a swinging rope move the player with no key pressed. A delay test compares the speed after the key with the speed just before it, never the position alone. Clear the test spot first: in Spear the raft from the row before sat on the spot and held the swimmer, which read as half a second of lag.<br>*Test: the delay at the surface and under water agree within one frame.*
 
+- **PF11 · Walking you can feel, in numbers.** Walk speed in 0.10 s, standing still in 0.08 s. The first motion comes one frame after the key or the stick. In the air there is 60 % grip. A running jump gives +1 m/s. Ten hops in a row end at the run speed, at 60 fps and at 120 fps. A stick resting at 0.1 does not walk (a deadzone on the move stick, not only the look stick). A key held while the window loses focus is let go (reset the keyboard and the pad on focus loss), so nobody walks off alone.<br>*Test: a built-in movement test drives the real player with a fake keyboard and a fake pad (Input System `AddDevice` + `QueueStateEvent`) on a free 40 m stretch it finds by itself, and prints one row per number with the rate it ran at. Snow Crew: `-movetest -movefps 120`.*
+
+- **PF12 · Three movement bugs every kit has.** (1) A jump hooked to an input callback in `OnEnable` misses every press when the action is set after `AddComponent`: read `WasPressedThisFrame()` each frame, before any early return. (2) Air steering that pulls the speed toward the stick's top speed eats the jump's push in a few frames: in the air, keep the speed above the top while the stick points on, and let only the ground brake. (3) A push added on top of the speed stacks at 120 fps, because the ground brakes only half of it in one frame: cap the speed at the top first, then add the push.<br>*Test: the push row and the ten-hop row of PF11, at 60 and at 120 fps.*
+
 ## Sound and music
 _Part 19_
 
