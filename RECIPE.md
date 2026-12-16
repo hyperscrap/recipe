@@ -1022,6 +1022,8 @@ New findings are written in with their source. A number without a source is mark
 
 - **FP5 · Never two stiff hands.** Never two stiff hands that are always out.<br>*Test: four stills per game: empty, holding, pressing, running.*
 
+- **FP6 · You are the character.** With a tool in hand, the hand, arm and sleeve are clearly in view, about a fifth of the picture, in the character's own colours. They are never still: a slow idle sway and breath, a bob with steps, a full use move for every action (swing, pull, pour) and a small kick back when the tool hits something.<br>*Test: a 10-second clip of standing still, walking and using the tool; the arm moves all the time, every use has its own move, and a viewer says whose arm it is.*
+
 ### Impact and feel
 
 - **FX1 · Every action gets impact.** Hitstop, shake, particles, squash and stretch, sound and a soft ease. The answer grows with the size of the action.<br>*Test: before and after clips.*
