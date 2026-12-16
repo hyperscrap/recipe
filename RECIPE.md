@@ -1234,6 +1234,8 @@ When something has to be a menu, it follows this layout.
 
 - **U19 · Few choices, grouped.** For example Continue, Play, Online, Settings, Quit, with the modes one step down. Never a long list of every mode.
 
+- **U41 · A pause menu with five buttons.** Continue, Play with a friend, Settings, Report a bug, Quit, in that order, with Continue already chosen. Every setting lives behind Settings, never loose in the pause menu.<br>*Test: open the pause menu; it shows those five and nothing else, and Esc or one press of Continue puts you back in play.*
+
 - **U20 · One look for all menus.** The same frame as the shop, with the game's own detail on top. The same font, buttons and accent colour, so the whole game feels like one thing.
 
 - **U21 · Centred, with air.** The game shows dimmed and blurred behind. The accent colour only on the button you most often want.
