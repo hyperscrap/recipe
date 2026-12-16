@@ -322,6 +322,8 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP8 · Movement forgives.** A jump still works a moment after you left the edge. A press a moment too early still counts. Start values: 0.1 seconds each. Tune by feel.<br>*Test: ten jumps on a narrow edge; no miss feels unfair.*
 
+- **GP9 · A jump you steer, with a little push.** In the air the stick still steers: about 60 % of the ground's grip, so you can fix a jump halfway, but you can't fly. A jump with the stick held adds a small push along it, about 1 m/s. The ground brakes it back to the walk on landing, so hops never stack into speed.<br>*Test: jump onto a box one step to the side and correct in the air; ten running hops in a row end at the run speed.*
+
 ### Choices and risk
 
 - **GP9 · Fast is risky.** The quick way can break something: carry more and you are slower and wider, throw it and it may smash. The safe way always works but takes time.<br>*Test: two ways through the same task, one fast and risky, one slow and safe.*
@@ -1082,6 +1084,14 @@ New findings are written in with their source. A number without a source is mark
 - **PF5 · Steady physics.** Physics runs 10 solver passes per step. A falling part keeps the speed it had.
 
 - **PF6 · The game follows the screen, with no cap.** The game draws as fast as the screen refreshes: 60, 120, 144, 165, 240 or 300 Hz and more. No hidden frame cap, and no speed tied to the frame rate. Physics runs on a fixed step with smooth in-between frames, and movement, timers, the camera and the mouse use real elapsed time, so the game plays the same at every rate. A frame cap, if there is one, is a setting the player chooses.<br>*Test: play the same minute at 60 Hz and at 144 Hz or more, and measure the frame rate; it matches the screen. A jump is as high, a throw lands in the same spot, a timer runs out at the same second, and the same mouse move turns the camera the same angle.*
+
+- **PF7 · Measure the frame before you guess.** Time each system per frame in the built game, not the editor, and print the top ten every minute. Fix the biggest line first. In Spear one ground-plant layer that never finished filling cost 4.2 ms of an 8 ms frame; after the fix the game went from 73 to 120 fps. A cache with a time budget counts only the time spent building, and a cache that is never complete is a bug.<br>*Test: a log line with the ten costliest systems per frame, from a built game at 120 fps.*
+
+- **PF8 · Answers you can feel.** A key moves the view in the next frame. A turn of the wheel turns a boat or raft 63 % of the way in 0.25 seconds or less. A mouse move turns the view the same frame, with no smoothing. Write these as numbers in a movement test that runs on every build at 60 and 120 fps.<br>*Test: the movement test's report, passed at both rates.*
+
+- **PF9 · The test holds the pace itself.** Unity's frame limiter misses (56 fps for 60, 106 for 120 on a Mac). A movement test sets no limit and waits out the rest of each frame itself, then waits for three steady seconds after loading before it measures. A row that ran below its rate is void, not passed.<br>*Test: every row in the report shows the rate it actually ran at.*
+
+- **PF10 · Measure against the world's own motion.** Waves, a moving deck or a swinging rope move the player with no key pressed. A delay test compares the speed after the key with the speed just before it, never the position alone. Clear the test spot first: in Spear the raft from the row before sat on the spot and held the swimmer, which read as half a second of lag.<br>*Test: the delay at the surface and under water agree within one frame.*
 
 ## Sound and music
 _Part 19_
