@@ -1098,6 +1098,8 @@ New findings are written in with their source. A number without a source is mark
 
 - **PF12 · Three movement bugs every kit has.** (1) A jump hooked to an input callback in `OnEnable` misses every press when the action is set after `AddComponent`: read `WasPressedThisFrame()` each frame, before any early return. (2) Air steering that pulls the speed toward the stick's top speed eats the jump's push in a few frames: in the air, keep the speed above the top while the stick points on, and let only the ground brake. (3) A push added on top of the speed stacks at 120 fps, because the ground brakes only half of it in one frame: cap the speed at the top first, then add the push.<br>*Test: the push row and the ten-hop row of PF11, at 60 and at 120 fps.*
 
+- **PF13 · Speed up and stop in a third of a second.** Measure two times in a simulated run, never by feel: from the key or the stick to 90 % of top speed, and from letting go to standing still. Both are 0.35 s or less. Boats, vehicles and swimmers too, where heavy is easy to tune into slow. The move stick's dead zone is rescaled radially: below the dead zone is zero, and from its edge the input starts again at zero and reaches full at the rim, so a small push past the dead zone gives a small, smooth move instead of a jump, and diagonals are as fast as straight lines.<br>*Test: a sim test prints the time to 90 % and the time to stop, at 60 and 120 fps; both are 0.35 s or less. A stick moved slowly from the centre to the rim gives a speed that rises with no step.*
+
 ## Sound and music
 _Part 19_
 
@@ -1315,6 +1317,8 @@ _Part 22_
 - **MP10 · Fun alone too.** Nobody should need a friend online to play.<br>*Test: a whole level can be finished solo.*
 
 - **MP11 · Four players keep the frame rate.** Under 300 live physics bodies per place.
+
+- **MP12 · Every co-op game is tested with one player.** A part built for two, like two people steering, two levers or one holding while one acts, has a solo way that works: the controls switch to one person, or a helper takes the other seat. A co-op game where one player can only turn one way is broken, not hard.<br>*Test: a bot plays alone with the solo controls and reaches the goal of every level, run automatically on each build.*
 
 ## Guard, load and grow
 _Part 22b_
