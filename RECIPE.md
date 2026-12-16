@@ -1446,6 +1446,8 @@ From a real playtest of Hot Beans. It holds for every game.
 
 - **K18 · Every lock says what opens it.** A locked area or a thing in the way shows the tool it needs and what that tool costs, as a picture of the tool, not a sentence. Trying it with the wrong tool answers with a hint toward the right one. After every milestone the next goal is always on screen.<br>*Test: a new player walks up to every lock and says which tool opens it and where to buy it; after each milestone, a still shows the next goal.*
 
+- **K19 · Continue is the first button.** The main menu opens with Continue on top for the latest save, with a one-line summary: how far, how much money, which tool. A Saves screen lists the other saves with the same summary and the date, and each can be loaded, deleted (after one confirm) or started fresh. New game makes a new save and never overwrites an old one. Saves sync through the portal (WB11), so the list is the same on every computer.<br>*Test: make three saves; Continue starts the newest in one press, the Saves screen loads, deletes and starts a new one, and the same list shows on a second computer.*
+
 ## The idea, before we build
 _Part 22d_
 
