@@ -1133,6 +1133,8 @@ _Part 19_
 
 - **SN10 · The dark has its own sound.** A scary place gets low room tone and rare, odd sounds: a creak far off, something that breathes, a knock behind you. They rise with one danger value and never come on a timer the player can learn.<br>*Test: a clip from safe to danger; the room tone changes before anything is seen.*
 
+- **SN11 · A guide voice, used lightly.** One character talks to you in short spoken lines: a greeting, the next job, a dry joke when you fail. The voice can be made with AI from a designed voice, never a copy of a real person's (SN7). Every line is one sentence, has a subtitle, comes from something that just happened, and never more than about one every 30 seconds. A setting turns it off.<br>*Test: one hour of play; every line is subtitled, no line repeats more than twice, there is never a talking streak, and the setting silences it.*
+
 ### Music
 
 - **MU1 · Music comes from a thing in the world.** A radio, a speaker, a jukebox. It can be turned off, carried, thrown and broken, and it sounds like where it is.<br>*Test: carry the radio into another room and hear it move.*
@@ -1290,6 +1292,16 @@ _Part 21_
 - **EC12 · Something grows between sessions.** A home, a build, a collection. The crew sees it every time they come back.
 
 - **EC13 · It turns into another game late.** In the last third, automation and big machines change the job from doing to tending.
+
+- **EC18 · Progression is a pillar.** The upgrades form a tree with a few categories, like tools, body and machines. You see the whole shape from the start, with locked nodes as ??? (U38), and each bought node opens the next ones. The tree is how the player plans, so it is worth a look in every session.<br>*Test: a new player opens the tree and says which category they want next and why.*
+
+- **EC19 · Saving for something.** The player can pick one upgrade as the thing they save for. Its picture and a bar sit in the HUD and fill as money comes in, and the game cheers when it is reached.<br>*Test: pick a target; the bar moves with every pickup, and reaching it plays a moment.*
+
+- **EC20 · Show what you can buy now.** Every node you can afford right now has a clear mark, like a green plus, and one button jumps to the best next buy. Nobody has to read prices to find something to buy.<br>*Test: open the tree with money in hand; a new player finds and buys something in under ten seconds.*
+
+- **EC21 · A to-do card and the distance to the goal.** A small card lists the one to three things to do now, ticks them off with a sound, and the goal in the world shows how far it is, in metres or steps.<br>*Test: at any moment of the first hour, a still shows the current task and the distance to it.*
+
+- **EC22 · Achievements as small toasts.** An achievement slides in at the edge, with an icon, a name and a short sound, and leaves on its own after a few seconds. It never covers the middle or stops play.<br>*Test: trigger five in a row; play goes on, the middle stays clear, and each toast reads in one glance.*
 
 ### Length
 
