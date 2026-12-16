@@ -1452,6 +1452,8 @@ From a night of putting our games on a web portal. A browser game is held to the
 
 - **WB17 · Errors and bugs reach the studio.** The game sends its own errors (uncaught errors, failed loads, a crash in the network code) through the portal script, with the game, its version, the browser and the last few lines of its log. A "Report a bug" button in the pause menu and in the portal sends a short note from the player with the same details and, where it fits, a still. Both land in the studio's own inbox, sorted by game and version, never only in the player's console.<br>*Test: throw an error on purpose and send one report from the pause menu; both show up in the studio's inbox within a minute, with the game, version and log.*
 
+- **WB18 · The web build looks like the desktop build.** An engine's web export can pick a lower quality level than the desktop by default (in Unity, level 0, Mobile), and one setting there can break the picture: in Unity WebGL a shadow setting on that level dropped every lit draw, so the screen came out pale and the boat was gone. Set the web quality level to the one the desktop uses, and change it only on purpose. After every web build, look at a screenshot taken from that build in a browser, not from the editor.<br>*Test: a screenshot of the web build in a browser and one of the desktop build from the same spot, side by side; the same things are there, lit the same way. Every web build has its screenshot before it ships.*
+
 ## Marketing clips
 _Part 23_
 
