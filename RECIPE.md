@@ -1454,6 +1454,8 @@ From a night of putting our games on a web portal. A browser game is held to the
 
 - **WB18 · The web build looks like the desktop build.** An engine's web export can pick a lower quality level than the desktop by default (in Unity, level 0, Mobile), and one setting there can break the picture: in Unity WebGL a shadow setting on that level dropped every lit draw, so the screen came out pale and the boat was gone. Set the web quality level to the one the desktop uses, and change it only on purpose. After every web build, look at a screenshot taken from that build in a browser, not from the editor.<br>*Test: a screenshot of the web build in a browser and one of the desktop build from the same spot, side by side; the same things are there, lit the same way. Every web build has its screenshot before it ships.*
 
+- **WB19 · A pad touched while loading still works.** In the browser a gamepad is often seen only through the `gamepadconnected` event (Unity WebGL works this way). A pad pressed while the game loads fires that event before the game listens, and the pad stays dead for the whole session. Fix it in the page template: once the game is ready, send `gamepadconnected` again for every pad in `navigator.getGamepads()`. Sending it twice does no harm.<br>*Test: in a browser with a simulated standard gamepad, press a button during loading; after loading the pad moves the player. Do the same with the pad plugged in before the page opens, and after loading.*
+
 ## Marketing clips
 _Part 23_
 
