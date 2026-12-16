@@ -1289,6 +1289,30 @@ _Part 21_
 
 - **EC17 · Leaderboards.** Per level, with friends shown first.
 
+### Why they play long and come back
+
+The pull that keeps a player in the chair and brings them back tomorrow. It is built on fair hooks only: the game earns the next hour, it never traps anyone.
+
+- **PL1 · Hooked in the first minute.** Something good happens within 60 seconds: a reward, a laugh, a thing that breaks. The first purchase comes within five minutes.<br>*Test: ten new players; all get a reward before 60 s and buy something before 5 min.*
+
+- **PL2 · Short loops that close often.** Do, get, spend in under two minutes, inside a bigger goal of ten to fifteen minutes, inside the big build of the whole game. There is always one of each in view.<br>*Test: at any moment of a one-hour run, the player can name the next small, middle and big goal.*
+
+- **PL3 · Rewards that vary.** The same action does not always give the same thing. Most drops are plain, some are good, and now and then a rare golden one, with its own sound. The odds are earned by play, never bought.<br>*Test: a hundred of the main action; at least three kinds of result, and the rare one shows at least once.*
+
+- **PL4 · Honest near-misses.** When you almost made it, the game shows how close: the fish that slipped at 90 %, the record missed by a second, the upgrade 40 coins away. The numbers are real, never faked to tease.<br>*Test: fail ten times on purpose; each fail shows how close it was, and the shown number matches the real one.*
+
+- **PL5 · One more round is one press.** A round is short. The end screen shows what you got, the next goal and a big button to go again, already chosen. No long screens between rounds.<br>*Test: from the end of a round to playing the next takes one press and under five seconds.*
+
+- **PL6 · Stop with something half done.** A session never ends at a wall. There is always a build almost finished or an upgrade almost afforded, it is saved, and the menu says it on the next start ("The rocket is 80 % built").<br>*Test: quit at five random moments; each time, the next start shows what was almost done.*
+
+- **PL7 · Reasons to come back that never punish.** Something new waits on a new day: a visitor, an order, a changed place. It is a bonus that waits for you. No streak resets, nothing rots or is lost while you are away.<br>*Test: come back after one day and after two weeks; both times there is something new, and nothing was taken away.*
+
+- **PL8 · Friends are the best reason.** The shared world shows what friends did while you were away. Playing together gives more than playing apart. Inviting a friend gives you both something fun, like a hat, never something that wins.<br>*Test: one player plays alone for ten minutes; the other sees what changed on their next start.*
+
+- **PL9 · Getting better keeps paying.** Medals, times, personal bests and harder variants of jobs already done, so a skilled player has goals after the story.<br>*Test: after the first full run, there are at least three goals left that need skill, not grinding.*
+
+- **PL10 · Fair, always.** No pay to win, no loot boxes for money, no fake scarcity or countdown to buy, no punishing streaks, no messages that guilt. The game is played long because it is fun, not because it is hard to leave.<br>*Test: list every reason the game gives to play longer or come back; none costs money, and none punishes a break.*
+
 ### A game that can grow
 
 A game is never built on one single joke. An idea must pass these six before it counts.
