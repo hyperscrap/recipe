@@ -1044,6 +1044,8 @@ New findings are written in with their source. A number without a source is mark
 
 - **FX11 · You see the others' good moments too.** Another player's pickup, hit, catch or purchase has the same burst, motion and sound as your own, smaller with distance, and their tool and load show what they are doing.<br>*Test: watch a friend work from 20 m; you can say what they just got without asking.*
 
+- **FX12 · Hits burst in the material.** Every hit throws chunks, dust or sparks made of what was hit, ice as ice and wood as wood, sized by the force, with a sound to match.<br>*Test: hit five materials; a still of each hit tells what was hit without the object in view.*
+
 ### The kit
 
 - **K1 · Hands.** The right glove sits low on the right: 10 % of the width when empty, 15 to 25 % with a tool, cut off by the picture's edge.<br>A colour nothing else has: yellow-orange or bright blue. Only a glove, no arm, when the scene is dark.<br>Five states: empty, holding, carrying, using, running. Every action starts with the hand moving there.<br>Long reach: the arm reaches up to 40 % of the width, to touch levers and friends.<br>The left hand may hold its own thing, like a torch, low on the left.<br>Both arms go up only for a big reward.<br>The tool head ends just right of the middle, below the horizon. A sleeve in the vest colour runs off the bottom.<br>Hands hide when riding, lying flat, or in an outside camera.
@@ -1213,6 +1215,16 @@ When something has to be a menu, it follows this layout.
 - **U18 · The game's own coin.** Each game has its own currency, made for that game.
 
 - **U35 · The shop shows only what matters now.** Upgrades for what you own, and the next step of each, nothing more. Far-off things stay hidden, except one teaser of something big. A maxed line folds away.<br>*Test: open the shop at three points in a run; every card shown is something the player could want now, and there are never more than about eight.*
+
+- **U36 · Menus made of the world.** Buttons and panels are built from the game's own material: planks, ice, metal, cloth, with thick outlines, a soft drop and a big round font. The title logo is drawn for the game, and the start menu sits over a live view of the world. It should look like a shop-bought game, never like a web form.<br>*Test: put the start menu and the shop next to a well-selling game in the same genre; ours looks at least as finished, and nothing in it is a plain grey box.*
+
+- **U37 · A toolbar you read without looking.** The tools you carry sit in numbered slots at the bottom with real pictures. The one in hand is lit, and a number key or the wheel swaps at once. The shop or bench shows the same loadout, so you see where a new tool goes.<br>*Test: a new player swaps between three tools with number keys within a minute, without being told.*
+
+- **U38 · Locked things are shadows with question marks.** Tools and upgrades you can't get yet show as dark silhouettes with ???, so you see that there is more and roughly what shape, but not what. Each one turns into a real picture the moment it unlocks.<br>*Test: at the start, the shop shows at least three silhouettes; players guess what they are.*
+
+- **U39 · Hints leave once you have got them.** A control hint or a tutorial line fades out within a second after you have done the thing, or after you have clearly looked at it for about two seconds. It does not come back, unless the game sees you are stuck (K17).<br>*Test: do each hinted action once; every hint is gone within a second and does not return in the next ten minutes of normal play.*
+
+- **U40 · Change your look, for free.** A screen to pick colours and a few looks for your character, reached from the menu and the home, free from the start. Friends see your choice.<br>*Test: change look in under 20 seconds; your friend sees the new look at once.*
 
 ### Other menus
 
@@ -1501,6 +1513,8 @@ From a night of putting our games on a web portal. A browser game is held to the
 - **WB19 · A pad touched while loading still works.** In the browser a gamepad is often seen only through the `gamepadconnected` event (Unity WebGL works this way). A pad pressed while the game loads fires that event before the game listens, and the pad stays dead for the whole session. Fix it in the page template: once the game is ready, send `gamepadconnected` again for every pad in `navigator.getGamepads()`. Sending it twice does no harm.<br>*Test: in a browser with a simulated standard gamepad, press a button during loading; after loading the pad moves the player. Do the same with the pad plugged in before the page opens, and after loading.*
 
 - **WB20 · Esc opens the menu on every computer, like a game on Steam.** A press of Esc opens the in-game menu at once, on key down, on Windows and on Mac, in fullscreen and out. Keyboard Lock is asked for again each time fullscreen starts, and only after it has started, so the browser never takes Esc to leave fullscreen. Leaving fullscreen is a long press or a menu button.<br>*Test: on Windows and on Mac, in fullscreen, tap Esc ten times; the menu opens and closes each time, within one frame, and the game stays fullscreen.*
+
+- **WB21 · A loader in three steps.** First a calm waiting screen with the game's name and art, then a bar with the real percentage, then a short start animation on the bar as the game comes alive. Never a blank screen, never a bar that sits still for long without a sign of life.<br>*Test: film a load on a slow connection; every second shows something moving, and the end has its start animation.*
 
 ## Marketing clips
 _Part 23_
