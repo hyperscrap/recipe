@@ -326,6 +326,8 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP26 · Checkpoints in many forms.** Progress is kept in steps, and each checkpoint is a thing in the world that fits the game: a camp, a flag, a buoy, a bench, a cabin, a radio. Reaching one is a small moment with a sound and a light. After a fall or a fail you are back at the last one in seconds, with what you earned.<br>*Test: fail on purpose in every area; you are back at a checkpoint within five seconds, no further than one minute of play behind, and you can name what the checkpoint was.*
 
+- **GP27 · The shop follows you forward.** After each big checkpoint the place to upgrade moves up to it, or a new one opens there: the bench is carried along, the trader's cart drives up, a new stall unfolds. The move is a small moment you see. Nobody has to walk back across the map to spend.<br>*Test: at every big checkpoint, a place to upgrade is within 30 seconds of walking; in a one-hour run, no trip to spend money takes longer than that.*
+
 ### Choices and risk
 
 - **GP9 · Fast is risky.** The quick way can break something: carry more and you are slower and wider, throw it and it may smash. The safe way always works but takes time.<br>*Test: two ways through the same task, one fast and risky, one slow and safe.*
