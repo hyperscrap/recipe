@@ -324,6 +324,8 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP25 · A jump you steer, with a little push.** In the air the stick still steers: about 60 % of the ground's grip, so you can fix a jump halfway, but you can't fly. A jump with the stick held adds a small push along it, about 1 m/s. The ground brakes it back to the walk on landing, so hops never stack into speed.<br>*Test: jump onto a box one step to the side and correct in the air; ten running hops in a row end at the run speed.*
 
+- **GP26 · Checkpoints in many forms.** Progress is kept in steps, and each checkpoint is a thing in the world that fits the game: a camp, a flag, a buoy, a bench, a cabin, a radio. Reaching one is a small moment with a sound and a light. After a fall or a fail you are back at the last one in seconds, with what you earned.<br>*Test: fail on purpose in every area; you are back at a checkpoint within five seconds, no further than one minute of play behind, and you can name what the checkpoint was.*
+
 ### Choices and risk
 
 - **GP9 · Fast is risky.** The quick way can break something: carry more and you are slower and wider, throw it and it may smash. The safe way always works but takes time.<br>*Test: two ways through the same task, one fast and risky, one slow and safe.*
@@ -1038,6 +1040,10 @@ New findings are written in with their source. A number without a source is mark
 
 - **FX9 · Particles.** Four bursts: sparks, puff, splash, glass.<br>Sparks glow: 4.5 cm, live 0.55 seconds, speed 4.5.<br>Puff is soft grey-blue. Splash goes wherever anything meets wet ground.<br>The number of particles grows with the speed of the hit. A hit shakes the camera by its distance.
 
+- **FX10 · What you earn flies to where it is counted.** A coin, a fish or a part you pick up flies from the world into its counter in the HUD, along a curve, with a rising sound, and the counter bumps and ticks up as it lands. A thing that collects on its own, like a piggy bank or a magnet, pulls the coins in visibly and sends them on to the HUD the same way.<br>*Test: a clip of ten pickups with the HUD in view; every one travels to the counter, and the number changes only as it lands.*
+
+- **FX11 · You see the others' good moments too.** Another player's pickup, hit, catch or purchase has the same burst, motion and sound as your own, smaller with distance, and their tool and load show what they are doing.<br>*Test: watch a friend work from 20 m; you can say what they just got without asking.*
+
 ### The kit
 
 - **K1 · Hands.** The right glove sits low on the right: 10 % of the width when empty, 15 to 25 % with a tool, cut off by the picture's edge.<br>A colour nothing else has: yellow-orange or bright blue. Only a glove, no arm, when the scene is dark.<br>Five states: empty, holding, carrying, using, running. Every action starts with the hand moving there.<br>Long reach: the arm reaches up to 40 % of the width, to touch levers and friends.<br>The left hand may hold its own thing, like a torch, low on the left.<br>Both arms go up only for a big reward.<br>The tool head ends just right of the middle, below the horizon. A sleeve in the vest colour runs off the bottom.<br>Hands hide when riding, lying flat, or in an outside camera.
@@ -1100,6 +1106,8 @@ New findings are written in with their source. A number without a source is mark
 
 - **PF13 · Speed up and stop in a third of a second.** Measure two times in a simulated run, never by feel: from the key or the stick to 90 % of top speed, and from letting go to standing still. Both are 0.35 s or less. Boats, vehicles and swimmers too, where heavy is easy to tune into slow. The move stick's dead zone is rescaled radially: below the dead zone is zero, and from its edge the input starts again at zero and reaches full at the rim, so a small push past the dead zone gives a small, smooth move instead of a jump, and diagonals are as fast as straight lines.<br>*Test: a sim test prints the time to 90 % and the time to stop, at 60 and 120 fps; both are 0.35 s or less. A stick moved slowly from the centre to the rim gives a speed that rises with no step.*
 
+- **PF14 · Graphics settings, with Next-gen as the default.** Graphics tiers from Low to Next-gen. Next-gen is the default and shows the game at its best: full shadows, light, post-processing and draw distance. Every lower tier looks clearly different and runs faster, so a weak computer can drop to 60 fps. If the game holds well under 60 fps for a while, it offers one step down, it never drops on its own.<br>*Test: a fresh start is on Next-gen; four stills from the same spot, one per tier, look clearly different; Low holds 60 fps on the weakest computer we test.*
+
 ## Sound and music
 _Part 19_
 
@@ -1151,6 +1159,8 @@ _Part 19_
 
 - **MU13 · The radio shows what is playing.** Whenever the radio plays, a small compact card shows the song and the artist, with the cover or the game's own picture, a thin bar for how far the song has come, and buttons for pause and next, like a music app's mini player. It slides in when a song starts, then stays small in its corner, and it never covers the middle.<br>*Test: let three songs play; each time the card names the right song, and the bar and the buttons work.*
 
+- **MU14 · Every game starts at 50 % volume.** On the first start the master volume is 50 %, music and effects are balanced under it, and the player's choice is saved from then on. Nobody gets blasted by a game they just opened.<br>*Test: clear the save and start the game; the settings show master 50 %.*
+
 ## UI, HUD and onboarding
 _Part 20_
 
@@ -1201,6 +1211,8 @@ When something has to be a menu, it follows this layout.
 - **U17 · Key hints along the bottom.** Dark key caps and one word: Select, Buy, Leave. Everything works with keyboard and controller.
 
 - **U18 · The game's own coin.** Each game has its own currency, made for that game.
+
+- **U35 · The shop shows only what matters now.** Upgrades for what you own, and the next step of each, nothing more. Far-off things stay hidden, except one teaser of something big. A maxed line folds away.<br>*Test: open the shop at three points in a run; every card shown is something the player could want now, and there are never more than about eight.*
 
 ### Other menus
 
@@ -1319,6 +1331,8 @@ _Part 22_
 - **MP11 · Four players keep the frame rate.** Under 300 live physics bodies per place.
 
 - **MP12 · Every co-op game is tested with one player.** A part built for two, like two people steering, two levers or one holding while one acts, has a solo way that works: the controls switch to one person, or a helper takes the other seat. A co-op game where one player can only turn one way is broken, not hard.<br>*Test: a bot plays alone with the solo controls and reaches the goal of every level, run automatically on each build.*
+
+- **MP13 · Host or join, two buttons.** The multiplayer menu has two big choices: Host game and Join game. Host gives a short room code, four letters, shown large, plus the invite link. Join asks only for the code and a name that is already filled in, and one line says what you keep: your own money and upgrades. In a portal, the party panel does the same with one click.<br>*Test: a new player hosts, reads the code aloud, and a friend joins by typing it, in under 30 seconds.*
 
 ## Guard, load and grow
 _Part 22b_
@@ -1459,6 +1473,8 @@ From a night of putting our games on a web portal. A browser game is held to the
 - **WB18 · The web build looks like the desktop build.** An engine's web export can pick a lower quality level than the desktop by default (in Unity, level 0, Mobile), and one setting there can break the picture: in Unity WebGL a shadow setting on that level dropped every lit draw, so the screen came out pale and the boat was gone. Set the web quality level to the one the desktop uses, and change it only on purpose. After every web build, look at a screenshot taken from that build in a browser, not from the editor.<br>*Test: a screenshot of the web build in a browser and one of the desktop build from the same spot, side by side; the same things are there, lit the same way. Every web build has its screenshot before it ships.*
 
 - **WB19 · A pad touched while loading still works.** In the browser a gamepad is often seen only through the `gamepadconnected` event (Unity WebGL works this way). A pad pressed while the game loads fires that event before the game listens, and the pad stays dead for the whole session. Fix it in the page template: once the game is ready, send `gamepadconnected` again for every pad in `navigator.getGamepads()`. Sending it twice does no harm.<br>*Test: in a browser with a simulated standard gamepad, press a button during loading; after loading the pad moves the player. Do the same with the pad plugged in before the page opens, and after loading.*
+
+- **WB20 · Esc opens the menu on every computer, like a game on Steam.** A press of Esc opens the in-game menu at once, on key down, on Windows and on Mac, in fullscreen and out. Keyboard Lock is asked for again each time fullscreen starts, and only after it has started, so the browser never takes Esc to leave fullscreen. Leaving fullscreen is a long press or a menu button.<br>*Test: on Windows and on Mac, in fullscreen, tap Esc ten times; the menu opens and closes each time, within one frame, and the game stays fullscreen.*
 
 ## Marketing clips
 _Part 23_
