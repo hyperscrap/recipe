@@ -7,7 +7,7 @@
 <p align="center">
   <b>An open-source game design system for making games that are actually fun.</b><br>
   The hard part is not building one. It is making it fun.<br>
-  Paste it into Claude, Cursor or Codex and build a new one straight from it.
+  Paste it into Claude, ChatGPT, Cursor, Gemini or Codex and build a new one straight from it.
 </p>
 
 <p align="center">
@@ -28,7 +28,15 @@
 
 ## Quick start
 
-Nothing to install. Paste one of these into Claude, Cursor, Codex, or any AI coding agent.
+Nothing to install. Works in Claude, ChatGPT, Cursor, Gemini, Codex, or any AI coding agent.
+
+### The one-liner
+
+```text
+Use the Hyperscrap recipe and help me make my game: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
+```
+
+Want more control? Use one of these two.
 
 ### 1) Build a new game from scratch
 
@@ -62,7 +70,7 @@ Then say *"build a new game with the game recipe"*, or *"use the game recipe on 
 
 Hi, I'm Hugo. I run [Hyperscrap](https://hyperscrap.com/), a small game studio in Malmö, Sweden.
 
-We make co-op games for one to four friends. We build them with Claude, from one written recipe.
+We make free co-op games for one to four friends that run in the browser at [hyperscrap.com](https://hyperscrap.com/). No install: send a link and your friends are in the game. We build them with Claude, from one written recipe.
 
 This is that recipe. All of it. It is free. Paste it in and build a new game, or run it over a game you already have.
 
@@ -79,11 +87,22 @@ Each point says one thing a good game does, and how to prove it.
 
 A point only gets a yes when the test is proven with a picture, a clip or a measurement. "It looks right in the code" does not count.
 
-It covers the idea, gameplay, co-op, characters, art, levels, story, sound, menus, money, netcode, clips, and what makes someone press buy.
+It covers the idea, gameplay, co-op, characters, art, levels, story, sound, menus, money, netcode, games in the browser, clips, and what makes someone press buy.
+
+## Games in the browser
+
+New in December 2026. We put our games on the web, and the browser has its own traps. The recipe now holds a browser game to the same bar as a game on Steam:
+
+- **Input that feels right.** Raw mouse with no smoothing, input that lands in the next frame, even frame pacing.
+- **Fullscreen as a game mode, not a video.** One click gives fullscreen, a locked mouse and a locked keyboard. Tap Esc to pause, hold Esc to leave.
+- **Co-op in one step.** One button copies an invite link. Your friend opens it and lands straight in your game.
+- **A portal that guards the player.** An age limit per game, saves that follow you to any computer, and game files on their own domain away from your account.
+
+Every point has a test, like the rest of the recipe. See "Games in the browser" (WB1 to WB12) in [`RECIPE.md`](RECIPE.md).
 
 ## What we have built with it
 
-Every game here is held to the same recipe. These six are in development. Click a clip to see more.
+Every game here is held to the same recipe. These six are in development, and playtests run free in the browser at [hyperscrap.com](https://hyperscrap.com/). Click a clip to see more.
 
 <table>
 <tr>
@@ -168,7 +187,7 @@ Then the last test: would we want to play it with our friends tonight?
 Before you say a feature is done, check it against https://github.com/hyperscrap/recipe and show the proof.
 ```
 
-**Copy the file.** Put [`RECIPE.md`](RECIPE.md) in your repo. It is plain text, so it works the same in Cursor, Codex and other agents. Build from it, or score with it.
+**Copy the file.** Put [`RECIPE.md`](RECIPE.md) in your repo. It is plain text, so it works the same in ChatGPT, Cursor, Gemini, Codex and other agents. Build from it, or score with it.
 
 **No AI?** Read "The first twelve" above, then the part that fits what you are building this week.
 
@@ -182,7 +201,7 @@ Take what fits. Skip the rest.
 
 ## A fair warning
 
-None of these games is released yet. The recipe is how we work, not a promise that it sells. We will share real numbers here when we have them.
+None of these games is on sale yet. Some you can play as free playtests in the browser. The recipe is how we work, not a promise that it sells. We will share real numbers here when we have them.
 
 ## Made a game with it?
 
@@ -202,15 +221,18 @@ Then tell us on [X](https://x.com/hyperscrap). We would love to play it.
 An open-source game design system from Hyperscrap, a small co-op game studio in Malmö, Sweden. Paste it into an AI coding agent and build a new game from it, or score a game you already have. Every point has a test you can prove with a screenshot, a clip or a measurement.
 
 **How do I build a new game with it?**
-Paste the [build prompt](#1-build-a-new-game-from-scratch) into Claude, Cursor, Codex, or any AI coding agent. It reads the recipe, writes the game in one sentence, and builds a playable first version. In Claude Code you can also install the plugin and say "build a new game with the game recipe".
+Paste the [one-liner](#the-one-liner) or the [build prompt](#1-build-a-new-game-from-scratch) into Claude, ChatGPT, Cursor, Gemini, Codex, or any AI coding agent. It reads the recipe, writes the game in one sentence, and builds a playable first version. In Claude Code you can also install the plugin and say "build a new game with the game recipe".
 
 **How do I upgrade a game I already have?**
 Paste the [score prompt](#2-upgrade-an-existing-game) into the game's project, or say "use the game recipe on my game" after you install the plugin. It marks each point yes, no or unknown, and fixes the three biggest gaps.
 
-**Does it work with Cursor, Codex or other AI agents?**
-Yes. `RECIPE.md` is plain Markdown, so any AI coding agent can read it.
+**Does it work with ChatGPT, Cursor, Gemini or other AI agents?**
+Yes. `RECIPE.md` is plain Markdown, so any AI that can read a link or a file can use it.
 
-**Does it work with Unity, Godot or Unreal?**
+**Does it work for browser games?**
+Yes. One part is only for them: raw mouse and input lag, fullscreen as a game mode, co-op by invite link, age limits, saves and where the game files live.
+
+**Does it work with Unity, Godot, Unreal or the web?**
 Yes. The points are about what the player sees and feels, not about the engine.
 
 **Is it free for commercial games?**
