@@ -310,6 +310,10 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP2 · Every unit is a real thing.** Each brick, bill, blade of grass or box is its own object you can touch, carry and throw. Not a bar that fills.<br>*Test: pick up one single unit of the job with your hand.*
 
+- **GP28 · The whole job is one absurd number.** The job has a count so big it is a joke: 1.6 trillion grains, a billion hairs. It sits in short form in one corner (1.6T left), drops with every unit you take, with a small −1 beside it, and the pause menu shows it in full, every digit. The world still shows the job (GP1). The number is the punchline, and the proof that every single unit counts.<br>*Test: take one unit; the number drops by exactly one. The pause menu shows the full count, and it matches the save.*
+
+- **GP29 · The work uncovers the world.** Taking the stuff away shows what was under it: treasure, a path, a door, then something big. Each tenth of the job uncovers something new, and what was deep water or a solid wall an hour ago is a place to stand. The finds are counted (I6), and deep down something starts to move (ST20).<br>*Test: ten stills from the same camera, one per tenth of the job; each shows at least one thing that was hidden in the one before.*
+
 - **GP3 · One verb first.** The main verb is fun in an empty room with nothing to win. Other verbs come only after that.<br>*Test: 30 seconds of only the verb, and you want to go on.*
 
 - **GP4 · Three loops.** The 5 second loop: do the verb, get an answer.<br>The 10 minute loop: finish a job, get paid, buy one thing.<br>The 2 hour loop: the big build, the secret, the other game at the end.<br>Each loop has its own reward.<br>*Test: name the reward of each loop in one line.*
@@ -350,7 +354,7 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP17 · No dead time.** No walk back longer than 15 seconds. You come back near where you fell. Nothing makes you wait with empty hands.<br>*Test: the longest stretch without an action in a played job.*
 
-- **GP18 · You can never get stuck.** Every vehicle can be left. Every stuck thing can be pushed or dragged by hand. Running out of something has a slow way out.<br>*Test: a bot tries every trapped state it can find and always gets out.*
+- **GP18 · You can never get stuck.** Every vehicle can be left. Every stuck thing can be pushed or dragged by hand. Running out of something has a slow way out. If all else fails, holding one key for three seconds puts the player back on the last safe ground, with everything they carry.<br>*Test: a bot tries every trapped state it can find and always gets out. The hold key works from inside every hole and gap we can find.*
 
 - **GP19 · The last bit is easy to find.** When little is left, the world shows where: it glints, it moves, it makes a sound. Nobody hunts for the last one percent.<br>*Test: time from 95 % to 100 % is not longer than from 85 % to 95 %.*
 
@@ -531,7 +535,7 @@ _Part 10_
 
 - **R1 · No signs that explain.** The game is understood from shape, colour, light, sound and what things do when you touch them. If a thing needs a sign, rebuild the thing. Text that belongs in the world can stay: a shop name, a price tag. At most one joke sign per room.<br>*Test: a new player finds the job in 30 seconds without reading anything.*
 
-- **R2 · No cutscenes.** The story is in the world and in what the players do.<br>*Test: control is never taken from the player.*
+- **R2 · No cutscenes.** The story is in the world and in what the players do. The one exception is the short opening (SY14).<br>*Test: after the opening, control is never taken from the player.*
 
 - **R3 · Real ragdoll.** A thrown player is a jointed body that hits things, keeps the speed of the throw and gets up softly. Same on every machine.<br>*Test: a clip in motion, not a still.*
 
@@ -595,6 +599,8 @@ Tivolit and the meteorite game hold our best characters so far.
 - **CH17 · Our own characters and voices.** Own characters and jokes. Never copyrighted memes or sounds. Never a real person's voice.
 
 - **CH18 · Short barks, with subtitles.** Characters speak in one to four words at the moment something happens: a warning, a cheer, a complaint. Never a speech. Each bark has a subtitle that can be turned off, and the same line never plays twice in a row.<br>*Test: ten minutes of play; list every bark heard, with its subtitle on screen.*
+
+- **CH19 · One house figure in every game.** All our games share one kind of figure: the same body, the same eyes and the same way of moving, dressed for each game with a hat and clothes (CH7). It is on the cover, in the opening and in the players' hands, so one picture is enough to know whose game it is.<br>*Test: the covers of three of our games side by side; a stranger says they come from the same studio.*
 
 ### How a character is judged
 
@@ -872,9 +878,13 @@ _Part 16_
 
 - **SY13 · Lore is found, never told.** One line on a thing you collect. Nobody has to read it.
 
+- **SY14 · A thirty-second opening.** The first time a save starts, a short film sets up the situation. At most five shots and thirty seconds, in the game's own world with its own figures. One short, dry line under each shot, and at least one shot with no words at all. "Hold Space to skip" shows from the first frame. The last shot is the figure doing the game's verb on the spot where play begins, and then the player is in. It never plays again for that save.<br>*Test: time it; under 30 seconds and five shots or fewer, skip works from the first frame, and the first frame of play is the place the last shot showed.*
+
+- **SY15 · The cover asks, the ending answers.** The thing the cover picture hints at (the shape in the ice, what lies under the sand) is shown for real at the end, as a big moment in the world that the crew watches and can walk up to. An ending that is only a card is too little (PL11 comes after it).<br>*Test: the cover beside a still of the ending; the same thing is in both, and in the ending it stands in the world at full size.*
+
 ### Story without cutscenes
 
-- **ST1 · Almost never a cutscene.** The player keeps control. The camera is never taken. It should feel free.<br>*Test: control is never taken from the player.*
+- **ST1 · Almost never a cutscene.** The player keeps control. The camera is never taken. It should feel free. The one exception is the short opening (SY14).<br>*Test: after the opening, control is never taken from the player.*
 
 - **ST2 · Big moments happen while you play.** A big find is shown in the world: sound, particles, a voice or a figure calling out, or the one goal line.
 
@@ -1178,7 +1188,7 @@ During the core action the screen is clean: the aim dot and nothing else (L1). T
 
 - **U1 · The world fills the screen.** The middle stays empty. The HUD sits in the four corners and in the middle at the top and bottom.
 
-- **U2 · No panels or boxes.** Text and icons float with a soft shadow.
+- **U2 · No plain panels or boxes.** Text and icons float with a soft shadow, or sit on small plates made of the game's own material (U36), with uneven, hand-cut edges. Never a grey, glass or square web box.
 
 - **U3 · Every corner has one job.** For example, money bottom right and the tool bottom left.
 
@@ -1198,13 +1208,17 @@ During the core action the screen is clean: the aim dot and nothing else (L1). T
 
 - **U34 · Every icon has a tooltip.** Hovering or focusing any icon, in the game and on the portal, shows a short, good-looking tooltip after about a third of a second: one or two words, the key if it has one, in the game's font and colours, never the browser's plain title box. It never covers the thing it explains, and it works with a controller too.<br>*Test: hover every icon in the HUD, the menus and the portal; each shows its tooltip, none is cut off at a screen edge, and none uses the browser's own.*
 
+- **U42 · The prompt says what the press will do.** Aim at anything you can use, and a small plate shows by the aim dot: its name, the key, and the exact result with its numbers ("E · Sell for 12 coins"). A machine also shows its state ("melting: 3 s left"). One more hint sits in a fixed corner and names the single next thing the player can do ("Look down at the sand", then "Pick up"). Both show only while they apply. This is not a sign (U26): it is on the screen, not in the world, and it is gone when you look away.<br>*Test: aim at every usable thing in the game; each prompt names the key and the result, and the number in it is the number you get.*
+
+- **U45 · A small compass to the place you need.** When the place you need next (the base, the buyer, the goal) is far away, a small plate at the top shows its picture and the metres to it. The plate slides along the top edge to sit in the direction of the place, and when the place is behind you or off the screen, an arrow on the plate points the way to turn. It fades out when you look straight at the place and can see it, and when you are within about ten metres, and it comes back when you are far away again. One place at a time, never a row of markers.<br>*Test: walk 60 metres from the base and turn all the way round; the plate follows, the arrow shows when the base is off screen, the metres are right, and the plate is gone when you look at the base up close.*
+
 ### Upgrade menus and shops
 
 When something has to be a menu, it follows this layout.
 
 - **U10 · The menu is a thing in the world.** A terminal, a kiosk, a tool wall, in the game's own theme. The band along the top of the frame is each game's own detail, taken from its own world.
 
-- **U11 · The top row.** A big heading on the left. The money in its own panel on the right, with one big button for what you do most, like Sell.
+- **U11 · The top row.** A big heading on the left. The money in its own panel on the right, with one big button for what you do most, like Sell. A small line says the rate, like "1 coin a grain".
 
 - **U12 · Tabs.** One tab per kind of upgrade, along the top. The chosen tab has the accent colour. A dot on a tab means something new can be bought there.
 
@@ -1220,7 +1234,7 @@ When something has to be a menu, it follows this layout.
 
 - **U18 · The game's own coin.** Each game has its own currency, made for that game.
 
-- **U35 · The shop shows only what matters now.** Upgrades for what you own, and the next step of each, nothing more. Far-off things stay hidden, except one teaser of something big. A maxed line folds away.<br>*Test: open the shop at three points in a run; every card shown is something the player could want now, and there are never more than about eight.*
+- **U35 · The shop shows only what matters now.** Upgrades for what you own, and the next step of each, nothing more. Far-off things stay hidden, except one teaser of something big. Everything further off folds into one card that says how many there are and what opens them ("6 more locked · needs the Shovel"). A maxed line folds away.<br>*Test: open the shop at three points in a run; every card shown is something the player could want now, and there are never more than about eight.*
 
 - **U36 · Menus made of the world.** Buttons and panels are built from the game's own material: planks, ice, metal, cloth, with thick outlines, a soft drop and a big round font. The title logo is drawn for the game, and the start menu sits over a live view of the world. It should look like a shop-bought game, never like a web form.<br>*Test: put the start menu and the shop next to a well-selling game in the same genre; ours looks at least as finished, and nothing in it is a plain grey box.*
 
@@ -1236,7 +1250,7 @@ When something has to be a menu, it follows this layout.
 
 - **U19 · Few choices, grouped.** For example Continue, Play, Online, Settings, Quit, with the modes one step down. Never a long list of every mode.
 
-- **U41 · A pause menu with five buttons.** Continue, Play with a friend, Settings, Report a bug, Quit, in that order, with Continue already chosen. Every setting lives behind Settings, never loose in the pause menu.<br>*Test: open the pause menu; it shows those five and nothing else, and Esc or one press of Continue puts you back in play.*
+- **U41 · A pause menu with five buttons.** Continue, Play with a friend, Settings, Report a bug, Quit, in that order, with Continue already chosen. Every setting lives behind Settings, never loose in the pause menu. Above the buttons, one line says how much of the job is left, in full (GP28), and one says when the game last saved ("Saved 27 s ago").<br>*Test: open the pause menu; it shows those two lines, those five buttons and nothing else, and Esc or one press of Continue puts you back in play.*
 
 - **U20 · One look for all menus.** The same frame as the shop, with the game's own detail on top. The same font, buttons and accent colour, so the whole game feels like one thing.
 
@@ -1245,6 +1259,10 @@ When something has to be a menu, it follows this layout.
 - **U22 · Short, soft motion.** Fade in over 0.15 to 0.3 seconds. Numbers count up. Buttons bounce. Transitions and swipes are soft.
 
 - **U30 · Field of view is a setting in every game.** A field of view slider sits in the picture settings of every game with a 3D camera, from about 60° to 110°, with the game's own value as the default (AR24 for first person). It changes at once while you drag it, is saved, and follows the player to the next session. The hands and the tool in first person keep their own fixed view, so they never stretch.<br>*Test: drag the slider from end to end during play; the view changes live, nothing breaks or clips at either end, and the value is still there after a restart.*
+
+- **U43 · Settings fit on one screen.** One page with no tabs and about nine rows: mouse sensitivity, invert Y, field of view, master, music and sound volume, graphics quality, fullscreen, language. Every row changes at once while you drag it and shows its value as a number. It opens from the main menu and from pause, on top of the live game, and Esc goes back. Key rebinding, where a game has it, is one step down.<br>*Test: change every setting with only the keyboard, then with only the mouse; each one shows live, and all are still there after a restart.*
+
+- **U44 · A few languages from the start.** Every word the player reads comes from one table, never from the code. English is written first (N13). The game ships with at least five languages, picks the browser's on the first start, and has the choice in Settings. The font has every letter those languages need, and the panels hold the longest one.<br>*Test: play the first ten minutes in each language; nothing is cut off, nothing is left in English, and no letter shows as an empty box.*
 
 - **U31 · The main menu sits on the live game.** The first screen shows the game's own world moving behind the menu: a slow camera over the real level, its weather and its lights, never a flat colour or a still. A logo made for the game, in the game's font and colours. Few buttons (U19): Play, Play with a friend, Settings, Quit where there is something to quit to. Buttons answer the pointer: they move a little, light up and make a small soft sound on hover and a firmer one on press. A quiet song from the game fades in and fades out on Play. Settings opens on top of the same view. The menu works with mouse, keyboard and controller, and one button is already chosen when it opens. The HUD waits until Play. On the web, the start page is this menu and shows it while the game is still loading.<br>*Test: a still of the menu next to a still of the game; a stranger can tell what the game is and that it is alive. Then drive the whole menu with only a controller, and only a keyboard.*
 
@@ -1308,6 +1326,10 @@ _Part 21_
 - **EC21 · A to-do card and the distance to the goal.** A small card lists the one to three things to do now, ticks them off with a sound, and the goal in the world shows how far it is, in metres or steps.<br>*Test: at any moment of the first hour, a still shows the current task and the distance to it.*
 
 - **EC22 · Achievements as small toasts.** An achievement slides in at the edge, with an icon, a name and a short sound, and leaves on its own after a few seconds. It never covers the middle or stops play.<br>*Test: trigger five in a row; play goes on, the middle stays clear, and each toast reads in one glance.*
+
+- **EC23 · Three bottlenecks, three ladders.** What slows the player is always one of three things: how fast they take, how much they carry, or how fast the base turns it into money. Each has its own ladder and its own tab in the shop, with a small fourth for the body (walking speed, reach). The HUD shows which one is full right now, like FULL in the accent colour on the carry meter, so the player knows which ladder to buy on next.<br>*Test: ask a player after ten minutes what slows them down; they name it, and the shop has a tab for it.*
+
+- **EC24 · The first price is three.** The first upgrade costs about three rounds of the loop, so it is bought inside the first two minutes. The second costs about ten times that. The rate is simple enough to count in your head ("1 coin a grain"), and the shop says it.<br>*Test: a new player owns the first upgrade before two minutes and the second before ten.*
 
 ### Length
 
@@ -1450,6 +1472,8 @@ From a real playtest of Hot Beans. It holds for every game.
 
 - **K19 · Continue is the first button.** The main menu opens with Continue on top for the latest save, with a one-line summary: how far, how much money, which tool. A Saves screen lists the other saves with the same summary and the date, and each can be loaded, deleted (after one confirm) or started fresh. New game makes a new save and never overwrites an old one. Saves sync through the portal (WB11), so the list is the same on every computer.<br>*Test: make three saves; Continue starts the newest in one press, the Saves screen loads, deletes and starts a new one, and the same list shows on a second computer.*
 
+- **K20 · A save is never lost.** The game saves by itself at least every 30 seconds and at every purchase. It writes the new save beside the old one and swaps only when the write is whole, and it keeps the two before it. A new version of the game reads old saves. If a save cannot be read, the game loads the one before and says so. It never starts from zero in silence.<br>*Test: close the tab in the middle of a save, twenty times; every restart loads a whole save at most 30 seconds old. Load a save from each of the last three versions; each one opens.*
+
 ## The idea, before we build
 _Part 22d_
 
@@ -1535,6 +1559,14 @@ From a night of putting our games on a web portal. A browser game is held to the
 - **WB20 · Esc opens the menu on every computer, like a game on Steam.** A press of Esc opens the in-game menu at once, on key down, on Windows and on Mac, in fullscreen and out. Keyboard Lock is asked for again each time fullscreen starts, and only after it has started, so the browser never takes Esc to leave fullscreen. Leaving fullscreen is a long press or a menu button.<br>*Test: on Windows and on Mac, in fullscreen, tap Esc ten times; the menu opens and closes each time, within one frame, and the game stays fullscreen.*
 
 - **WB21 · A loader in three steps.** First a calm waiting screen with the game's name and art, then a bar with the real percentage, then a short start animation on the bar as the game comes alive. Never a blank screen, never a bar that sits still for long without a sign of life.<br>*Test: film a load on a slow connection; every second shows something moving, and the end has its start animation.*
+
+- **WB22 · The loading picture is the cover.** The waiting screen is one painted picture that shows the figures, the verb and the question of the game. The portal's loader and the game's own loading screen use the same picture, so nothing jumps when one hands over to the other. While it loads, short lines teach the loop, one at a time ("The furnace melts your sand into glass"). If the first start is slow, a line says so and why. The menu is up within 30 seconds on a first visit on a normal connection, and within 10 on a return visit.<br>*Test: film a first and a second load; the picture is the same from portal to game, at least two tips show, and the times are under 30 and 10 seconds.*
+
+- **WB23 · When the game is not listening, it says so.** If the game has lost the mouse or the keys (the player clicked outside it, or came back from another tab), the picture dims and big words say "Click to play". One click anywhere puts the player back in the same moment, with no menu in between. Alone, the game is paused meanwhile.<br>*Test: click outside the game, then switch tab and come back; each time the words show at once, and one click resumes.*
+
+- **WB24 · The game's page says what to expect.** Above the description sits a fixed row of facts: genre, players, time to finish, input, platform and age limit (WB10). The description is plain and honest: the job in one sentence, how you start, the ladder by name, what shows up as you go, and how long the whole game takes. Play is one button and works without an account. Players can comment under it, and the studio reads those like bug reports (WB17).<br>*Test: a stranger reads the page for 20 seconds and can say what you do, with how many, for how long and on what. Press Play signed out; the game starts.*
+
+- **WB25 · Every build has its own address.** Each version of a game lives at its own path (…/the-game/1.0.11/), is cached for good and is never changed after upload. The portal points at the newest, so going back is one switch, and nobody gets half an old build and half a new one. The frame allows what a game needs: fullscreen, pointer lock, gamepad, sound, keeping the screen awake, and the isolation that threads need.<br>*Test: upload a new version while someone plays the old; their game keeps running whole. Point back to the old one; it loads. Play five minutes with only a pad; the screen never dims.*
 
 ## Marketing clips
 _Part 23_
@@ -1629,6 +1661,8 @@ _Part 24_
 - **Q9 · A score for every point.** The latest build is scored 1 to 5 on each of the 13 points of the bar, from stills, clips and bot data.
 
 - **Q15 · A strong reviewer before release, a builder for the fixes.** Before a game ships, the strongest model you have plays and scores it against the whole recipe, with proof for each point (we use Fable for the review). It writes the gaps worst first into the game's audit file. The fixes are then built by a model that is good at building (we use Opus), and the reviewer looks again once they land. The one who built a thing is never the only one who judges it.<br>*Test: the game has an audit file from a strong reviewer dated after the last big change, and every P0 in it is fixed with proof.*
+
+- **Q16 · Three computers, three browsers.** Before release the web build is played on a weak school laptop, an ordinary laptop with built-in graphics and a gaming computer, in Chrome, Safari and Firefox. Each gets ten minutes of play and a screenshot. A grey square over the picture, a missing shadow or a key the browser steals on any of them is a P0.<br>*Test: one screenshot per computer and browser, with the frame rate and the graphics tier written on each (PF14); none shows a broken picture.*
 
 ### Ready to sell
 
