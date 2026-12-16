@@ -322,7 +322,7 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP8 · Movement forgives.** A jump still works a moment after you left the edge. A press a moment too early still counts. Start values: 0.1 seconds each. Tune by feel.<br>*Test: ten jumps on a narrow edge; no miss feels unfair.*
 
-- **GP9 · A jump you steer, with a little push.** In the air the stick still steers: about 60 % of the ground's grip, so you can fix a jump halfway, but you can't fly. A jump with the stick held adds a small push along it, about 1 m/s. The ground brakes it back to the walk on landing, so hops never stack into speed.<br>*Test: jump onto a box one step to the side and correct in the air; ten running hops in a row end at the run speed.*
+- **GP25 · A jump you steer, with a little push.** In the air the stick still steers: about 60 % of the ground's grip, so you can fix a jump halfway, but you can't fly. A jump with the stick held adds a small push along it, about 1 m/s. The ground brakes it back to the walk on landing, so hops never stack into speed.<br>*Test: jump onto a box one step to the side and correct in the air; ten running hops in a row end at the run speed.*
 
 ### Choices and risk
 
