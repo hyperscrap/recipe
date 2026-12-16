@@ -64,7 +64,7 @@ Made a browser game and want it on [hyperscrap.com](https://hyperscrap.com/)? Pa
 ```text
 Prepare my game for Hyperscrap, using the Hyperscrap Recipe: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
 
-Read "Games in the browser" (WB1 to WB14). Make the game a web build that runs from its own folder with relative paths and no server of its own. Connect it to the Hyperscrap portal with the SDK described at https://hyperscrap.com/docs: report loading, await Hyperscrap.ready() and use the name and room it gives you, save and load through Hyperscrap.save and Hyperscrap.load, register the room with Hyperscrap.room and open Hyperscrap.party() for "Play with a friend" (Hyperscrap.invite() outside the portal), save on "saveNow" and pause on "pause", and call Hyperscrap.quit() when the player leaves. Keep it working on its own when there is no portal. Then check WB1 to WB14 and show proof for each: raw mouse, input lag, fullscreen with Esc, invite link, save on another computer.
+Read "Games in the browser" (WB1 to WB17). Make the game a web build that runs from its own folder with relative paths and no server of its own. Connect it to the Hyperscrap portal with the SDK described at https://hyperscrap.com/docs: report loading, await Hyperscrap.ready() and use the name and room it gives you, save and load through Hyperscrap.save and Hyperscrap.load, register the room with Hyperscrap.room and open Hyperscrap.party() for "Play with a friend" (Hyperscrap.invite() outside the portal), save on "saveNow" and pause on "pause", and call Hyperscrap.quit() when the player leaves. Keep it working on its own when there is no portal. Then check WB1 to WB17 and show proof for each: raw mouse, input lag, fullscreen with Esc, invite link, save on another computer.
 ```
 
 The full contract and the SDK are in the [portal docs](https://hyperscrap.com/docs).
@@ -112,7 +112,7 @@ New in December 2026. We put our games on the web, and the browser has its own t
 
 - **Ready for the portal.** One small script: ready (name and room), save and load, an invite link, and quit. See the [portal docs](https://hyperscrap.com/docs).
 
-Every point has a test, like the rest of the recipe. See "Games in the browser" (WB1 to WB14) in [`RECIPE.md`](RECIPE.md).
+Every point has a test, like the rest of the recipe. See "Games in the browser" (WB1 to WB17) in [`RECIPE.md`](RECIPE.md).
 
 ## What we have built with it
 

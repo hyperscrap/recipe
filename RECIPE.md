@@ -431,6 +431,7 @@ The first list is in every game. From the second, each game takes what fits.
 9. An end card with one dry award per player.
 10. Two hours of new things on the first run.
 11. Controller and keyboard, a save file, sound and picture settings, a field of view slider, and no frame cap.
+12. A "Report a bug" button, tooltips on every icon, and a ring on everything that takes time.
 
 ### Pick what fits
 
@@ -1142,6 +1143,8 @@ _Part 19_
 
 - **MU12 · Players may bring their own.** If the radio can play the player’s own files, a switch turns that off for streaming.
 
+- **MU13 · The radio shows what is playing.** Whenever the radio plays, a small compact card shows the song and the artist, with the cover or the game's own picture, a thin bar for how far the song has come, and buttons for pause and next, like a music app's mini player. It slides in when a song starts, then stays small in its corner, and it never covers the middle.<br>*Test: let three songs play; each time the card names the right song, and the bar and the buttons work.*
+
 ## UI, HUD and onboarding
 _Part 20_
 
@@ -1166,6 +1169,10 @@ During the core action the screen is clean: the aim dot and nothing else (L1). T
 - **U8 · Short numbers.** Big numbers are shortened: 12.3K, 1.2M.
 
 - **U9 · Almost no text.** Names and price tags.<br>*Test: at most five words on screen during play, names not counted.*
+
+- **U33 · Time you wait on shows as a ring.** Every action that takes time (cooking, charging, repairing, a cooldown, an automatic step) shows a small round progress ring on the thing or beside the aim dot, filling up, with the seconds left in the middle. Nothing happens silently on its own: when it is done, there is a sound and the thing changes (U29).<br>*Test: start every timed action in the game; each shows a ring with seconds that count down, and ends with a sound.*
+
+- **U34 · Every icon has a tooltip.** Hovering or focusing any icon, in the game and on the portal, shows a short, good-looking tooltip after about a third of a second: one or two words, the key if it has one, in the game's font and colours, never the browser's plain title box. It never covers the thing it explains, and it works with a controller too.<br>*Test: hover every icon in the HUD, the menus and the portal; each shows its tooltip, none is cut off at a screen edge, and none uses the browser's own.*
 
 ### Upgrade menus and shops
 
@@ -1203,9 +1210,11 @@ When something has to be a menu, it follows this layout.
 
 - **U31 · The main menu sits on the live game.** The first screen shows the game's own world moving behind the menu: a slow camera over the real level, its weather and its lights, never a flat colour or a still. A logo made for the game, in the game's font and colours. Few buttons (U19): Play, Play with a friend, Settings, Quit where there is something to quit to. Buttons answer the pointer: they move a little, light up and make a small soft sound on hover and a firmer one on press. A quiet song from the game fades in and fades out on Play. Settings opens on top of the same view. The menu works with mouse, keyboard and controller, and one button is already chosen when it opens. The HUD waits until Play. On the web, the start page is this menu and shows it while the game is still loading.<br>*Test: a still of the menu next to a still of the game; a stranger can tell what the game is and that it is alive. Then drive the whole menu with only a controller, and only a keyboard.*
 
+- **U32 · Controller support is clear per game.** Each game says whether it plays with a controller. Where it does, the whole game works with one: menus, play, shops and co-op invites, and the key hints switch to the controller's buttons the moment it is touched. On the web, the portal's "Connect controller" finds it before the game starts. A game that does not support one is marked plainly on its page and in its menu, so nobody plugs one in and wonders.<br>*Test: play from the menu to the end of a round with only a controller, and see the hints change when you switch. On a game without support, the mark is on the page and the menu.*
+
 ### Onboarding
 
-- **U23 · Playing within 60 seconds.** No long intros and no walls of text.
+- **U23 · Playing within 60 seconds.** No long intros and no walls of text. Intro text is short and simple: at most two short sentences on a screen, in words a ten-year-old knows, and the player can skip it.<br>*Test: read every intro screen aloud; none takes more than ten seconds.*
 
 - **U24 · The game takes the player by the hand.** Every moment of the first run has a clear next step, shown in the world or on the one goal line. Never a wall of text. The game points, the player does, the game answers at once.<br>*Test: a new player always knows the next step.*
 
@@ -1355,6 +1364,8 @@ From a real playtest of Hot Beans. It holds for every game.
 
 - **K9 · Throw is on Q in every game.** Tap Q or hold Q to throw. No other key throws, and Q does nothing else.<br>*Test: throw short and long with Q alone; no card names an old key.*
 
+- **K16 · A click on a station never walks you there.** Clicking a station, a machine or a thing to work on never takes over the body and slides the player slowly toward it. If the work needs you close, you are moved into place at once (a snap in one frame, with a short sound), or the click only works within reach and the edge (K2) says so. The player keeps the camera and the keys the whole time.<br>*Test: click every station from just outside reach and from right next to it; the player is never pulled along, and is working within one frame or told plainly it is too far.*
+
 ## The idea, before we build
 _Part 22d_
 
@@ -1401,6 +1412,8 @@ From a night of putting our games on a web portal. A browser game is held to the
 
 - **WB4 · Even frame pacing.** One `requestAnimationFrame` loop drives everything, and time between frames comes from its timestamp. No `setTimeout` or `setInterval` loops, and no work that blocks a frame now and then (loading, garbage, shader builds mid-game). The game runs at the screen's own rate, with no cap (PF6).<br>*Test: record frame times for one minute of play; no frame takes more than twice the median.*
 
+- **WB15 · Let go of every key when focus goes.** When the window loses focus, the tab is hidden, the pointer lock is lost or a menu or overlay opens, the game drops every held key, button and mouse button at once. A key that was down when focus left is never still held when it comes back; the browser does not send its release. This holds in a desktop build too, on Alt+Tab.<br>*Test: hold W, then Alt+Tab, click outside the game, press Esc to lose pointer lock and open the portal panel, each time letting go of W while away; when you come back the player stands still every time.*
+
 ### Fullscreen as a game mode
 
 - **WB5 · Fullscreen is a game mode, not a video.** One button puts the game in fullscreen, locks the mouse and locks the keyboard (Keyboard Lock with Escape), all from the same click. The fullscreen element is the game, not a page or a player around it. Esc works in the game as the pause key; holding Esc leaves fullscreen, and the browser says so.<br>*Test: press fullscreen; one tap of Esc opens the pause menu and the game stays fullscreen; holding Esc leaves it; nothing of the web page shows at any point.*
@@ -1426,6 +1439,10 @@ From a night of putting our games on a web portal. A browser game is held to the
 - **WB13 · Ready for the portal.** A game speaks to the portal through one small script and nothing else: it says how far loading has come, waits for **ready** (the player's name, picture, language, room and sound), **saves** and **loads** through the portal, tells the portal its **room** code, asks it for the **invite** link a friend opens to land in that room, and **quits** back to the portal. It also saves when the portal says so and pauses when the tab is hidden. If the portal gives no invite link, the game builds one from `?room=` in the address. Without the portal around it, the game still runs on its own, with a local save and a plain name. The full contract is at [hyperscrap.com/docs](https://hyperscrap.com/docs).<br>*Test: start the game inside the portal; it shows the player's name, a friend joins with the invite link, a save made there loads on another computer, and quit lands on the portal. Then open the game file alone; it still starts and plays.*
 
 - **WB14 · In the portal, its party panel invites.** Inside the portal, "Play with a friend" calls `Hyperscrap.party()`: the page opens its party panel, copies the link at once and shows who is in. The game shows no link screen of its own. It opens its room when the panel asks (`party`), tells the page the room with the number of players and their names (`Hyperscrap.room`) and tells it again whenever someone joins or leaves, and joins a room when the page says `join`. The online sign-in starts while the menu shows, so the room is ready a moment after the click. Outside the portal, the game's own one-button link (WB7) is the fallback.<br>*Test: in the portal, time from the click to "Copied" (under half a second) and to a room (under three seconds); a friend opens the copied link and lands in the town, and the panel lists both.*
+
+- **WB16 · The portal never covers the game's own clicks.** The portal's buttons, panels and notes sit outside the game's frame or in a corner the game leaves free, and they only catch the pointer where they are drawn. A closed or empty layer lets every click and every key through. While a portal panel is open the game pauses its input (WB15), and closing the panel gives the game its pointer back.<br>*Test: with every portal layer closed and open, click every button in the game's menus and every corner of the game; each click reaches the game, and nothing in the game is under a portal button.*
+
+- **WB17 · Errors and bugs reach the studio.** The game sends its own errors (uncaught errors, failed loads, a crash in the network code) through the portal script, with the game, its version, the browser and the last few lines of its log. A "Report a bug" button in the pause menu and in the portal sends a short note from the player with the same details and, where it fits, a still. Both land in the studio's own inbox, sorted by game and version, never only in the player's console.<br>*Test: throw an error on purpose and send one report from the pause menu; both show up in the studio's inbox within a minute, with the game, version and log.*
 
 ## Marketing clips
 _Part 23_
@@ -1485,6 +1502,8 @@ _Part 24_
 
 - **Q6 · Nothing to walk through or get stuck in.** Collision everywhere.<br>*Test: a bot runs into every big thing and fails if it ends up inside it or under the floor.*
 
+- **Q14 · Play several whole rounds in a row after every fix.** After a fix, play at least three full rounds or days back to back without a restart: start, finish, the end card, the next start. Anything that does not reset between rounds is a P0 bug, the worst kind: a pick you cannot pick again, a basket that shows 100 % but is empty, a timer, a score or a held item from the last round. Every round starts the same as the first.<br>*Test: a bot plays three rounds in a row and compares the state at the start of each; every value matches round one. A person then plays the same three rounds and nothing is stuck.*
+
 ### Before a still is shown
 
 1. Open the still yourself, at full size.
@@ -1516,6 +1535,8 @@ _Part 24_
 - **Q8 · Compare with games that work.** Always with a game that sells, never only with our own last build.
 
 - **Q9 · A score for every point.** The latest build is scored 1 to 5 on each of the 13 points of the bar, from stills, clips and bot data.
+
+- **Q15 · A strong reviewer before release, a builder for the fixes.** Before a game ships, the strongest model you have plays and scores it against the whole recipe, with proof for each point (we use Fable for the review). It writes the gaps worst first into the game's audit file. The fixes are then built by a model that is good at building (we use Opus), and the reviewer looks again once they land. The one who built a thing is never the only one who judges it.<br>*Test: the game has an audit file from a strong reviewer dated after the last big change, and every P0 in it is fixed with proof.*
 
 ### Ready to sell
 
