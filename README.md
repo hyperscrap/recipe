@@ -8,8 +8,8 @@
 
 <p align="center">
   <b>An open-source game design system for making games that are actually fun.</b><br>
-  The hard part is not building one. It is making it fun.<br>
-  Paste it into Claude, ChatGPT, Cursor, Gemini or Codex and build a new one straight from it.
+  Start with a move someone wants to try twice.<br>
+  Try the same playable moment before and after one change.
 </p>
 
 <p align="center">
@@ -30,46 +30,31 @@
 
 ## Quick start
 
-Nothing to install. Works in Claude, ChatGPT, Cursor, Gemini, Codex, or any AI coding agent.
+Open [the interactive guide](https://hyperscrap.com/recipe) or read [RECIPE.md](RECIPE.md). Choose the game, the platform and the shortest stretch that would tell you something useful. Work on one game at a time.
 
 ### The one-liner
 
 ```text
-Use the Game Recipe and help me make my game: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
+Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md in this game project. Start with one playable moment. Find the first place a player hesitates, loses control or risks losing progress. Tell me what they tried, what happened and what you expect instead. Choose one change, test it on the same route and show the result. Mark anything you could not verify as unknown. Stay within the changes I have authorised.
 ```
-
-Want more control? Use one of these two.
 
 ### 1) Build a new game from scratch
 
 ```text
-Build a new game from the Game Recipe: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
-
-Read "The first twelve" and "The bar" before you write code. Write the game in one sentence, then build a playable first version in this folder. Do not copy Hot Beans or any existing game. Skip the co-op points only if I asked for single player. Show proof before you call a point done: a screenshot, a clip or a measurement.
+Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md. Start with my idea in one sentence. Build the smallest playable sequence where my idea could fail. Use familiar controls and an original decision. Give the player a second attempt, a visible result and a clean stop. Test the modes the game promises. Tell me what needs a real player.
 ```
-
-Put your own one-sentence idea on the first line if you already have one.
 
 ### 2) Upgrade an existing game
 
-Paste this inside the game's project:
-
 ```text
-Use the Game Recipe to score my game: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
-Mark each point yes, no or unknown, and only say yes with proof. Then fix the three most important gaps.
+Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md. Read “Start with one playable moment” and “When it feels wrong”. Describe a problem in the version a player gets. Keep the route and reward the same. Try one change that could prove your diagnosis wrong. Compare both attempts, check an interruption and a return, then keep, revise or drop the change. Preserve unrelated work.
 ```
 
 ### 3) Prepare a game for Hyperscrap
 
-Made a browser game and want it on [hyperscrap.com](https://hyperscrap.com/)? Paste this inside the game's project first:
-
 ```text
-Prepare my game for Hyperscrap, using the Game Recipe: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
-
-Read "Games in the browser" (WB1 to WB17). Make the game a web build that runs from its own folder with relative paths and no server of its own. Connect it to the Hyperscrap portal with the SDK described at https://hyperscrap.com/docs: report loading, await Hyperscrap.ready() and use the name and room it gives you, save and load through Hyperscrap.save and Hyperscrap.load, register the room with Hyperscrap.room and open Hyperscrap.party() for "Play with a friend" (Hyperscrap.invite() outside the portal), save on "saveNow" and pause on "pause", and call Hyperscrap.quit() when the player leaves. Keep it working on its own when there is no portal. Then check WB1 to WB17 and show proof for each: raw mouse, input lag, fullscreen with Esc, invite link, save on another computer.
+Read “Games in the browser” in https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md and the current SDK contract at https://hyperscrap.com/docs. Check cold start, input, pause and resume, local saves, recovery and the exact modes advertised. Try a real invitation with two clients if co-op is offered. Verify account transfer on a second device before promising it. Prepare the game locally and report what is still unverified.
 ```
-
-The full contract and the SDK are in the [portal docs](https://hyperscrap.com/docs).
 
 **Want it always on in Claude Code?** Install it as a plugin:
 
@@ -92,33 +77,23 @@ If it helps you, a ⭐ helps us. It is how other developers find it.
 
 ## What it is
 
-The system we use to make a game fun, from the first sentence to the clip that sells it.
+Version 1.10.0 includes 626 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
 
-Each point says one thing a good game does, and how to prove it.
+> **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.
+>
+> Give the player thirty seconds with one object. Let them stop. Record what they tried and whether they start another attempt without a prompt.
 
-> **GP3 · One verb first.** The main verb is fun in an empty room with nothing to win. Other verbs come only after that.
-> *Test: 30 seconds of only the verb, and you want to go on.*
-
-A point only gets a yes when the test is proven with a picture, a clip or a measurement. "It looks right in the code" does not count.
-
-It covers the idea, gameplay, co-op, characters, art, levels, story, sound, menus, money, netcode, games in the browser, clips, and what makes someone press buy.
+A screenshot shows layout. A recording shows movement. A measurement shows timing. To see what players learn, let them play. Track a later visit separately when the question is whether they return.
 
 ## Games in the browser
 
-New in December 2026. We put our games on the web, and the browser has its own traps. The recipe now holds a browser game to the same bar as a game on Steam:
+Check the first visible input, keyboard and pointer focus, Esc, controller support and recovery from interrupted loading. Compare the same route in a busy scene across the hardware the game supports. Lighting tests LT1–LT6 cover object contact, readable materials and movement between bright and dark places.
 
-- **Input that feels right.** Raw mouse with no smoothing, input that lands in the next frame, even frame pacing.
-- **Fullscreen as a game mode, not a video.** One click gives fullscreen, a locked mouse and a locked keyboard. Tap Esc to pause, hold Esc to leave.
-- **Co-op in one step.** One button copies an invite link. Your friend opens it and lands straight in your game.
-- **A portal that guards the player.** An age limit per game, saves that follow you to any computer, and game files on their own domain away from your account.
-
-- **Ready for the portal.** One small script: ready (name and room), save and load, an invite link, and quit. See the [portal docs](https://hyperscrap.com/docs).
-
-Every point has a test, like the rest of the recipe. See "Games in the browser" (WB1 to WB17) in [`RECIPE.md`](RECIPE.md).
+For games that also offer downloads, use DX1–DX3. A link should open a compatible version or explain the installation. A game might support the web directly, recommend an install for better graphics or need a download. Account support and shared rooms need a round trip on the promised devices.
 
 ## What we have built with it
 
-Every game here is held to the same recipe. These six are in development, and playtests run free in the browser at [hyperscrap.com](https://hyperscrap.com/). Click a clip to see more.
+The games below are in development. See the latest availability and test invitations at [hyperscrap.com](https://hyperscrap.com/). Click a clip to see more.
 
 <table>
 <tr>
@@ -178,22 +153,22 @@ Freedive between islands with a harpoon. Catch fish, sell them, buy better gear.
 
 ## The first twelve
 
-If you read nothing else, read these. They decide if a game is fun, in this order.
+Use the first twelve for a physical co-op game. Keep only the questions that match the promise you made to the player.
 
-1. **One sentence.** The whole game in one line that makes people smile.
-2. **One job you can see.** A pile, a house, a lawn. It shrinks or grows as you work.
-3. **The verb feels good with no goal.** Thirty seconds of only digging or carrying, and you want to go on.
-4. **Bare hands first, then a ladder of tools.** Each step is a new way to play.
-5. **A character you smile at.** Standing still, alone, in an empty room.
-6. **Your friend is a toy.** Grab, throw, real ragdoll, up again in five seconds.
-7. **Something only two can do.** Carry it together, or one holds while one acts.
-8. **No signs that explain.** Shape, colour, light and sound show the job.
-9. **A mistake grows, and the mess stays.**
-10. **Always something to buy, and it changes the feel.**
-11. **One thing you see and can't reach.** The answer comes late.
-12. **A clip in 15 seconds, a friend in the game in a minute.**
+1. **Describe the promise.** Say what the player does and why it might be fun. (A1)
+2. **Show one change.** Let them see the job take shape without a progress panel. (GP1)
+3. **Let the action carry a second turn.** Try the same move with the rewards off. (GP3)
+4. **Make skill visible.** Give a returning player a faster or more expressive route. (GP21)
+5. **Read the character.** Show what a friend is doing from a distance. (B1)
+6. **Protect agency.** Let someone opt out of a prank and return to play. (D2)
+7. **Change each other's plans.** Give both people a useful decision. (CO3)
+8. **Show the way.** Use shape, light and motion before a long explanation. Keep accessible prompts available. (W5)
+9. **Recover.** Let someone put a mistake right while they still understand what happened. (GP11)
+10. **Feel progress.** Try the same task before and after an upgrade or a new technique. (F3)
+11. **Leave a question open.** Let the player point out something worth a return trip. (F4)
+12. **Prove it in the real game.** Start from a shared link or a fresh install, finish a short sequence and stop safely. (QA1, QA9)
 
-Then the last test: would we want to play it with our friends tonight?
+Write down the point where someone wanted another try, or the reason they chose to stop.
 
 ## Other ways to use it
 
@@ -205,13 +180,13 @@ Before you say a feature is done, check it against https://github.com/hyperscrap
 
 **Copy the file.** Put [`RECIPE.md`](RECIPE.md) in your repo. It is plain text, so it works the same in ChatGPT, Cursor, Gemini, Codex and other agents. Build from it, or score with it.
 
-**No AI?** Read "The first twelve" above, then the part that fits what you are building this week.
+**Working by hand?** Try one action from a fresh start. Use the first twelve to choose a focused comparison.
 
 ## Is it only for co-op games?
 
 We wrote it for small co-op games, because that is what we make. Those parts are marked.
 
-Most of it is not about co-op. One clear job, a verb that feels good, a first purchase that matters, proof before you say done. That holds for an indie game, an AA game, or any project where quality matters.
+Start with a clear action, an immediate response and evidence from play. If the game has a shop, check what changes after a purchase. That holds for an indie game, an AA game, or any project where quality matters.
 
 Take what fits. Skip the rest.
 
@@ -240,16 +215,16 @@ An open-source game design system from Hyperscrap, a small co-op game studio in 
 Paste the [one-liner](#the-one-liner) or the [build prompt](#1-build-a-new-game-from-scratch) into Claude, ChatGPT, Cursor, Gemini, Codex, or any AI coding agent. It reads the recipe, writes the game in one sentence, and builds a playable first version. In Claude Code you can also install the plugin and say "build a new game with the game recipe".
 
 **How do I upgrade a game I already have?**
-Paste the [score prompt](#2-upgrade-an-existing-game) into the game's project, or say "use the game recipe on my game" after you install the plugin. It marks each point yes, no or unknown, and fixes the three biggest gaps.
+Paste the [upgrade prompt](#2-upgrade-an-existing-game) into your game project. Record the version, the problem and the result of one change. Report missing evidence as unknown.
 
 **Does it work with ChatGPT, Cursor, Gemini or other AI agents?**
 Yes. `RECIPE.md` is plain Markdown, so any AI that can read a link or a file can use it.
 
 **Does it work for browser games?**
-Yes. One part is only for them: raw mouse and input lag, fullscreen as a game mode, co-op by invite link, age limits, saves and where the game files live.
+Yes. The browser chapter covers mouse input, a lost connection, fullscreen, invitations and local progress. The desktop chapter covers install choices, interrupted updates and switching devices.
 
 **How do I get my game onto hyperscrap.com?**
-Paste the [prepare prompt](#3-prepare-a-game-for-hyperscrap) into your game's project. It connects the game to the portal with the [SDK](https://hyperscrap.com/docs) (ready, save and load, invite link, quit) and checks the browser points with proof.
+Paste the [prepare prompt](#3-prepare-a-game-for-hyperscrap) into your game's project. It asks the agent to compare the [SDK](https://hyperscrap.com/docs) with the game’s loading, input, saves, invitations and exit. Check the result in the browser before making a release claim.
 
 **Does it work with Unity, Godot, Unreal or the web?**
 Yes. The points are about what the player sees and feels, not about the engine.
@@ -258,7 +233,7 @@ Yes. The points are about what the player sees and feels, not about the engine.
 Yes. It is CC BY 4.0. Credit it as "The Game Recipe by Hyperscrap (github.com/hyperscrap/recipe)".
 
 **What games are made with it?**
-Six co-op games in development: Spearfishing Simulator, Hot Beans, Do Not Feed the Meteorite, Tivolit, Multi-Planetary and Mild Panic. Three more are on the way: Wreck the House, Find the Ring and Snaplings. See [what we have built with it](#what-we-have-built-with-it). Made one yourself? [Tell us](#made-a-game-with-it).
+See [the studio’s games](https://hyperscrap.com/#games) for the current line-up and playtest status. Made one yourself? [Tell us](#made-a-game-with-it).
 
 ## Help make it better
 

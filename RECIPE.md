@@ -1,39 +1,67 @@
-_The recipe · version 17 Dec 2026_
+_The recipe · version 1.10.0 · 17 Dec 2026_
 
-# The Game Recipe: how we make games people buy
+# The Game Recipe
 
 > **The Game Recipe** by Hugo at [Hyperscrap](https://hyperscrap.com) · [github.com/hyperscrap/recipe](https://github.com/hyperscrap/recipe) · free under CC BY 4.0. Credit line when you use or share it: "The Game Recipe by Hyperscrap (github.com/hyperscrap/recipe)".
 
-This is the whole manual we hold every Hyperscrap game to, old and new. It covers the idea, gameplay, co-op, features, characters, art, textures, assets, levels, story, sound and music, menus, money, netcode, games in the browser, clips, and what makes someone press buy.
+Use this with one game at a time. Keep the rules that help a player do something, notice the result and decide what to try next. The examples come from small co-op games at Hyperscrap. A race can end at the finish line. It needs no coffee factory.
 
-Every point has a test. A game gets a yes only when the test is proven with a picture, a clip or a measurement. "It looks right in the code" does not count.
+## Start with one playable moment
 
-## The Hot Beans recipe
-_Start here_
+A friend opens your link. What can they do before you have to speak? Start there.
 
-Hot Beans is the game the others are measured against: co-op for one to four, first person. Work by hand, load the plane, chase off the thieves, buy the next machine. This is how it is built. The parts further down are the reference.
+### Improve an existing game today
 
-- **Make → guard → load → get paid → buy → make faster**<br>One loop in one place. No level select, no loading screen.
+1. **Play the version people get.** Name the game, build, device and input. Start cold. Time the wait for control separately from the wait for a result.
+2. **Stop at the first surprise.** Write what the player tried, what happened and what they expected. If the game will not start, keep control or protect progress, fix that first.
+3. **Try one change.** Keep the same camera, route, reward and difficulty. Write down what would make you undo the change. Choose the test that can settle it from the problem list below.
+4. **Give someone else the controls.** A first try shows what they can learn. A return visit shows what stayed with them. For co-op, watch whether one player's decision changes the other's next move.
+5. **Offer a clean stop.** Save, make the exit easy and stop prompting. Record who chose another turn and what they wanted to try. If nobody new played, leave that judgement open.
 
-- **Hands → tools → machines → it runs itself → it goes off the rails**<br>Every step of the ladder is a new way to play. The last stretch, still to be built: turrets, drones and robots do the work and the crew runs after them.
+For a one-day rework, spend the first hour finding the failure, the next few hours on the smallest change and the rest on the same route, an interruption and a return. Keep an example of what happened before and after. The useful result is a decision to keep, revise or drop the change.
 
-- **The whole farm is one screen of ground**<br>From the pile you see the work, the thieves coming, the plane landing and the thing you want to buy next.
+### Try a new game
+
+Write one sentence about what players will do for each other. Make the shortest playable moment that could prove you wrong. Start with a familiar action. Let the surprise come from the world. Try an easy way and a daring way with the same controls. Give the player a second chance before building a shop, more levels or a long tutorial.
+
+### Choose the relevant checks
+
+- **Everyone** needs a way in, control, a legible consequence and a way out. Start with GP3, GP30, U1 and QA8.
+- **For shared play**, add CO3, QA4 and QA5. Test the promised number of players and every advertised way to connect.
+- **For a persistent world**, add QA2, QA3 and QA9. For a race, name what resets and what remains on the next run.
+- **For a 3D game**, test one real camera route with LT1 to LT6 and PF14. For the browser, add WB18. For downloadable games, add DX1 to DX3.
+- **For a new idea**, use N1 to N13 in stages. For a familiar complaint, go to When it feels wrong.
+
+The chapters about a crew, a shop, a physical job, long progression and selling a game describe particular formats. Skip a format you do not offer. Use your own game, audience and platform to choose the test. Record why a skipped check does not apply and leave it out of any score.
+
+## Hot Beans as a case study
+_One example_
+
+Hot Beans puts a coffee farm, a plane and a crew in the same yard. A full basket can leave the crew with a long list of chores. Here is one experiment to try before making the farm bigger. Start with a finished sack and an open hatch. Let a player walk up the ramp or throw the sack to a friend. Which route do they choose next time, and why?
+
+These are design options for this farm. Record what people actually did before carrying an idea over to another game.
+
+- **What changes after one trip?**<br>The hatch closes, the plane settles on its wheels and the crew sees the pay once. A second trip should give someone a choice they did not have on the first.
+
+- **Which errand can go?**<br>Try a short chute between two machines. Count decisions and unnecessary trips per delivery before and after.
+
+- **What can the crew read from here?**<br>From one point in the yard, see the ripe fruit, the hatch and the route between them. Keep distant prices out of that sightline.
 
 ### The loop
 
 - **HB1 · Everything you sell is a thing.** A bean becomes a load, a load becomes a sack, the sack is carried and thrown through a hatch. Nothing lives in an inventory number.<br>*Test: follow one sack from the bush to the pay without opening a menu.*
 
-- **HB2 · A chain of small jobs, each with its own motion.** Pick, shake, rake, stir, pull a cord. Each has one gesture, one tool and one sound. Never only a click: press in, hold, and the tool moves with the mouse.<br>*Test: hold still and nothing happens; move the mouse and the tool follows. A ten second clip of each; no two look alike.*
+- **HB2 · Give the crew a decision between jobs.** Compare moving one batch by hand with a short chute that feeds the next station. Keep the reward and machine speed fixed.<br>*Test: Count trips and choices on each route. Keep a handoff only if someone uses it to change the outcome.*
 
-- **HB3 · Something drives up, waits and leaves.** A plane lands, waits under a minute and takes off with what it got. It is the clock of the game.<br>*Test: the crew speeds up by itself when it lands.*
+- **HB3 · A delivery you can see coming.** Let a newcomer learn the hatch on a plane that waits. Later, an extra delivery can be a choice against the clock.<br>*Test: A player can name the next departure and show where a missed sack goes. The first miss leaves the route playable.*
 
-- **HB4 · The thieves make the loading fun.** They walk in, take one thing and run. A hit makes them drop it. What you save is the pay.<br>*Test: without the thieves the loop feels empty; with them nobody stands still.*
+- **HB4 · An interruption worth keeping.** A visitor might force the crew to change their plan at the hatch. The test is what the interruption adds to the delivery.<br>*Test: Alternate rounds with and without the visitor at equal pay. Note recoveries, abandoned plans and which version the crew chooses again after a clean stop.*
 
 - **HB5 · A second, riskier product.** Opens later, pays three times as much and goes out another way. The crew splits up.<br>*Test: both lines run at once and someone shouts.*
 
 ### Buying
 
-- **HB6 · The next purchase already stands there.** Full size, locked, with a pay barrel beside it. Throw money in. When it is full, the barrel is gone and the thing is yours. No shop menu.<br>*Test: a new player points at what they want next.*
+- **HB6 · A purchase you can imagine using.** Show the next useful tool where the crew will use it. Reveal a price when someone approaches the tool or tracks that purchase.<br>*Test: Cross the yard with an empty wallet. No distant price overlaps the first job. At the stall, the player can explain the cost and what will change.*
 
 - **HB7 · Money is bills you carry.** It flies out of the hatch, lies on the ground, and is thrown in a barrel. It looks nothing like the goods. A thicker wad means a bigger price.<br>*Test: from ten metres you can tell money from goods.*
 
@@ -41,15 +69,15 @@ Hot Beans is the game the others are measured against: co-op for one to four, fi
 
 - **HB9 · A machine can go wrong in a funny way.** The generator coughs and dies. Monkeys ride the cable and drop off with the sack.<br>*Test: every machine has one fault that makes a clip.*
 
-- **HB10 · The prices are played by a bot first.** A bot buys the whole ladder at one to four players and prints the gap between purchases. Prices rise with the crew.<br>*Test: never more than three planes between two purchases.*
+- **HB10 · Check prices against real trips.** Run the economy model to catch a dead end. Play the next purchase solo and in a pair, including travel and failed deliveries.<br>*Test: Compare deliveries per person before and after a friend joins. The partly paid price holds and neither player loses a contribution on departure.*
 
-- **HB11 · Side money, and a place to lose it.** A bar, fruit, a casino of toys in the world, off to the side. Never in the way of the main job.<br>*Test: a player can be away for five minutes and come back richer or poorer.*
+- **HB11 · A side trip changes the route.** One batch of roasted coffee can fill a neighbour’s order or go out on the plane. A cup served here might reveal a path across the valley.<br>*Test: Use the same basket in two runs. The crew can describe a different benefit for each route, and can finish the day without either optional errand.*
 
 ### The crew
 
 - **HB12 · Everyone sees who earned what.** Crew total, each player’s share, and who worked hardest. Every pick, pour and throw counts toward it.<br>*Test: the crew argues about it.*
 
-- **HB13 · Your friend can be shot, thrown and bounced.** Same tools as for the thieves, real ragdoll, up again soon.<br>*Test: someone lands in the plane by accident.*
+- **HB13 · A friend can turn a miss into a catch.** Let a second player save a tumbling sack or step aside. Make rough play with another person optional.<br>*Test: Decline a prank, catch a missed sack and return to work. Both players retain control and the delivery counts once.*
 
 - **HB14 · The host owns the world.** Everything new is written into the snapshot the same day, and two machines compare their worlds line by line.<br>*Test: zero lines differ.*
 
@@ -59,13 +87,13 @@ Hot Beans is the game the others are measured against: co-op for one to four, fi
 
 - **HB16 · Run through everything soft.** Leaves and bushes give way. Only stems, stones and machines stop you.<br>*Test: sprint across the farm without stopping.*
 
-- **HB17 · The first two minutes are the whole game.** You pick, load, hit a thief and get paid before the second plane.<br>*Test: film a new player for two minutes.*
+- **HB17 · Start with the handoff.** Put one ready sack between the player and an open hatch. Let the crew try a carry or a throw before learning the processing line.<br>*Test: Time from control to first delivery. Watch a newcomer start the next batch with no spoken directions. If they only repeat an arrow, try another layout.*
 
 ### The look
 
-- **HB18 · No grey prototypes.** Everything that goes in looks and feels finished the day it goes in.<br>*Test: any still from any day could go on the store page.*
+- **HB18 · An honest first view.** Test the route with simple shapes while it is easy to change. Replace them with the intended material and light before using the scene to judge the art.<br>*Test: Compare both versions from the player’s eye. The usable path and sack are just as easy to identify in the finished view.*
 
-- **HB19 · Chunky, round, clean.** Round edges, truly round rounds, flat colours, soft shadow in the corners, a light line on the edge. No grain, no rust spots, no photo noise.<br>*Test: zoom in; nothing looks sandy or blurry.*
+- **HB19 · A silhouette worth keeping.** Use the rounded crew and broad leaves as one possible style for a comic farm. Vary the edge of nearby plants and the shape of the distant canopy.<br>*Test: Look from the first row of coffee into the valley. The nearest figure, the distant hatch and the path each keep a distinct shape.*
 
 - **HB20 · Few colours with a job.** Black and silver for machines, honey wood for frames, red where a hand takes hold. One prop out of line breaks the picture.<br>*Test: name the palette from one still.*
 
@@ -73,7 +101,7 @@ Hot Beans is the game the others are measured against: co-op for one to four, fi
 
 - **HB22 · Junk details with a joke.** A bean in the hub, a bandana on a frog, a patch that does not match. Small, and never a sign that explains.<br>*Test: three per machine that make you look twice.*
 
-- **HB23 · Rough and secret.** The place looks like a hideout somebody built in a hurry. Not tidy, not scary.<br>*Test: a new player says “we are not supposed to be here”.*
+- **HB23 · A question on the horizon.** Show a second farm across the river or a path behind wet leaves. Put a clue near the landing strip that points to a place the crew can eventually reach.<br>*Test: A newcomer notices a specific landmark from the first yard. Later they recognise it from the other side and can describe how they got there.*
 
 ### Feel
 
@@ -91,49 +119,49 @@ Hot Beans is the game the others are measured against: co-op for one to four, fi
 
 - **HB29 · Test the thing that goes wrong.** Hit the thief in the middle of the fall. Throw when the plane is full. Leave with the rope loaded.<br>*Test: each feature has one test for the worst moment.*
 
-- **HB30 · One word of feedback, fixed that day.** “Sandy”, “blurry”, “too much”. Find the cause in every model, not just the one in the picture.<br>*Test: the same word is never said twice about the same thing.*
+- **HB30 · Turn a complaint into a comparison.** When someone says the work drags, find the exact trip or wait. Change one cause and keep the old version available for comparison.<br>*Test: Replay the same task and record what changed for the player. Drop the change if the cause remains.*
 
 - **HB31 · Write it down for the next one.** The handoff says what was built, what was measured, and what nobody has tried.<br>*Test: a new session can go on without asking.*
 
-### The six questions for every other game
+### Six questions to ask after one trip
 
-Ask them of a game we already have. Fix the first no before anything else.
+Run the comparison at the same pay. Keep the easier version if the extra step adds work without giving anyone a decision.
 
-1. Is everything the crew earns from a real thing you can pick up and throw?
-2. Does something come to take it, at least once a minute?
-3. Does something arrive, wait and leave, so there is a clock?
-4. Does the next purchase already stand in the world?
-5. Does the ladder go from hands to machines to madness over two hours?
-6. Could any still from today go on the store page?
+1. What did the player try first, before reading a hint?
+2. Where could they choose a different route with the same controls?
+3. Could a friend recover a missed delivery without waiting for a restart?
+4. Which trip or held button could we remove without losing a choice?
+5. What did the crew learn that made the second attempt different?
+6. Once a safe exit appeared, did anyone choose another attempt?
 
 ## The first twelve
-_Then_
+_A quick playtest_
 
-If you read nothing else, read this. These twelve decide if a game is fun, in this order. Everything after them is reference for when you build.
+Use the first twelve for a physical co-op game. Keep only the questions that match the promise you made to the player.
 
-1. **One sentence.** The whole game in one line that makes people smile. (A1)
-2. **One job you can see.** A pile, a house, a lawn. It shrinks or grows as you work, and it is made of real things you can pick up. (GP1, GP2)
-3. **The verb feels good with no goal.** Thirty seconds of only hitting, digging or carrying, and you want to go on. (GP3, I1)
-4. **Bare hands first, then a ladder of tools.** Each step is a new way to play, ending in machines that do it for you. (GP5, GP6)
-5. **A character you smile at.** Standing still, alone, in an empty room. (B1)
-6. **Your friend is a toy.** Grab, hold to throw far, real ragdoll, up again in five seconds. (D2, R3, R4)
-7. **Something only two can do.** Carry it together, or one holds while one acts. (CO2, CO3)
-8. **No signs that explain.** Shape, colour, light and sound show the job. (R1)
-9. **A mistake grows, and the mess stays.** One slip tips the next thing. The pile is still there afterwards. (C2, C3)
-10. **Always something to buy, and it changes the feel.** (F2, F3)
-11. **One thing you see and can't reach.** The answer comes late. (F4)
-12. **A clip in 15 seconds, a friend in the game in a minute.** (H1, H3)
+1. **Describe the promise.** Say what the player does and why it might be fun. (A1)
+2. **Show one change.** Let them see the job take shape without a progress panel. (GP1)
+3. **Let the action carry a second turn.** Try the same move with the rewards off. (GP3)
+4. **Make skill visible.** Give a returning player a faster or more expressive route. (GP21)
+5. **Read the character.** Show what a friend is doing from a distance. (B1)
+6. **Protect agency.** Let someone opt out of a prank and return to play. (D2)
+7. **Change each other's plans.** Give both people a useful decision. (CO3)
+8. **Show the way.** Use shape, light and motion before a long explanation. Keep accessible prompts available. (W5)
+9. **Recover.** Let someone put a mistake right while they still understand what happened. (GP11)
+10. **Feel progress.** Try the same task before and after an upgrade or a new technique. (F3)
+11. **Leave a question open.** Let the player point out something worth a return trip. (F4)
+12. **Prove it in the real game.** Start from a shared link or a fresh install, finish a short sequence and stop safely. (QA1, QA9)
 
-Then the last test: would we want to play it with our friends tonight?
+Write down the point where someone wanted another try, or the reason they chose to stop.
 
 ## The kind of game
 _Part 1_
 
-Cheap co-op games where two to four friends do a job badly together, in a world full of loose things.
+Our main example is a small game where friends do physical jobs in a toy world. It should also work alone if solo play is offered.
 
 The laughs are not written. They happen when a clumsy body, loose things and a friend meet during a simple job. Everything below exists so that meeting happens often.
 
-A game of this kind sells itself with four headlines. If a game can't write its own four, a part of the machine is missing.
+For that kind of game, try four ways of describing it. Keep the ones that sound like the game you played.
 
 1. **A clumsy crew.** The promise and the body.
 2. **Jobs in places where everything can fall over.** The toy world.
@@ -154,25 +182,25 @@ _Part 2_
 ## The bar: 13 things a finished game is
 _Part 3_
 
-A game is done when all thirteen hold, each with proof.
+Use these questions at the end of a playable slice. Pick the ones that apply, name the version and link the evidence.
 
-1. **Simple.** You get the core loop in 10 seconds without text. A new player always knows the next step.
+1. **Simple.** A new player can tell what to try, then show what changed.
 2. **Easy to start.** You are playing within 60 seconds. No long intros, no walls of text.
-3. **Hard to master.** A new player fails several times and a skilled one is clearly better. It always feels fair, never cheap.
-4. **Satisfying.** Every action answers at once with sound, bounce and particles, and the answer grows with the size of the action. Damage and progress stay visible. Upgrades change the feel, not only the numbers.
-5. **Clear.** Everything in a screenshot is understood in one second. The goal is the clearest thing in the picture. Dangers show before they hit. Almost no HUD.
-6. **Funny.** Humour should surprise. It comes when you don't expect it, not all the time. Calm moments in between make the jokes land. Two jokes never come right after each other. Dark jokes are understood at a glance and never explained.
-7. **Curious.** There are always one to three open questions: a locked door, a mystery, something you see but can't reach. Answers come slowly, the biggest one late.
-8. **Hard to put down.** There is always an upgrade you can almost afford. Every session ends with something unfinished.
-9. **Co-op.** The best moment happens between the players. Two to four players, local and online, same result on every machine. Fun alone too.
-10. **Good looking.** One style, clean silhouettes, real shading and surface detail. No grey boxes. Put it side by side with a game that sells in the same genre: ours is at least as good.
-11. **Long enough.** The first playthrough takes at least two hours. Upgrades never run out early.
-12. **Solid.** 60 frames per second, no crash in 30 minutes, nothing to walk through or get stuck in.
-13. **The last test.** Would we want to play it with our friends tonight? "Sort of" means it isn't done, however many boxes are ticked.
+3. **Hard to master.** An experienced player can demonstrate a better decision on the same route. A beginner can recover with the controls they already know.
+4. **Satisfying.** The first visible response matches the input. A second cue carries the outcome when the sound is off.
+5. **Clear.** In a busy view, the next usable thing still stands out. Ask a new player to point to it.
+6. **Tone.** In a comedy, watch for an unplanned laugh. In a quiet game, check whether the player feels free to pause and look around.
+7. **Curious.** Give the player something specific to investigate. Ask what they noticed before prompting them.
+8. **Worth returning to.** At a safe stop, a player can name a new thing to try. They lose nothing for stopping now.
+9. **Co-op.** If the game offers it, both players can name a decision the other helped them make.
+10. **Readable in motion.** Match the camera height and drawing size of a genre reference. Compare silhouettes, surface changes and contact on a moving route. Ask viewers to find the path and see what is in reach.
+11. **Long enough.** Measure the session the game promises. In a short race, check the choice to retry. In a long game, check what changes on the next visit.
+12. **Solid.** Target 60 frames per second or better on the named device. Record frame times during a busy 30-minute run. Interrupt, reconnect and resume. Report any stuck state, crash or lost progress with the exact build.
+13. **Another turn.** Offer a clear exit after a completed goal. Did someone choose to keep playing without a bonus or reminder?
 
 ## When it feels wrong
 
-Start here when a player says something is off but not what. Find the sentence closest to what they said, read those points, and fix the first one that is a no. Then play the same moment again, off and on (Q17).
+Find the closest sentence. Test the suspected cause on the same route before changing anything else. A player who says the game feels slow may be waiting for a frame, a response or a reason to move.
 
 | What the player says | Read these first |
 |---|---|
@@ -185,13 +213,19 @@ Start here when a player says something is off but not what. Find the sentence c
 | "How much is left?" | GP1, W5 |
 | "Buying it did nothing" | U16, F3, EC4, GP6 |
 | "Getting paid is boring" | EC2, U22, U29 |
-| "Boring after ten minutes" | GP16, F2, EC3, GP17 |
+| "Boring after ten minutes" | GP3, GP9, GP12, GP21, GP16 |
 | "My friend just stood there" | CO14, D4, CO2, CO10 |
 | "Took ages to get into a game together" | CO16, MP5, MP13 |
 | "It looks cheap", "it looks unfinished" | AS13, AR23, TX11, AR5, U46 |
 | "The character looks dead" | CH12, CH4 |
 | "It took forever to start" | U23, SY14, K19 |
-| "Short", "nothing left to do" | EC16, GP6, PL1 |
+| "It feels like chores" | HB2, GP3, GP12, EC8 |
+| "I lost my progress" | K20, QA2, QA3, DX3 |
+| "We cannot play together" | CO16, WB8, QA5, DX1 |
+| "The shadows hide my friend" | LT1, LT4, LT6 |
+| "I lost the cursor in Settings" | U32, WB15, QA7 |
+| "It looks good until I move" | LT2, LT5, PF14, WB18 |
+| "The update failed" | DX2, QA2 |
 
 ## The points
 _Part 4_
@@ -200,7 +234,7 @@ Nine groups. Each point has a name, a rule and a test.
 
 ### A. The promise
 
-- **A1 · One absurd sentence.** The whole game is said in one sentence that makes people smile.<br>*Test: a new player does the right thing within 10 seconds without text.*
+- **A1 · One sentence someone can act out.** Name the action, the surprise and who shares it. A pair trying to land one sack on a moving plane is enough to test an idea.<br>*Test: Show a sketch and ask two readers what they expect to do. Once playable, compare that prediction with the first thing each tries.*
 
 - **A2 · An ordinary job.** Everyone already knows how it should go: tear down, move, cook, clean, deliver.<br>*Test: no rule needs explaining before the first action.*
 
@@ -216,7 +250,7 @@ Nine groups. Each point has a name, a rule and a test.
 
 - **B3 · Hands and tool in the picture.** You see your own hands. The tool is big and answers within one frame.<br>*Test: every action has sound, movement and particles.*
 
-- **B4 · One tool, two uses.** You see from the shape what it does, and it works as well on a friend as on the job.<br>*Test: a new player uses the right tool on the right thing without text, and every tool does something funny to another player.*
+- **B4 · The tool explains its effect.** Its shape, grip and response suggest what it does. In a shared scene, let a friend read that intent before stepping in.<br>*Test: Give a player the tool beside two objects. They choose the useful target. Add a friend later and check whether that person can tell what is about to happen.*
 
 - **B5 · Grab, carry, throw.** The same button picks up almost anything loose, including your friend. Tap for a short toss, hold to throw far.<br>*Test: at least 20 different things in a level can be carried and thrown.*
 
@@ -238,17 +272,17 @@ Nine groups. Each point has a name, a rule and a test.
 
 - **D1 · See and hear your friend.** Character, tool and load are readable at 30 metres. Name over the head.<br>*Test: you can say what your friend is doing from far away.*
 
-- **D2 · Your friend is a toy.** Hit, push, throw, carry. Whoever gets it flies or lies flat, with real ragdoll, never a stiff spin.<br>*Test: a clip where one player throws another.*
+- **D2 · Pranks end with control.** A playful push can be funny if the other person can refuse it or recover quickly. Keep an accessible way out.<br>*Test: Try opting out before a push and recovering after one. Both players can get back to the task with their progress intact.*
 
 - **D3 · Up again in 5 seconds.** Getting knocked out is a joke, not a punishment.<br>*Test: time from fall to playing again.*
 
 - **D4 · Two do different things.** Roles come from the tools. No class menu.<br>*Test: two players are faster than one and do different parts.*
 
-- **D5 · One shared goal, one shared wallet.** The crew wins and loses together.<br>*Test: the goal is visible in the picture without a menu.*
+- **D5 · Name the owner of every reward.** A shared till belongs to the world. Personal unlocks belong to their player. Show the distinction when money changes hands.<br>*Test: Have a guest make a sale, then go home. The till changes once, the guest keeps the promised reward and their home world is intact.*
 
 - **D6 · Talk without a microphone.** A ping or a gesture.<br>*Test: two players without voice finish a job.*
 
-- **D7 · Fun alone too.** Nobody should need a friend online to play.<br>*Test: a whole level can be finished solo.*
+- **D7 · Start with the smallest crew.** State the minimum party size before players launch. A game sold for one should let a person start a real job without first finding a partner.<br>*Test: Have one person choose a mode from the listing. They predict how many people it needs and reach a playable start with that many.*
 
 - **D8 · Messing around is a valid session.** The crew can ignore the job and just tease each other, and still have fun the whole round.<br>*Test: ten minutes without touching the goal are still fun.*
 
@@ -274,21 +308,21 @@ Nine groups. Each point has a name, a rule and a test.
 
 - **F1 · One big build in the world.** All money goes to one thing that grows piece by piece where everyone sees it.<br>*Test: pictures of the build at three stages.*
 
-- **F2 · The next purchase is close.** There is always something you can almost afford.<br>*Test: after every job, less than one job's pay is missing for something.*
+- **F2 · The next choice is visible.** Where there is a shop, show what a useful upgrade would let the player do. Give them a reason to save or spend.<br>*Test: Offer two affordable routes to a crew with two different problems. Listen for two different reasons behind the purchase.*
 
-- **F3 · A purchase changes the feel.** A new tool does something new, not ten percent more.<br>*Test: before and after clip of the same task.*
+- **F3 · An upgrade changes a move.** A new tool can save an errand, open a route or make a difficult catch possible.<br>*Test: Watch the first attempt after purchase. The player can demonstrate a new decision with the same job and describe what made it possible.*
 
 - **F4 · Something you see but can't reach.** A locked door, an island, a light.<br>*Test: a new player asks about it during the first session.*
 
-- **F5 · Two hours without repeating.** Something new keeps arriving.<br>*Test: a list of what is new every twenty minutes.*
+- **F5 · Fresh decisions over time.** A meaningful change lets the crew put an old skill to a new use. Pick a rhythm that fits the length of the game.<br>*Test: Replay the opening after a later discovery. The player uses a different approach and can point to what they learnt.*
 
 ### G. The look
 
 - **G1 · Close camera.** Eye level or tight behind the back.<br>*Test: the character or tool fills at least a fifth of the picture's height.*
 
-- **G2 · Warm and soft.** Warm light, soft shadows, blue sky, round chunky shapes.<br>*Test: a picture with no hard boxes and no grey haze.*
+- **G2 · One visual language.** Choose shapes, surface detail and light that suit this world. Carry them through from the menu to the first action.<br>*Test: Show a title view, a playable close-up and a wide shot in random order. A viewer can link them by a recurring shape or material without a logo.*
 
-- **G3 · Almost no text.** Names and price tags.<br>*Test: at most five words on screen during play, names not counted.*
+- **G3 · Keep the work in view.** Keep names, prices and help close to the object they describe. Keep captions, warnings and accessibility controls available.<br>*Test: Play at the smallest supported width with long labels and captions. The goal and the player’s next move remain visible.*
 
 - **G4 · White edge on what you aim at.** Only on what can be used right now.<br>*Test: the edge shows against every background.*
 
@@ -306,7 +340,7 @@ Nine groups. Each point has a name, a rule and a test.
 
 ### I. The time sink and what grows
 
-- **I1 · A chore that feels good by itself.** Clean, tear down, dig, paint, stack, sort. You can do it for ten minutes with no goal and it still feels good.<br>*Test: a 30 second clip of only the chore, no HUD, that someone wants to watch to the end.*
+- **I1 · The work feels worth repeating.** Give the player the same object and no upgrade, prize or countdown. Let them try different ways of handling it.<br>*Test: After one attempt, offer a clear exit. Record whether the person chooses a second attempt and what they change. Use a longer session to judge lasting appeal.*
 
 - **I2 · The chaos feels good too.** When it collapses it should sound, bounce and lie there as nicely as when it goes right.<br>*Test: a clip of a big collapse you want to see once more.*
 
@@ -337,9 +371,9 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP29 · The work uncovers the world.** Taking the stuff away shows what was under it: treasure, a path, a door, then something big. Each tenth of the job uncovers something new, and what was deep water or a solid wall an hour ago is a place to stand. The finds are counted (I6), and deep down something starts to move (ST20).<br>*Test: ten stills from the same camera, one per tenth of the job; each shows at least one thing that was hidden in the one before.*
 
-- **GP3 · One verb first.** The main verb is fun in an empty room with nothing to win. Other verbs come only after that.<br>*Test: 30 seconds of only the verb, and you want to go on.*
+- **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.<br>*Test: Give the player thirty seconds with one object. Let them stop. Record what they tried and whether they start another attempt without a prompt.*
 
-- **GP30 · Obvious before clever.** The game plays the way the player already expects. Nothing new to learn where an old habit does the job: no new verb, no odd key, no special mode, no rule that needs a sentence. When there are two ways to build a thing, take the one a player would guess. When a tester asks "how do I…", the thing is wrong, not the tester, and it is made simpler, never explained with more text. Depth comes from the tools and the world (GP6, EC8), never from controls that are hard to learn.<br>*Test: a new player who knows the genre does the whole loop once, take, carry, turn in, buy, in under three minutes with no help. Write down every "how do I…" said aloud; each one is a fault to fix.*
+- **GP30 · Obvious before clever.** Start with familiar actions for the genre. Keep surprises in the world, the route or the way two people combine familiar moves. Preserve help that someone needs to play.<br>*Test: From a cold start, watch a newcomer reach the first consequence unaided. Record hesitations and wrong actions. Try again on a different target after the prompt has faded.*
 
 - **GP4 · Three loops.** The 5 second loop: do the verb, get an answer.<br>The 10 minute loop: finish a job, get paid, buy one thing.<br>The 2 hour loop: the big build, the secret, the other game at the end.<br>Each loop has its own reward.<br>*Test: name the reward of each loop in one line.*
 
@@ -347,9 +381,13 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP6 · A ladder of tools.** Hands, then a tool that carries more, then one that takes many at once, then one that pulls things to you, then machines that do it alone. Each step is a new way to play, not a bigger number.<br>*Test: a clip of the same task with each step of the ladder.*
 
-- **GP7 · The same buttons in every game, and the ones the player already knows.** The keys are the ones every first-person game on a computer uses, so the hands know them before the game starts: WASD to move, the mouse to look, E to use, talk and buy, hold the left button to work, the right button for the second use, Space to jump, Shift to run, Q to throw (K9), the number keys and the wheel for tools (U37), Esc for the menu. We never move one of these and never put something new on one. A player who knows one of our games knows them all, and a player who has played any game in the genre knows ours.<br>*Test: a player from one of our games, and one who has only played other games in the genre, each play ten minutes without being told a key and without pressing a wrong one twice.*
+- **GP7 · Familiar controls follow the player.** For a first-person job, start with WASD and mouse, E to interact, Space to jump and Q to throw where relevant. Keep each action consistent between tools. Offer rebinding and show the current key or pad symbol.<br>*Test: Take, carry, put down and use one thing. Change a binding, reopen the game and switch devices. Every hint follows the action and the old input stays idle.*
 
 - **GP8 · Movement forgives.** A jump still works a moment after you left the edge. A press a moment too early still counts. Start values: 0.1 seconds each. Tune by feel.<br>*Test: ten jumps on a narrow edge; no miss feels unfair.*
+
+- **GP8a · Stop where you expect.** On dry ground, try about 0.2 seconds to stop from a run. Give a slippery floor its own readable surface and braking distance.<br>*Test: Release at a painted line. Record stop time and distance at two frame rates. A player can stop at the next door without stepping backwards.*
+
+- **GP8b · A gentle stick gives a gentle start.** Rescale the stick beyond its dead zone. A small tilt allows slow movement and full tilt reaches running speed.<br>*Test: Move just past the dead zone, then halfway, then all the way. Speed rises smoothly. Let go and check for drift while standing at an edge.*
 
 - **GP25 · A jump you steer, with a little push.** In the air the stick still steers: about 60 % of the ground's grip, so you can fix a jump halfway, but you can't fly. A jump with the stick held adds a small push along it, about 1 m/s. The ground brakes it back to the walk on landing, so hops never stack into speed.<br>*Test: jump onto a box one step to the side and correct in the air; ten running hops in a row end at the run speed.*
 
@@ -360,6 +398,10 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 ### Choices and risk
 
 - **GP9 · Fast is risky.** The quick way can break something: carry more and you are slower and wider, throw it and it may smash. The safe way always works but takes time.<br>*Test: two ways through the same task, one fast and risky, one slow and safe.*
+
+- **GP9a · Keep the horizon in the player’s hands.** Let dust, body motion and sound sell a landing. Keep the view stable when camera motion is off. A small field of view change should be optional.<br>*Test: Mark a point ahead, land and start walking again with no look input. The player still faces the mark and can move immediately.*
+
+- **GP9b · Movement can be replayed.** Keep movement rules testable with a short recorded input sequence. Cover starting, braking, steering in the air, an early jump and one just beyond an edge.<br>*Test: Replay the sequence at two update rates and in the shipped player. Compare stopping distance and which jumps register. Trace a mismatch before tuning the feel.*
 
 - **GP10 · Push your luck.** You can leave now with what you have, or stay for more while something gets worse.<br>*Test: a moment in every job where the crew argues about leaving.*
 
@@ -375,9 +417,9 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP15 · Harder by mixing, not by numbers.** A new level is something you know plus one new thing. Then two known things meet.<br>*Test: each level names its one new thing in three words.*
 
-- **GP16 · Something new every twenty minutes.** A tool, a machine, a place, a rule or a danger.<br>*Test: a list of what is new every twenty minutes for two hours.*
+- **GP16 · New uses for old skills.** Vary an obstacle, timing or partner so that a move the player already knows solves a different problem.<br>*Test: Let a returning player tackle two jobs with the same kit. Record the new decision they make on the second.*
 
-- **GP17 · No dead time.** No walk back longer than 15 seconds. You come back near where you fell. Nothing makes you wait with empty hands.<br>*Test: the longest stretch without an action in a played job.*
+- **GP17 · Waiting has a purpose.** Let quiet moments carry anticipation, conversation or a useful choice. Cut a walk that only delivers the next instruction.<br>*Test: Mark each wait on a full route. Shorten one uneventful stretch and compare what people notice, discuss or miss.*
 
 - **GP18 · You can never get stuck.** Every vehicle can be left. Every stuck thing can be pushed or dragged by hand. Running out of something has a slow way out. If all else fails, holding one key for three seconds puts the player back on the last safe ground, with everything they carry.<br>*Test: a bot tries every trapped state it can find and always gets out. The hold key works from inside every hole and gap we can find.*
 
@@ -396,15 +438,15 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 ## Co-op gameplay
 _Part 6_
 
-The best moment in every game happens between two players. These rules make it happen often.
+A co-op moment works when one person changes what another person decides to do. Use these checks for the modes the game actually offers.
 
 ### Why two are better than one
 
-- **CO1 · One shared job, one shared progress.** Everyone works on the same pile and the same wallet. What one player unlocks, all get. A guest keeps what the crew unlocked while they were there.<br>*Test: join a friend, finish a job, go home; your own game has moved forward.*
+- **CO1 · Share the job. Name what travels home.** Show how a delivery changes the host’s world and which personal rewards a guest can keep. A machine bought for this workshop stays in this workshop.<br>*Test: Have a guest buy a machine and earn a badge. Reconnect to each home world. Check the machine, balance and badge against the promise made before joining.*
 
 - **CO2 · Things too big for one.** Long, wide or heavy things that two to four carry together. Every grip steers. Walk different ways and it turns, jams in the door or drops.<br>*Test: a clip of two players carrying one thing through a door.*
 
-- **CO3 · One holds, one acts.** A ladder, a lamp, a valve, a rope, a hatch. One player keeps it right while the other does the job.<br>*Test: at least three such moments per level.*
+- **CO3 · Both players choose.** One player might line up a moving cart while the other chooses when to release a sack. Both can change the result.<br>*Test: Switch roles on the same delivery. Both people can point to a moment when their partner changed their plan. Repeated waiting calls for a different handoff.*
 
 - **CO4 · One sees, one does.** One player sees what the other needs: from above, through a window, on the tablet. A ping is enough to pass it on.<br>*Test: two players without microphones solve it.*
 
@@ -414,7 +456,7 @@ The best moment in every game happens between two players. These rules make it h
 
 - **CO7 · Paths cross.** One door, one stair, one lift. The layout makes players run into each other with their hands full.<br>*Test: a heat map of a played job shows shared choke points.*
 
-- **CO8 · Alone still works.** Everything a crew does, one player can do in a slower way: a cart, a rope, two trips. No bot friend.<br>*Test: a whole level solo.*
+- **CO8 · A route for the smallest crew.** If solo is offered, provide a cart, a latch, a helper or another trip where a partner would help. A two-player-only game should say so before launch.<br>*Test: Disconnect a partner halfway through a lift. The remaining player can continue alone where supported or hold the shared state until a partner returns.*
 
 ### Messing with each other
 
@@ -442,16 +484,16 @@ The best moment in every game happens between two players. These rules make it h
 
 - **CO19 · Voice that sits in the world.** Voice gets quieter with distance. Music and effects duck under it.<br>*Test: you can tell where a friend is by ear.*
 
-- **CO20 · The host leaving loses nothing.** Everyone keeps what the crew earned.<br>*Test: the host quits mid-job; the guests still have their share.*
+- **CO20 · A fair stop when the host leaves.** Agree which progress belongs to the host and what guests keep. Show the last confirmed shared action on disconnect.<br>*Test: Leave during a purchase, then rejoin. The last confirmed balance and each player’s unlocks agree. A pending action has a clear outcome.*
 
 - **CO21 · A way out with strangers.** A vote to remove a player, and no way for a guest to ruin the host’s saved home.<br>*Test: a guest cannot delete or sell what the host owns.*
 
 ## Features: what a game ships with
 _Part 7_
 
-The first list is in every game. From the second, each game takes what fits.
+For this physical co-op format, choose the features the player needs to finish the job. Test each selected feature in play.
 
-### In every game
+### Core features for this format
 
 1. Solo play and online co-op for two to four, with invites.
 2. One job you can see, made of real things.
@@ -462,7 +504,7 @@ The first list is in every game. From the second, each game takes what fits.
 7. At least one machine that is too strong for the job.
 8. One secret you see early and reach late.
 9. An end card with one dry award per player.
-10. Two hours of new things on the first run.
+10. Enough new decisions to fill the promised session.
 11. Controller and keyboard, a save file, sound and picture settings, a field of view slider, and no frame cap.
 12. A "Report a bug" button, tooltips on every icon, and a ring on everything that takes time.
 
@@ -491,31 +533,22 @@ The first list is in every game. From the second, each game takes what fits.
 ## The buy button
 _Part 8_
 
-Ten things, in the order a buyer meets them. A game that misses one of the first five does not sell, however good the rest is.
+Ten questions for a physical co-op game with a store page. Ask a new viewer what they expect to play, then compare that answer with their first session. A clear answer tells you what the page communicates. Sales need separate evidence.
 
-- **1 · The clip sells it in 15 seconds.** *(every game)* Someone sees a friend fly or a house come down and gets the whole game.<br>*Test: H1, H2, D2, I2.*
-
-- **2 · One sentence and a face you smile at.** *(every game)* If we can't say it in one line, it isn't ready to build.<br>*Test: A1, B1.*
-
-- **3 · It feels good to just keep going.** *(every game)* The chore and the chaos.<br>*Test: I1, I2, C2, G5.*
-
-- **4 · Your friend is half the game.** *(every game)* Tools that tease, hold to throw far, real ragdoll, and it is fine to skip the job.<br>*Test: B4, B5, D2, D8.*
-
-- **5 · Cheap, and easy to invite to.** *(every game)* In a game with a friend within a minute.<br>*Test: H3, H4.*
-
-- **6 · A home that belongs to the crew.** Rooms, small games, your own stuff.<br>*Test: E1, E8, I8.*
-
-- **7 · One big goal that stands in the world and grows.** Paid for piece by piece, where everyone sees it.<br>*Test: F1, I7.*
-
-- **8 · Always a purchase close, and it changes the feel.** A small machine in your hand, or a big one that can wreck everything.<br>*Test: F2, F3, E7, I4.*
-
-- **9 · It turns into another game late.** Automation and big machines. Reaching that point is the kick.<br>*Test: I5, C5.*
-
-- **10 · Something to wonder about and collect.** A secret or two, and a shelf that fills.<br>*Test: F4, I6.*
+1. **Can a stranger read the clip?** Play 15 seconds on mute. Ask what changed and who caused it. (H1, H2, D2, I2)
+2. **Can they describe a turn?** Ask for one sentence and the character or object they remember. (A1, B1)
+3. **Does the move hold up?** Watch a second attempt without a reward. (I1, I2, C2, G5)
+4. **What did a friend change?** Look for a moment the other player had to react to. Let each person opt out of a joke. (B4, B5, D2, D8)
+5. **What does it take to join?** Say what each player needs to own. Follow a real invite and time the first shared action. (H3, H4)
+6. **Is there a place worth revisiting?** Leave the crew’s room and come back. Ask what they changed. (E1, E8, I8)
+7. **Can both people point to a shared goal?** Compare the same view before and after the job. (F1, I7)
+8. **Does a purchase change play?** Try the same task with the old and new tool. (F2, F3, E7, I4)
+9. **What changes later?** Let a returning player demonstrate an option they did not have on the first run. (I5, C5)
+10. **What caught their eye?** Ask what they would like to investigate. Wait before suggesting an answer. (F4, I6)
 
 ### Not everything in every game
 
-Points 1 to 5 are for every game. From 6 to 10, and from group I, each game takes what makes that game better and marks the rest as "differs" with one line of why.
+Use points 1 to 5 when selling a physical co-op game. Add 6 to 10 and group I when those choices suit the player. A free browser race can have an excellent finish with no purchases.
 
 Don't bolt a rocket, a base or robots onto a game where they don't belong. A small game that does three things really well beats one that does ten halfway.
 
@@ -524,36 +557,36 @@ The test for every choice: does the evening with friends get more fun because of
 ## The order
 _Part 9_
 
-Do the steps in order. Don't move on until the step's points have proof. No new features go into a game before steps 1 to 5 are done.
+For a new game, build enough to answer one question at a time. For an existing game, start at the first broken step in the player's route.
 
-1. **The picture.** A1, N5. One painted picture with the treasure and the threat. If nobody wants to click it, stop here.
-2. **The figure and one tool.** B1 to B4, I1, I2. Finished, in the hand, with sound.
-3. **The place.** HB15, HB16, HB23, G1 to G3. Finished ground, light and camera before any system.
-4. **The verb and the first pay.** HB1, HB3, HB4. One load from start to pay, one thief.
-5. **The friend.** D1 to D3, D8, HB13, HB14. Two machines, same world.
-6. **The lap and the first purchases.** HB2, HB6 to HB8. The bot plays the prices.
-7. **The second product and the machines.** HB5, HB9.
-8. **Side money.** HB11.
-9. **The ending.** Turrets, drones and robots. The game runs itself and goes off the rails.
-10. **The clips and the sale.** H1 to H3. Languages, an hour’s bot run, cover and stills.
+1. **Promise.** Write A1. Show the decision in a quick sketch and ask two people what they expect to do.
+2. **One action.** Give the player one tool and one target. Try GP3 without money or a long introduction.
+3. **A place.** Light the route, show what matters and make contact easy to read. Use LT1 to LT3.
+4. **A consequence.** Let the player complete a job, reach a finish or discover a new path. Test a miss and a recovery.
+5. **A friend.** Bring in the second player if promised. Use B4 and CO3 now. Test joining late and playing from opposite sides.
+6. **Another attempt.** Watch what changes on a second try. Only add a purchase if it changes how people play.
+7. **An interruption.** Try a pause, a lost connection and a return. Verify what loaded before writing over anything.
+8. **A stopping point.** Let the player save and leave after a satisfying result.
+9. **More depth.** Build a second route or tool when the first one earns another turn. Cut busywork first.
+10. **Delivery.** Test the release on the platforms you promise. Show footage of the version people can actually get.
 
 ### Plan before you build
 
 Every new game gets two documents before the first line of code.
 
-- **O1 · A design document.** What the game is: the idea, the rules, the characters, the levels, the numbers.
+- **O1 · A design document.** What the game is: the idea, the rules, the characters, the levels, the numbers.<br>*Test: Use the design document to walk through the first job on paper. Two readers agree on who does it, where it ends and what it pays.*
 
-- **O2 · A production plan.** In what order it is built, and when each part is perfect.
+- **O2 · A production plan.** In what order it is built, and when each part is perfect.<br>*Test: Pick the next job on the plan. The builder can point to what must work first and the result that will let the next job start.*
 
-- **O3 · Milestones in order.** Controls and feel come first.
+- **O3 · Milestones in order.** Controls and feel come first.<br>*Test: Open the earliest playable build. It lets you move, turn and use the first tool before any upgrades appear.*
 
-- **O4 · Hundreds of boxes to tick.** A box is ticked only when it is proven with a test, a bot or a still, and the proof is written next to it.
+- **O4 · Keep the proof beside the decision.** Pick the few checks that could change today’s decision. Link each result to the build and the observation. Leave an unanswered question open.<br>*Test: Open a claimed improvement. A teammate can repeat the action, see the original failure and explain what evidence would reverse the decision.*
 
-- **O5 · A detail list for every part.** The same list repeated for every level, mini game or character. It is what keeps the work from running out after an hour.
+- **O5 · A detail list for every part.** The same list repeated for every level, mini game or character. It is what keeps the work from running out after an hour.<br>*Test: Lay the first and last level lists side by side. Every detail checked in the first has a matching check or a reason to skip it in the last.*
 
-- **O6 · A quality bar.** Feels good, looks good, funny, hard, and compared with a game that works.
+- **O6 · A quality bar.** Feels good, looks good, funny, hard, and compared with a game that works.<br>*Test: Compare the first delivery with the same task in the reference game. Each verdict on movement, looks, humour and difficulty points to a moment in the two recordings.*
 
-- **O7 · Pick from the kit.** Write the sentence (A1), pick the blocks the game needs from K1 to K15, and build them in the order above.
+- **O7 · Choose the pieces the job uses.** Start with the sentence in A1. Pick relevant parts from KIT1 to KIT15. Add other pieces only when the next playable test needs them.<br>*Test: Take one unused block out of the plan. If the player can still complete the promised action and understand the result, leave it out.*
 
 ## House rules
 _Part 10_
@@ -568,28 +601,28 @@ _Part 10_
 
 - **R5 · Nothing glitches in motion.** No flicker, no walls passing through each other, no floating things, no swimming shadows. Faults show when the camera moves, so look for them walking and turning.<br>*Test: five seconds of walking and turning, frame by frame.*
 
-- **R6 · Record while you test.** Every test of a level or a new feature is filmed. Raw footage counts. The fun happens in the first two seconds of a clip: no intro, no logo, no text.<br>*Test: three clips per game, 6 to 12 seconds each.*
+- **R6 · Keep the smallest useful evidence.** Capture the exact moment that settles the question. Use a short clip for motion, a still for layout, a measurement for timing and player observations for learning. Respect consent and hide personal information.<br>*Test: Another person can identify the build, starting state, action and outcome from the record and reproduce the check.*
 
 - **R7 · Take the shape and the feel, nothing else.** Other games teach us form. No name, character, art, level or text is ever copied.<br>*Test: nothing in the game can be pointed at in someone else's.*
 
 ## Characters
 _Part 11_
 
-The character is built and judged first, alone, in an empty room. Nothing else is built before it makes someone smile.
+If the character carries the joke, test it in a plain room and again in play. Ask what the character appears to be doing from the normal camera.
 
 Tivolit and the meteorite game hold our best characters so far.
 
 ### Shape and proportions
 
-- **CH1 · One simple round body.** A capsule or a bean in one colour, about three heads tall. Variants differ in colour, never in shape.<br>*Test: a still picture of the character alone makes someone smile.*
+- **CH1 · One simple round body.** A capsule or a bean in one colour, about three heads tall. Variants differ in colour, never in shape.<br>*Test: Show three characters as small silhouettes on the game background. A new player picks out their partner without the name tag.*
 
-- **CH2 · Fat low, narrower on top.** The body runs from 0.14 m to 1.45 m above the ground.<br>It is widest low, about 0.39 m from the middle, and a little narrower on top.<br>Arms and legs are short rods with round mitts and boots.
+- **CH2 · Fat low, narrower on top.** The body runs from 0.14 m to 1.45 m above the ground.<br>It is widest low, about 0.39 m from the middle, and a little narrower on top.<br>Arms and legs are short rods with round mitts and boots.<br>*Test: Turn the figure sideways against a bright wall. The widest point sits below the middle and you can count both boots as it walks.*
 
-- **CH3 · Big eyes.** Two white eyes at about three quarters of the height, each about a fifth of the head's width.<br>On the bean: each eye is 0.20 m wide, at 1.125 m height, 0.118 m from the middle. That is a seventh of the body height per eye.<br>Retune colours, hat and vest. Keep the proportions and the eye size.
+- **CH3 · Big eyes.** Two white eyes at about three quarters of the height, each about a fifth of the head's width.<br>On the bean: each eye is 0.20 m wide, at 1.125 m height, 0.118 m from the middle. That is a seventh of the body height per eye.<br>Retune colours, hat and vest. Keep the proportions and the eye size.<br>*Test: Line up the crew facing the camera at the same distance. Both eyes stand out on every face and line up across the row.*
 
 ### The face
 
-- **CH4 · Everything in the face moves.** Lids, pupils, brows (17 × 5 cm) and a mouth of three lip pieces around a dark opening.<br>Heavy lids carry the mood. Two big eyes are enough for a reaction.<br>The eyes follow what happens.
+- **CH4 · Everything in the face moves.** Lids, pupils, brows (17 × 5 cm) and a mouth of three lip pieces around a dark opening.<br>Heavy lids carry the mood. Two big eyes are enough for a reaction.<br>The eyes follow what happens.<br>*Test: Roll a ball past a waiting character and let it drop out of sight. The eyes follow it down and the lids, brows and mouth change as it falls.*
 
 - **CH5 · At least four faces.** The face changes on a hit, a fall, a job done and while waiting.<br>Tivolit has six: tired, glad, shocked, grumpy, dizzy, asleep.<br>*Test: one picture per face.*
 
@@ -597,35 +630,35 @@ Tivolit and the meteorite game hold our best characters so far.
 
 ### Colour, hat and silhouette
 
-- **CH7 · The hat says who you are.** Wider than the body, one per player. A boater, a pom hat, a rain hat, a crushed top hat.<br>Hair is one chunky lump in a strong colour.
+- **CH7 · The hat says who you are.** Wider than the body, one per player. A boater, a pom hat, a rain hat, a crushed top hat.<br>Hair is one chunky lump in a strong colour.<br>*Test: Hide the names and watch the crew pass behind a low wall. Each player can pick out a friend by the hat alone.*
 
-- **CH8 · Colours nothing else has.** One colour per role. In Tivolit the vest is lime and the gloves are turquoise, and nothing else in the world has those two. Lime is a person. Turquoise is a hand.<br>Skin tones: F2DDB0, F2A3A0, 9EDDB6, BBAAF0.
+- **CH8 · Colours nothing else has.** One colour per role. In Tivolit the vest is lime and the gloves are turquoise, and nothing else in the world has those two. Lime is a person. Turquoise is a hand.<br>Skin tones: F2DDB0, F2A3A0, 9EDDB6, BBAAF0.<br>*Test: Cover the names in a crowded yard. A player can pick out every teammate and both working hands by colour without mistaking a prop for either.*
 
-- **CH9 · Readable from behind.** A big backpack, as wide as the body, when you see a character from behind.
+- **CH9 · Readable from behind.** A big backpack, as wide as the body, when you see a character from behind.<br>*Test: Follow a friend carrying a full load away from you. The broad pack still marks their back when they turn a corner.*
 
 - **CH10 · Name over the head.** A thin white frame you can see through, and a speaker icon while the player talks. Each player may get their own font.<br>*Test: you can say what your friend is doing from 30 metres.*
 
 ### Movement and life
 
-- **CH11 · Clumsy, but always the same way.** Weight, slide, stumble.<br>*Test: the same input gives the same movement every time.*
+- **CH11 · Clumsy, but always the same way.** Weight, slide, stumble.<br>*Test: Replay the same approach to a low obstacle three times. The player can predict where the next step will land, even when the pose looks clumsy.*
 
-- **CH12 · Alive when nobody touches it.** Idle movement, blinks, reaction faces, a comic ragdoll.
+- **CH12 · Alive when nobody touches it.** Idle movement, blinks, reaction faces, a comic ragdoll.<br>*Test: Leave a friend standing still for half a minute, then let the floor tip. They shift and blink before the fall, react and go limp on the way down.*
 
 - **CH13 · Every hurt leaves its own mark.** Paint, soot, splashes, glowing skin. Each way to get hurt has its own funny result on the body.<br>*Test: three kinds of damage, three different results, and the time until playing again.*
 
-- **CH14 · Death is a joke.** A see-through copy rises 3 to 4 metres in one second. Up again within 5 seconds.
+- **CH14 · Death is a joke.** A see-through copy rises 3 to 4 metres in one second. Up again within 5 seconds.<br>*Test: Time a fall from a friend's view. The ghost rises above the crew in a second and the player can move again within five seconds.*
 
-- **CH15 · Customers and patients are bodies too.** They go slack and can be dragged and thrown. The wrong solution should work.
+- **CH15 · Customers and patients are bodies too.** They go slack and can be dragged and thrown. The wrong solution should work.<br>*Test: Drag a stranded customer to the door and toss them onto a waiting cart. Their arms and legs hang over the sides and the delivery still counts.*
 
 ### Voice and sounds
 
-- **CH16 · Hear what your friend does.** What a character does can be heard, not only seen. A speaker icon shows who talks.
+- **CH16 · Hear what your friend does.** What a character does can be heard, not only seen. A speaker icon shows who talks.<br>*Test: Face away while one friend works and another speaks. Identify the job by ear, then turn and find the speaker icon over the right head.*
 
-- **CH17 · Our own characters and voices.** Own characters and jokes. Never copyrighted memes or sounds. Never a real person's voice.
+- **CH17 · Our own characters and voices.** Own characters and jokes. Never copyrighted memes or sounds. Never a real person's voice.<br>*Test: Pick a face and a spoken joke from the opening scene. Trace both to the team's own sketches, script and original character voice.*
 
 - **CH18 · Short barks, with subtitles.** Characters speak in one to four words at the moment something happens: a warning, a cheer, a complaint. Never a speech. Each bark has a subtitle that can be turned off, and the same line never plays twice in a row.<br>*Test: ten minutes of play; list every bark heard, with its subtitle on screen.*
 
-- **CH19 · One house figure in every game.** All our games share one kind of figure: the same body, the same eyes and the same way of moving, dressed for each game with a hat and clothes (CH7). It is on the cover, in the opening and in the players' hands, so one picture is enough to know whose game it is.<br>*Test: the covers of three of our games side by side; a stranger says they come from the same studio.*
+- **CH19 · A family resemblance.** For a series, try a shared face or movement with a silhouette specific to the job (CH7). Carry it from the cover into play.<br>*Test: Mix three covers, hide their titles and ask which belong together. The viewer can still tell the characters and their jobs apart.*
 
 ### How a character is judged
 
@@ -637,79 +670,95 @@ Tivolit and the meteorite game hold our best characters so far.
 ## Art
 _Part 12_
 
-One style per game. Warm, soft, round and bright. Low poly is allowed, never ugly.
+Decide how this place should feel to play in. Keep its silhouettes and surfaces recognisable at a glance. The examples below start with a bright physical comedy. Choose colour, scale and light for the actual scene.
 
 ### Style
 
-- **AR1 · Warm and soft.** Warm light, soft shadows, blue sky with clouds, green. Round, chunky shapes.<br>No hard boxes. No flat surfaces without life.<br>*Test: a picture with no hard boxes and no grey haze.*
+- **AR1 · Give each place a recognisable silhouette.** Choose a light direction, material family and shape language for the place. A toy town might use rounded roofs and blue shadow. A wet valley might use broken ridges and leaf shade.<br>*Test: Show a small view without text. A new player can point out the place to work, the route there and one shape that belongs to this game.*
 
-- **AR2 · Strong warm colours.** A clear sky and no grey haze. Clear light moods, like a clear day or a sunset. Lots of things moving in the picture.
+- **AR2 · Colour has a job.** Keep important colours distinct across the day. Use shape or value as a second way to read an instruction.<br>*Test: Remove colour from the image and ask someone to find a ripe crop, an active station and a closed route. Each has a cue beyond its hue.*
 
 - **AR3 · One style that holds together.** Clean silhouettes, one palette, real shading and surface detail. No flat grey or beige boxes.<br>*Test: side by side with a game that sells in the same genre, ours is at least as good.*
 
 - **AR4 · Not too much stuff.** What the player should find or do is the clearest thing in the picture.<br>Decor like stones, sticks and junk is sparse and quiet. The ground feels alive, never messy.<br>*Test: in every still: does the goal show at once, or does it drown in decor?*
 
-- **AR5 · Not too dark.** The lamp is on by default. Darkness is an event with a cause.<br>*Test: nothing is blown out to flat white or yellow, and nothing important is black.*
+- **AR5 · A readable way out.** Keep important shapes clear of pure black and blown highlights. If darkness changes the task, let players see it coming and reach a light or an exit.<br>*Test: Cross into the darkest playable room with standard brightness and with brighter assistance. Find the door and the nearest useful object in each pass.*
 
 ### Colour
 
-- **AR6 · One colour per role.** In Tivolit, red and cream is the ride. Lime is a person. Turquoise is a hand. Yellow on black means "this comes off".
+- **AR6 · One colour per role.** In Tivolit, red and cream is the ride. Lime is a person. Turquoise is a hand. Yellow on black means "this comes off".<br>*Test: Freeze the busiest moment on the ride. A new player can point to the operator, the working hand and the loose part by colour.*
 
-- **AR7 · Hazard stripes.** Yellow FFC81E on black 17171C, on everything that can break, come loose or open.
+- **AR7 · Hazard stripes.** Yellow FFC81E on black 17171C, on everything that can break, come loose or open.<br>*Test: Walk around a closed machine and mark every striped joint. Open it and check that the marks match the parts that move or come off.*
 
-- **AR8 · A palette, as an example.** Tivolit's ride: red D23A33, cream F2E6C8, yellow FFC81E, steel 5B6472, dark 23262E.<br>Props: cone orange F2702A, crate B98A4E and 7A5630, drum blue 2E6F8E, iron 2A2F3A.<br>Wrench: steel AEB8C6, grip D23A33, wheel FFC81E.
+- **AR8 · A palette, as an example.** Tivolit's ride: red D23A33, cream F2E6C8, yellow FFC81E, steel 5B6472, dark 23262E.<br>Props: cone orange F2702A, crate B98A4E and 7A5630, drum blue 2E6F8E, iron 2A2F3A.<br>Wrench: steel AEB8C6, grip D23A33, wheel FFC81E.<br>*Test: Put a cone, a crate and a drum beside the ride. From the entrance each keeps its own colour and the wrench grip still matches the red paint.*
 
 ### Materials and surfaces
 
-- **AR9 · Three finishes.** Matte: metalness 0, smoothness 0.12. Cloth, wood, rubber.<br>Paint: metalness 0.05, smoothness 0.62. Painted metal and plastic. Most things.<br>Steel: metalness 0.75, smoothness 0.7.
+- **AR9 · Three finishes.** Matte: metalness 0, smoothness 0.12. Cloth, wood, rubber.<br>Paint: metalness 0.05, smoothness 0.62. Painted metal and plastic. Most things.<br>Steel: metalness 0.75, smoothness 0.7.<br>*Test: Turn a cart with a canvas bag, a painted rail and a steel rim under one lamp. A broad shine moves over the paint, the rim catches a sharp reflection and the weave stays visible.*
 
-- **AR10 · Glow is colour plus bloom.** A bulb is an unlit sphere with its warm colour turned up 3.4 times. Bloom does the rest.<br>Bulbs are 10 to 11 cm on a machine, 24 cm on top of a pole. Strings sag between poles.<br>Bulbs flicker with the machine they sit on and go almost dark when the power is off.<br>By day glow is rare. Use it for the one thing that must pull the eye.
+- **AR10 · Glow is colour plus bloom.** A bulb is an unlit sphere with its warm colour turned up 3.4 times. Bloom does the rest.<br>Bulbs are 10 to 11 cm on a machine, 24 cm on top of a pole. Strings sag between poles.<br>Bulbs flicker with the machine they sit on and go almost dark when the power is off.<br>By day glow is rare. Use it for the one thing that must pull the eye.<br>*Test: Start the machine at dusk and cut its power. You can count the warm bulbs through the glow as they flicker and fade with the motor.*
 
 ### Light and shadows
 
-- **AR11 · Two light colours, no more.** Warm light on the thing you work on, cool light on its shadow side. Every object shows both.<br>Two light colours per room.<br>*Test: two light colours are visible on the main object.*
+- **AR11 · Light the thing you want someone to touch.** Try a warm side light and a cooler sky fill. Turn the object until its working edge, grip and contact separate. Add another light only when it solves a visible problem.<br>*Test: Move the object from sun to shade and view it at playing distance. A player can still point out the grip and tell which side is facing them.*
 
-- **AR12 · Daylight.** The sun is warm white, intensity about 1.2 to 1.5, with soft shadows.<br>Ambient light: a clear blue sky above, a warm bounce from the ground.<br>Point lights only indoors. Put the effort into soft contact shadows.
+- **AR12 · Protect detail in daylight.** Angle the sun across the playable path. A soft sky fill should keep material in the shadow and leave room for a bright highlight.<br>*Test: Follow a shallow groove in snow into shade. The last untouched strip stays visible in both halves of the shot.*
 
-- **AR13 · Night.** Warm (1, 0.66, 0.30) for bulbs and lamps. Cool (0.50, 0.64, 1) for the moon.<br>The moon is the main light, soft shadows, intensity 0.5.<br>One work light is the only other lamp with shadows.<br>Lamps near the player stay low. Too bright washes out things at arm's length.<br>Night lives outside the windows. Indoors it is light.
+- **AR13 · Let a lamp guide the night route.** Separate the light on a destination from the background. A warm lamp and a cool sky are one starting combination.<br>*Test: Turn away and back on the darkest route. A newcomer finds the correct door without mistaking a bright distant window for it.*
 
-- **AR14 · A real light only where it must light something.** Many bulbs can share one light. In Tivolit, 18 bulbs share one.
+- **AR14 · Pay for the light that changes the scene.** Try one light for nearby bulbs. Use emission for a visible filament. Use a real light where a moving object must catch it.<br>*Test: Walk past with a carried object. Compare one active light with several. Keep the least expensive setup that shows the object entering and leaving the pool of light.*
 
-- **AR15 · Shadows.** Main shadow map 4096, shadow distance 50 metres, soft shadows on.
+- **AR15 · Shadow contact before distance.** Set a working distance from the player’s task. A 4096 map over 50 metres is one comparison for a large outdoor scene. Try a shorter range and simpler distant shadows on the web.<br>*Test: Walk beside a cart from the near end of the yard to the far gate. Its wheels stay planted in soft shadows that move smoothly across the ground.*
 
 ### Sky and ground
 
-- **AR16 · Outside by day.** Blue sky, green grass, one warm main colour, soft shadows, white clouds. No haze.<br>The sky is flat blue with a lighter horizon and flat white clouds. Keep a silhouette line at the horizon.
+- **AR16 · Depth outside.** Layer a clear foreground, a playable middle distance and a quieter horizon. A band of mist can separate ridges if it leaves the path clear.<br>*Test: Show the route in clear weather and in mist. Two players agree on the next reachable ledge before either moves.*
 
-- **AR17 · Inside.** Pastel turquoise with pink or orange. A floor in a clean middle tone. A darker strip at knee height along the walls.
+- **AR17 · Keep a route through a bright doorway.** Use a floor and a wall of different values. Give the door a frame that survives looking towards a bright exterior.<br>*Test: Carry something from outside to a shelf and back. A player can see the threshold and choose the right shelf before their eyes have to readjust.*
 
-- **AR18 · At night.** A flat navy sky. Big pale clouds just lighter than the sky. A black tree line with a blue rim. Warm lamps.<br>One far-away thing that says where you are, like a wheel of small bulbs.
+- **AR18 · A night sky gives the world an outline.** Place the darkest silhouettes against a readable patch of sky. Reserve the strongest contrast for the route, the threat or the friend.<br>*Test: Follow a friend over a ridge and under a roof. Their outline stays separate from the trees, even when their name is hidden.*
 
-- **AR19 · Wet ground at night.** The ground mirrors the world: sharp in puddles, smeared between them. Every bulb shows twice. It is half the night look.<br>By day, skip it, or use it at 0.2 strength on a polished floor only.
+- **AR19 · Wet ground tells you where it rained.** Use wider reflections on rough ground and a cleaner image in puddles. Keep a dry strip under a roof. Try a simpler sky reflection at distance.<br>*Test: Walk across the join in motion. The player distinguishes ground from deep water and the reflection stays attached as the camera turns.*
 
 ### Post-processing
 
-- **AR20 · Neutral tonemapping.** Not ACES. ACES greys out saturated toy colours.
+- **AR20 · Choose a tone curve with real materials.** Compare Neutral and ACES at matched middle brightness on the same scene. A bright toy town may benefit from Neutral. Pick the result that keeps useful colour and highlight detail.<br>*Test: Move a red toy and an orange cone from shade into full sun. Their colours stay distinct and the brightest side of the toy still shows its moulded detail.*
 
-- **AR21 · Night settings.** Bloom threshold 1.0, intensity 0.75, scatter 0.72, clamp 10, a warm tint.<br>Vignette 0.26.<br>Exposure +0.25, contrast +10, saturation +14.<br>Retune only intensity and exposure. Keep the threshold at 1.0 so only bright colours glow.
+- **AR21 · Leave edges inside a night glow.** Set exposure first, then add the smallest halo that makes a lamp read at distance. Check the darkest corner as well as the brightest sign.<br>*Test: Toggle bloom off and on from the same spot. The bulb, frame, handle and nearby warning remain separate at both settings.*
 
-- **AR22 · Day settings.** Bloom intensity 0.25 to 0.35, threshold still 1.0. Only real highlights and lamps glow.<br>Exposure 0, saturation +10, vignette 0.15.
+- **AR22 · Protect small daylight highlights.** Try a bloom threshold around 1 and an intensity near 0.3 as a starting comparison in the chosen pipeline. Tune to the scene and keep UI out of the effect.<br>*Test: Look towards a bright sky over a white roof. The roof line, window and prompt each have an edge during a slow pan.*
 
-- **AR23 · Clean edges.** Linear colour, HDR on, 4× multisampling, plus edge smoothing on the camera.
+- **AR23 · Clean edges in motion.** Compare edge treatments at the real drawing size. Test a lower-cost option beside 4× MSAA. Record the effect of HDR, render scale and any second pass separately.<br>*Test: Pan slowly past a thin railing against bright water. Each bar keeps a smooth outline through the turn and the gaps stay open.*
 
 ### Camera
 
-- **AR24 · Close.** Eye level or tight behind the back. You stand in the middle of the mess.<br>First person: 74° field of view. Wide shots: 58° to 64°.<br>*Test: the character or tool fills at least a fifth of the picture's height.*
+- **AR24 · Frame the action first.** For a player camera, leave enough room to see the next target and where the object will land. Check different aspect ratios and fields of view.<br>*Test: Carry the largest object into a corner with a friend. At both ends of the field of view setting, the player sees the target and the exit.*
 
-- **AR25 · The main thing is big and free.** The thing the game is about fills at least a third of the picture. Nothing stands between it and the camera: no pole, hand or other figure.
+- **AR25 · Give the main subject space in a still.** For a cover or a store still, try a large subject with a quiet edge around the silhouette. Choose the framing separately from the interactive camera.<br>*Test: Shrink the cover to a library tile. A viewer can describe the subject’s action and identify the object it affects.*
 
-- **AR26 · Sell the scale.** A wide picture where the player is 2 % of its height.<br>A landmark far away at the start becomes a place you walk into later.
+- **AR26 · Show size through a familiar object.** Place something recognisable beside an unusual structure. Use a player’s route past it to reveal the scale.<br>*Test: A viewer can tell which doorway fits the vehicle before it reaches the building. Check from the playable view as well as the wide shot.*
 
-- **AR27 · Players light the dark.** Lamps you carry or set down glow in one or two colours and light the wall around them. The dark is a job, not a mood.<br>*Test: three lamps set down change what you can see in a dark place.*
+- **AR27 · Let light change the job.** Where players carry or place lamps, show what the beam reaches on the surface. Keep a way to recover a dropped light.<br>*Test: Move a lamp from the floor to a shelf. A player can describe the newly visible path, retrieve the lamp and get back to the entrance.*
 
-- **AR28 · Treasure has its own colour.** What you look for is the only thing in that colour, and it glows a little, so it pops out of a dark wall.<br>*Test: someone new finds the treasure in a still within two seconds.*
+- **AR28 · A find has a recognisable shape.** Use value, form or a restrained highlight to distinguish an important find. Treat a glow as support for a real material.<br>*Test: Show the scene in motion, then in greyscale with glow off. A new player can still point out the find and where to reach it.*
 
-- **AR29 · A lamp on F from the first second.** In any game with a dark place, F turns a lamp on and off. Nothing to buy, no battery, no slot, and it never takes the tool out of your hand. It sits a little to the side of the eye so it casts real shadows, and friends see a faint beam where you look.<br>*Test: a new player in a dark place presses F and sees; the tool is still in the hand.*
+- **AR29 · A usable light in a dark opening.** If a portable light is essential, give it before the first dark stretch. Show its current binding and leave an alternative for players who need more light.<br>*Test: Enter the first dark room twice with a remapped control. The player can restore a usable view, find the door and return without a reset.*
+
+## Lighting in motion
+
+Choose a route, an object and a decision. A still can show colour. Walk through the light to judge a change of state, an edge or a crossing.
+
+- **LT1 · Find the working edge.** Test a decision in the actual player camera at noon, in shade and against the brightest background.<br>*Test: At a small size, ask a new player to point out what to use. Repeat in greyscale without a marker. Record first choices and misses in each view.*
+
+- **LT2 · Contact through movement.** Check a wheel, foot or floating object across a slope, a corner and a change of detail level.<br>*Test: Pause on both sides of each transition. A viewer can tell when it touches, lifts or gets stuck. No sliding patch of shadow suggests a false landing.*
+
+- **LT3 · A material shows its state.** Use shape, surface and response to show a useful change such as wet to dry, empty to full or packed to loose.<br>*Test: Put two stages of one material side by side, then swap their positions. A player picks the usable one in both lights without reading a label.*
+
+- **LT4 · A crossing keeps its bearings.** Follow a friend through a door, across the waterline or into night. Hold the camera exactly on the boundary.<br>*Test: Replay at 30 and 60 frames per second. No white flash, repeated fog switch or sudden roll hides the friend or exit.*
+
+- **LT5 · Measure one lighting change.** Freeze the route, weather and camera. Verify the selected effect actually changes in the tested build before comparing its cost.<br>*Test: Capture frame times with and without the effect. Report median, p95, p99, worst stall, real drawing size and hardware. A difference within normal run variation stays unknown.*
+
+- **LT6 · Both players can see the same choice.** Use a high and a low graphics level in the same place. Include a friend against the sun and an obstacle in shadow.<br>*Test: Both players can identify the friend, the hazard and the safe opening with sound off. Neither level removes an obstacle or gives away a hidden route.*
 
 ## Textures and surfaces
 _Part 13_
@@ -738,9 +787,9 @@ Colour and shape do the work. Texture only adds life up close.
 
 - **TX11 · Smooth, not noisy.** No bumpy surface noise. Shine comes from the three finishes: matte, paint and steel.<br>*Test: nothing sparkles or crawls when the camera moves.*
 
-- **TX12 · Glow is saved for lamps and the goal.** Nothing else lights up by itself.<br>*Test: in a dark still, only lamps and the goal glow.*
+- **TX12 · Explain the brightest surface.** Keep the light source believable and preserve material detail. A handle or ripe berry can stand out by contrast alone.<br>*Test: Compare sun, shade and darkness with bloom off. A lamp reads as a source and a nearby usable object keeps its texture.*
 
-- **TX13 · Text on a surface follows the sign rule.** A shop name or a price tag. Nothing that explains.
+- **TX13 · Text on a surface follows the sign rule.** A shop name or a price tag. Nothing that explains.<br>*Test: Read every painted word between the entrance and the till. The signs name places or show prices, and the player can work out the job from the objects.*
 
 - **TX14 · It works in grey.** Take the colour away and the main thing still stands out from the background.<br>*Test: a grey version of a still; the goal is still the clearest thing.*
 
@@ -754,7 +803,7 @@ Colour and shape do the work. Texture only adds life up close.
 
 - **TX19 · Wet is a state of the same ground.** Wet ground is darker and shinier, the lows fill with puddles first, and porous ground (sand, mud, joints) darkens more than stone. Sand by the water is wet; sand up the beach is dry.<br>*Test: a dry and a wet still of the same spot; the puddles sit in the low spots only.*
 
-- **TX20 · One shared ground library.** Every game takes its sand, grass, dirt, stone and planks from the same studio library and only changes the tint. A better surface there makes every game better at once.<br>*Test: the game's ground materials come from the shared library, tinted to its role colours.*
+- **TX20 · Reuse a tested surface.** A shared stone or timber material can save work. Adapt scale, wear and response to the weather and camera of this place.<br>*Test: Compare the reused surface in two settings under the same light. Check scale against a foot or wheel, visible wear and how a wet patch reads at normal distance.*
 
 - **TX21 · Paint the level, then texture it.** One soft colour map covers the whole level: lush, dry and damp patches, worn yards, banks along the water. The tiled ground only adds grain on top. Paths come from the map, not from random noise, and where a path meets grass the edge stays crisp.<br>*Test: a still from high above; you can tell the yard, the path and the river bank apart by colour alone, and no two patches look alike.*
 
@@ -765,33 +814,33 @@ Colour and shape do the work. Texture only adds life up close.
 ## Assets
 _Part 14_
 
-Models are few, round and chunky, and built from the same handful of shapes in every game.
+For the Hyperscrap look, start with a few chunky shapes. Choose other proportions when the game needs a different silhouette.
 
-- **AS1 · Two shapes build everything.** A profile turned round an axis, or a box with rounded edges. No sharp box anywhere.
+- **AS1 · Two shapes build everything.** A profile turned round an axis, or a box with rounded edges. No sharp box anywhere.<br>*Test: Turn a finished machine against a plain background. Each large part has a smooth curved profile or a box shape with rounded corners.*
 
-- **AS2 · Rounded edges.** Edge radius 1 to 2 cm on small parts, 3 to 6 cm on things from the size of a hand to the size of a crate.
+- **AS2 · Rounded edges.** Edge radius 1 to 2 cm on small parts, 3 to 6 cm on things from the size of a hand to the size of a crate.<br>*Test: Slide a lamp past a handle and a crate. A thin highlight wraps around the handle and a wider one follows the crate corner.*
 
-- **AS3 · Enough sides.** Round things get 20 segments. Bolt heads get 6, with flat shading.
+- **AS3 · Enough sides.** Round things get 20 segments. Bolt heads get 6, with flat shading.<br>*Test: Spin a wheel slowly in close view. The rim looks round through the whole turn and each bolt head still shows six flat sides.*
 
-- **AS4 · Chunky sizes.** A bolt head is 12 cm. A lever knob is 17 cm. A wrench is half a metre.
+- **AS4 · Chunky sizes.** A bolt head is 12 cm. A lever knob is 17 cm. A wrench is half a metre.<br>*Test: Stand where the player first reaches the machine. The hand fits the knob, the wrench spans the bolt and each part is easy to pick out.*
 
 - **AS5 · The tool is too big on purpose.** In the hand it is scaled up about one and a half times.<br>Tilt the tool head away from the camera. Pointed back at the camera, a tool reads as a grey bar.<br>*Test: in first person, the glove and the tool are in the picture, and the tool looks like a tool.*
 
 - **AS6 · The shape says what it does.** One tool does one thing, and you see at once which.<br>*Test: a new player uses the right tool on the right thing without text.*
 
-- **AS7 · Tool levels differ in shape.** Not only in colour. Thickness 2 %, 5 % and 9 % of the picture's width, and one new part per level.
+- **AS7 · Tool levels differ in shape.** Not only in colour. Thickness 2 %, 5 % and 9 % of the picture's width, and one new part per level.<br>*Test: Lay all three tool levels on the floor in a black and white picture. A player can put them in order and point to the part each upgrade adds.*
 
-- **AS8 · Real size in the shop.** A ware is shown at its real size, with the price on it.
+- **AS8 · Real size in the shop.** A ware is shown at its real size, with the price on it.<br>*Test: Buy the item on display and carry it back to the shelf. It fits the same space and the amount spent matches the tag.*
 
-- **AS9 · Loose parts that land well.** Any object can become a loose body that rings, sparks and splashes when it lands, and stays.<br>Its size sets how loud and how deep it sounds.<br>A part that falls keeps the speed it had.
+- **AS9 · Loose parts that land well.** Any object can become a loose body that rings, sparks and splashes when it lands, and stays.<br>Its size sets how loud and how deep it sounds.<br>A part that falls keeps the speed it had.<br>*Test: Let a small and a large part roll off a moving cart. Both carry forward and settle where they land, with a deeper, louder sound from the large one.*
 
-- **AS10 · Debris has a ceiling.** About 20 board pieces and 40 bricks stay per wall section. Past that, the rest goes to sleep.<br>Under 300 live physics bodies per place.
+- **AS10 · Debris has a ceiling.** About 20 board pieces and 40 bricks stay per wall section. Past that, the rest goes to sleep.<br>Under 300 live physics bodies per place.<br>*Test: Break several wall sections in quick succession. Each leaves roughly twenty board pieces and forty bricks while older rubble settles and the live body count stays below 300.*
 
-- **AS11 · One kit for every game.** Each part is built once, with its own tuning numbers, and moved between games. A part that works in one game is copied to the next. Change the numbers, not the build.
+- **AS11 · Reuse a part with a clear job.** Keep common behaviour in a shared source. Tune size, response and motion for the people using it here.<br>*Test: Place the same kit part in a second game and change its size and speed. Both copies still perform the same action and share the same source.*
 
 - **AS12 · Nothing looks unfinished.** No grey boxes. No placeholder look. Nothing that pops in as you move.<br>*Test: every still: does anything look unfinished? Fix the worst first.*
 
-- **AS13 · Nothing hangs in the air.** No floating parts. No tool or hand left in an outside camera shot.
+- **AS13 · Nothing hangs in the air.** No floating parts. No tool or hand left in an outside camera shot.<br>*Test: Switch to an outside view while dropping a tool. It comes to rest on the floor and the player walks away with both hands attached.*
 
 - **AS14 · The tool in your hand is the best-made thing in the game.** It is on screen all the time, so it gets the most parts: vents, a rubber grip, screws, paint worn at the edges.<br>*Test: a still of only the tool holds up at full size.*
 
@@ -812,51 +861,51 @@ _Part 15_
 
 ### Places and rooms
 
-- **W1 · The world hangs together.** You walk from the lobby out to the street, the shop, the big machine and the big build. No loading screens in between.
+- **W1 · The world hangs together.** You walk from the lobby out to the street, the shop, the big machine and the big build. No loading screens in between.<br>*Test: Follow a friend from the lobby through the shop to the work site. Keep them in sight through each doorway as the job carries on.*
 
-- **W2 · Big shapes first.** A few giant rocks, then groups of trees in three sizes, then small things.
+- **W2 · Big shapes first.** A few giant rocks, then groups of trees in three sizes, then small things.<br>*Test: Approach the clearing from the far side of the map. The rock shapes lead you in, the trees break into groups and the small plants come into view at your feet.*
 
-- **W3 · One colour per place.** Each zone has its own mood, its own ground colour and its own things.
+- **W3 · One colour per place.** Each zone has its own mood, its own ground colour and its own things.<br>*Test: Show one cropped view of the ground and nearby props from each zone. A returning player can place every picture on the map.*
 
-- **W4 · Check the edges.** Ends, back sides, the sea, the sky.<br>Where does the player walk and find nothing? What looks empty, unfinished or boring? What would a good game have here? Build the best answer.
+- **W4 · Check the edges.** Ends, back sides, the sea, the sky.<br>Where does the player walk and find nothing? What looks empty, unfinished or boring? What would a good game have here? Build the best answer.<br>*Test: Walk the boundary and look behind the largest building. At each dead end there is something to find, a view worth stopping for or a clear way onward.*
 
 ### Readable goals
 
-- **W5 · The goal is the clearest thing.** Light up the goal. Give it a clear shape and colour. Let it move or make a sound. Put it in the player's way. Let the first try show what happens.<br>*Test: a new player finds the job in 30 seconds without reading anything.*
+- **W5 · A goal you can distinguish.** Give the next usable thing a clear edge, light, motion or sound. Prevent distant prices and future goals from taking over the route.<br>*Test: From the spawn and the last bend, ask a new player to point at the next usable object. Repeat with the largest captions and no sound.*
 
-- **W6 · The world teaches the rules.** Colour-coded zones. Plain lines on the floor that lead to the goals. Striped warning tape on everything that can break.<br>A shift timer is a wall clock with a coloured sector.
+- **W6 · The world teaches the rules.** Colour-coded zones. Plain lines on the floor that lead to the goals. Striped warning tape on everything that can break.<br>A shift timer is a wall clock with a coloured sector.<br>*Test: Hide the instructions and start a shift. A new player follows the floor markings to the job, spots the loose part and reads the time left from the wall clock.*
 
-- **W7 · Dangers show before they hit.** A warning comes before every danger.
+- **W7 · Danger arrives with a warning.** Give the player enough time to notice the warning and move. Pair a sound with a visible change in the world.<br>*Test: Trigger the danger while music, conversation and a reward overlap. Repeat in silence. A newcomer notices the warning and has time to take the safe route both times.*
 
 ### Pacing a level
 
-- **W8 · Fast, with no waiting.** Fast movement, instant respawn, short screens you can skip, joke pauses of about one second. Make the level harder rather than the player slower.
+- **W8 · Fast, with no waiting.** Fast movement, instant respawn, short screens you can skip, joke pauses of about one second. Make the level harder rather than the player slower.<br>*Test: Skip the opening, miss the first jump and try again. The player is back in motion as soon as the brief reaction ends.*
 
-- **W9 · Hard because of physics.** Difficulty comes from real physics and ways to fail, not only timers.<br>*Test: a new player fails a new level several times; a bot proves it.*
+- **W9 · The cause of a mistake is readable.** Let a player see the turn, weight or surface that made a move difficult. Give them a nearby way to try again.<br>*Test: After a miss, ask what happened and watch the next attempt. The player changes an action that can actually affect the result.*
 
-- **W10 · The first ten minutes.** Every moment of the first run has a clear next step. Find the places where a new player stands still, and fix those first.
+- **W10 · The first ten minutes.** Every moment of the first run has a clear next step. Find the places where a new player stands still, and fix those first.<br>*Test: Watch a new player for ten minutes without giving directions. At each pause they can point to the next job and set off on their own.*
 
-- **W11 · A fast path and a curious path.** They differ. Secrets hide off the fast path.
+- **W11 · A fast path and a curious path.** They differ. Secrets hide off the fast path.<br>*Test: Run straight to the finish, then take a side path. The detour reveals a secret hidden from the fast route and rejoins the level.*
 
-- **W12 · Work comes in waves.** 5 to 7 loose things at once, piling up.
+- **W12 · Work comes in waves.** 5 to 7 loose things at once, piling up.<br>*Test: Leave the first wave untouched until the next arrives. Five to seven pieces arrive together and the second wave builds a visible pile on the first.*
 
-- **W13 · Rules you can twist.** Weather, night, a new danger, one team rule per session. The same place plays a new way.
+- **W13 · Rules you can twist.** Weather, night, a new danger, one team rule per session. The same place plays a new way.<br>*Test: Play the same route twice with one change in the weather. A shortcut that worked on the first run gives the crew a reason to take a different path.*
 
-- **W14 · Speedrun in every level.** A timer, a personal best, hard medal times, a button to restart at once, and a result card worth a screenshot. In co-op it counts as team time.
+- **W14 · Speedrun in every level.** A timer, a personal best, hard medal times, a button to restart at once, and a result card worth a screenshot. In co-op it counts as team time.<br>*Test: Finish together and restart from the result card. Both players see the same team time and medal, and the best time survives a slower run.*
 
 ### Physics objects
 
-- **W15 · A full room of loose things.** 20 or more loose things and 10 figures that can fall over, in every work room.<br>*Test: run through a room; at least ten things have moved.*
+- **W15 · A full room of loose things.** 20 or more loose things and 10 figures that can fall over, in every work room.<br>*Test: Take a loaded cart through the room. Useful shortcuts stay open and loose props visibly respond to the route the player takes.*
 
-- **W16 · More physics.** Seesaws, rope bridges, loose crates, swinging sacks.
+- **W16 · More physics.** Seesaws, rope bridges, loose crates, swinging sacks.<br>*Test: Roll a crate onto one end of a seesaw and step off. The loaded end sinks and the far end lifts before the board settles.*
 
-- **W17 · Bodies and things share one world.** Slack bodies and loose things collide with each other, so a suitcase can knock a person over. A thrown or hit part knocks down a worker it meets for 3 seconds after the throw.
+- **W17 · Bodies and things share one world.** Slack bodies and loose things collide with each other, so a suitcase can knock a person over. A thrown or hit part knocks down a worker it meets for 3 seconds after the throw.<br>*Test: Watch a suitcase tumble off a moving cart. If a worker trips over it in the first three seconds, the worker goes limp and the case bounces away.*
 
 - **W18 · The shop is the most dressed place.** Around the place you buy: a hut with a funny sign, bunting, props that say who runs it, and a shopkeeper with a pose. Where you work stays clear.<br>*Test: a still of the shop tells a story without a word.*
 
-- **W25 · One value moves everything.** A water level, a tilt, the time of day. Everything loose follows at once.
+- **W25 · One value moves everything.** A water level, a tilt, the time of day. Everything loose follows at once.<br>*Test: Raise the water while two crates and a boat sit at different depths. Each lifts as the water reaches it and settles as the water drains.*
 
-- **W19 · A big lever.** A lever that empties everything, easy to pull by mistake.
+- **W19 · A big lever.** A lever that empties everything, easy to pull by mistake.<br>*Test: Rush to the controls beside a full line. The big lever is within easy reach and one pull empties every full section in view.*
 
 - **W20 · At least two things that go wrong by themselves.** Every level has at least two hazards that go off when someone is sloppy.<br>*Test: one clip per hazard.*
 
@@ -864,11 +913,11 @@ _Part 15_
 
 ### Destruction and change
 
-- **W22 · Damage is a hole you see.** Not a meter. A cut in a tree that grows. A hole that burns. Bricks that are missing.
+- **W22 · Damage is a hole you see.** Not a meter. A cut in a tree that grows. A hole that burns. Bricks that are missing.<br>*Test: Stop halfway through knocking down a wall and hide the progress display. A player can point to the opening and the bricks still blocking the way.*
 
-- **W23 · Marks stay.** Cracks, marks and debris stay where they fell.
+- **W23 · Marks stay.** Cracks, marks and debris stay where they fell.<br>*Test: Leave a cracked board beside a pile of rubble, finish another job and come back. The crack and the fallen pieces are still where you left them.*
 
-- **W24 · Growth you can see.** The same camera spot before and after. What you produce lies in a pile you watch grow. The rival or the goal stays on the horizon.<br>*Test: the same wide camera at start and end differs clearly.*
+- **W24 · Growth you can see.** The same camera spot before and after. What you produce lies in a pile you watch grow. The rival or the goal stays on the horizon.<br>*Test: Bring a returning player back through the entrance. They can point to a change they made and say what they can now do there.*
 
 - **W26 · Wide enough for two.** Every door, stair, ramp, jetty and walkway fits two players side by side with room to spare. Steps are even, and there is nothing on the edges to snag on. In co-op a narrow path is a queue, and a queue is not fun.<br>*Test: a walk bench sends two players through every door and up every stair side by side; nobody stops or gets stuck. A still of each stair shows even steps.*
 
@@ -893,7 +942,7 @@ _Part 16_
 
 - **SY8 · The place remembers.** What happened here before shows in the world: what the last crew left, what is patched, what is locked.<br>*Test: a player guesses the history without reading.*
 
-- **SY9 · Small, human stakes.** A lawn, a wedding, a rent, a boss. Never the fate of the world, unless that is the joke.
+- **SY9 · Small, human stakes.** A lawn, a wedding, a rent, a boss. Never the fate of the world, unless that is the joke.<br>*Test: Stop just before the deadline and ask what a missed delivery would mean. The player can name the person waiting and what goes wrong for them.*
 
 - **SY10 · The ending is played.** The crew uses the big build themselves. It can go wrong in a funny way, and that is an ending too.<br>*Test: two different endings recorded from play.*
 
@@ -901,7 +950,7 @@ _Part 16_
 
 - **SY12 · The players write the real story.** Design for moments people retell. The end card names them.<br>*Test: a player tells a friend what happened, in one sentence, the next day.*
 
-- **SY13 · Lore is found, never told.** One line on a thing you collect. Nobody has to read it.
+- **SY13 · Lore is found, never told.** One line on a thing you collect. Nobody has to read it.<br>*Test: Finish once without stopping to read, then inspect a keepsake on the second run. Its single line explains a detail you passed earlier.*
 
 - **SY14 · A thirty-second opening.** The first time a save starts, a short film sets up the situation. At most five shots and thirty seconds, in the game's own world with its own figures. One short, dry line under each shot, and at least one shot with no words at all. "Hold Space to skip" shows from the first frame. The last shot is the figure doing the game's verb on the spot where play begins, and then the player is in. It never plays again for that save.<br>*Test: time it; under 30 seconds and five shots or fewer, skip works from the first frame, and the first frame of play is the place the last shot showed.*
 
@@ -909,62 +958,62 @@ _Part 16_
 
 ### Story without cutscenes
 
-- **ST1 · Almost never a cutscene.** The player keeps control. The camera is never taken. It should feel free. The one exception is the short opening (SY14).<br>*Test: after the opening, control is never taken from the player.*
+- **ST1 · Give control back cleanly.** Let the player skip an introduction or replay a clue. Preserve a clear way to pause and resume.<br>*Test: Skip at the first and last possible moment. Move, look and pause immediately. No held input, forced turn or lost hint carries over.*
 
-- **ST2 · Big moments happen while you play.** A big find is shown in the world: sound, particles, a voice or a figure calling out, or the one goal line.
+- **ST2 · Big moments happen while you play.** A big find is shown in the world: sound, particles, a voice or a figure calling out, or the one goal line.<br>*Test: Make the big find while a friend is carrying something nearby. They can turn towards the discovery and keep moving with their load.*
 
-- **ST3 · Story is said while you move.** If there is story, someone says it while you move freely.
+- **ST3 · Story is said while you move.** If there is story, someone says it while you move freely.<br>*Test: Run ahead, turn back and use a tool while a character speaks. The line finishes while the player still controls the view and the tool.*
 
-- **ST4 · The premise is the joke.** The crew are the last people anyone should hire for the job.
+- **ST4 · The premise is the joke.** The crew are the last people anyone should hire for the job.<br>*Test: Show the crew starting their first job with the dialogue muted. A new viewer can say what they were hired to do and why hiring them was funny.*
 
-- **ST5 · The laughs come from physics.** Everything is physics, and a mistake grows. A small slip turns a simple job into a bigger problem. That is the engine for laughs, not written jokes.
+- **ST5 · The laughs come from physics.** Everything is physics, and a mistake grows. A small slip turns a simple job into a bigger problem. That is the engine for laughs, not written jokes.<br>*Test: Let a loaded cart roll away during a simple delivery. Its first bump sets off a second mishap that the player can still interrupt.*
 
 ### Humour
 
 - **ST6 · Humour surprises.** It comes when you don't expect it, not all the time. Calm moments make jokes land. Better few jokes that hit than many that become wallpaper.<br>Each game picks its own dose. A party game gets more. A beautiful, curious game gets rare, dry jokes.<br>*Test: every joke gets a laugh or a clip when played, and two jokes never come right after each other.*
 
-- **ST7 · Break something calm.** A joke is best when it breaks something calm or beautiful. Place it rarely, in unexpected spots, with timing.
+- **ST7 · Break something calm.** A joke is best when it breaks something calm or beautiful. Place it rarely, in unexpected spots, with timing.<br>*Test: Watch the whole quiet stretch before and after the gag. The interruption happens once and the scene returns to its old rhythm.*
 
-- **ST8 · Three fixed jokes.** Every game has an opening gag, a running joke and a closing gag.
+- **ST8 · A joke that returns.** In a comedy, let an early action set up a running joke. Change its meaning when it comes back at the end.<br>*Test: Put the opening and closing gags beside two appearances of the running joke. A viewer recognises what came back and how the ending pays it off.*
 
-- **ST9 · Absurd and fast.** Meme-fast nonsense that turns into a clip: loud sound gags and silly escalation.
+- **ST9 · Absurd and fast.** Meme-fast nonsense that turns into a clip: loud sound gags and silly escalation.<br>*Test: Play a few seconds of the mishap from the first sound. The next thing goes wrong before the first object has settled and the whole joke fits in the clip.*
 
-- **ST10 · The game says who.** When something goes wrong or right because of one player, the game says who, dry and short: "p2. again." That is what friends argue about and replay for.
+- **ST10 · The game says who.** When something goes wrong or right because of one player, the game says who, dry and short: "p2. again." That is what friends argue about and replay for.<br>*Test: Have two friends take turns causing the same mishap. The short line names the right player each time, even when the other stands closer.*
 
-- **ST11 · Jokes live in the world.** On signs and vehicles, never in menus. At most one joke sign per room.
+- **ST11 · Jokes live in the world.** On signs and vehicles, never in menus. At most one joke sign per room.<br>*Test: Follow the route through every room and open the pause menu. Each room has at most one joke sign and the menu labels describe what the buttons do.*
 
-- **ST12 · Our own jokes.** Own jokes and characters. Never copyrighted memes or sounds.
+- **ST12 · Our own jokes.** Own jokes and characters. Never copyrighted memes or sounds.<br>*Test: Choose the funniest clip and track the character, punchline and sound back to the team's original work. Each has a source the team can show.*
 
 ### Dark humour
 
-- **ST13 · Dry satire, no gore.** No blood and no gore, so the age rating stays broad. Example: chickens are fed, and then the belt takes them to slaughter.
+- **ST13 · Dry satire, no gore.** No blood and no gore, so the age rating stays broad. Example: chickens are fed, and then the belt takes them to slaughter.<br>*Test: Watch the darkest joke once from the normal playing distance. A viewer can explain the absurd outcome and the scene stays free of blood or injury detail.*
 
-- **ST14 · Understood in one second.** Put it on the player's path, in view, where the player slows down: a gate, a lift, a failure.<br>Show the build-up and the payoff as the player watches.<br>Use sound, timing and at most one sign with one dry word. Never explain the joke in text.
+- **ST14 · Understood in one second.** Put it on the player's path, in view, where the player slows down: a gate, a lift, a failure.<br>Show the build-up and the payoff as the player watches.<br>Use sound, timing and at most one sign with one dry word. Never explain the joke in text.<br>*Test: Play the second around the payoff from the normal approach to the gate. A first-time viewer can say what happened without a replay.*
 
-- **ST15 · What if the player falls in there?.** Ask it for every machine, belt, chute and hazard. Build a dark payoff for the answer.
+- **ST15 · What if the player falls in there?.** Ask it for every machine, belt, chute and hazard. Build a dark payoff for the answer.<br>*Test: Follow an empty box through each machine, then let the character follow it. The outcome fits that machine and leaves the player able to continue.*
 
 ### Tone
 
-- **ST16 · Dry and underplayed.** Dry gen z humour, never explained. No slogans. No gen z slang.
+- **ST16 · Dry and underplayed.** Dry gen z humour, never explained. No slogans. No gen z slang.<br>*Test: Play the mishap with its reaction line, then mute the line. The joke still lands and the spoken version adds only a dry observation.*
 
 ### Secrets and mystery
 
-- **ST17 · Always one to three open questions.** A locked door, a mystery, something you see but can't reach yet. Answers come slowly, the biggest one late.<br>*Test: a new player asks about it during the first session.*
+- **ST17 · Always one to three open questions.** A locked door, a mystery, something you see but can't reach yet. Answers come slowly, the biggest one late.<br>*Test: Return after the first discovery. The player can name one clue they followed and one remaining question without reading a task list.*
 
-- **ST18 · A secret in the last third.** Something you can see but not reach yet.
+- **ST18 · A secret in the last third.** Something you can see but not reach yet.<br>*Test: Spot the hidden place early and try to reach it. A route opens in the final third and leads to the very thing you saw.*
 
-- **ST19 · Expecting beats getting.** Surprise rewards on top of progress you can see.
+- **ST19 · Expecting beats getting.** Surprise rewards on top of progress you can see.<br>*Test: Pause one step before a visible reward and ask what comes next. The player predicts the prize and gets a surprise alongside it.*
 
-- **ST20 · A threat shows itself in three steps.** Glimpses, then a shape, then a whole face.
+- **ST20 · A threat shows itself in three steps.** Glimpses, then a shape, then a whole face.<br>*Test: Freeze the first three sightings in order. The first shows a passing detail, the second gives away the outline and only the last reveals the face.*
 
 ## Systems depth
 _Part 17_
 
-Every system has a level it must reach before it counts as done. A quick, thin version does not count.
+Choose a test for the system’s job. A first version can be small enough to learn from in one session.
 
-The base pack is for every game: S01 to S07 and S14 to S21.
+Choose systems to fit the game. S01 to S07 and S14 to S21 are examples for a physical co-op world with a lasting home. Leave a home, an economy or automation out of a game that does not need it.
 
-The job pack is the game's own verbs: S08 to S13. Each game picks at least three. Every verb gets the same depth: a tool, a preview, a mark left in the world, and an effect on your friend.
+For a game about a shared job, choose one useful action from S08 to S13. Give it a tool, a preview and a visible result. Add a second action only if it changes what someone decides or what their friend can do.
 
 ### The base pack
 
@@ -980,9 +1029,9 @@ The job pack is the game's own verbs: S08 to S13. Each game picks at least three
 
 - **S06 · Damage and ragdoll.** Every way to get hurt has its own funny result that shows on the body. Up again within 5 seconds.<br>*Test: three kinds of damage, three results, and the time until playing again.*
 
-- **S07 · A face that reacts.** At least four faces, changing on a hit, a fall, a job done and while waiting.<br>*Test: one picture per face.*
+- **S07 · A face that reacts.** At least four faces, changing on a hit, a fall, a job done and while waiting.<br>*Test: Finish a task, stumble, recover and wait beside another player. Their partner can recognise the changed expression without relying on a status icon.*
 
-### The job pack (pick at least three)
+### Examples for a shared job
 
 - **S08 · Tear down.** At least two layers per wall. No wall vanishes as one whole slab. The pile stays until the job ends.<br>*Test: the same wall after 1, 5 and 20 hits.*
 
@@ -994,7 +1043,7 @@ The job pack is the game's own verbs: S08 to S13. Each game picks at least three
 
 - **S12 · Big machines.** At least one machine too strong for the job, that a clumsy player can wreck everything with.<br>*Test: one clip where the machine does the job right, and one where it wrecks it.*
 
-- **S13 · Hazards on site.** Every level has at least two things that can go wrong by themselves when someone is sloppy.<br>*Test: one clip per hazard.*
+- **S13 · Hazards on site.** Every level has at least two things that can go wrong by themselves when someone is sloppy.<br>*Test: Trigger two site hazards together. The player can identify each warning and reach a safe place without leaving the level.*
 
 ### Around the job
 
@@ -1012,7 +1061,7 @@ The job pack is the game's own verbs: S08 to S13. Each game picks at least three
 
 - **S20 · The home yard.** The big build and the next purchase can be seen from the room every time you come home.<br>*Test: the same view on three different visits.*
 
-- **S21 · Text and buttons on screen.** Four fixed things on screen, never more. Key hints show only what works right now.<br>*Test: count everything in a picture taken in the middle of a job.*
+- **S21 · Protect the space around the action.** Place labels where they belong. Prioritise an immediate warning over an optional purchase and give every seat its own signal.<br>*Test: Combine a reward, a second player and an urgent warning. The warning arrives in time and neither the friend nor the result is hidden.*
 
 Not yet set: start menu and settings, dressing the character and furnishing, mini games in use, driving, death and return, how hard it gets, how long a job takes. Until they are, they follow the rest of this recipe and the habits of the genre.
 
@@ -1025,35 +1074,35 @@ New findings are written in with their source. A number without a source is mark
 
 ### The ten laws
 
-- **L1 · No HUD during the core action.** No fixed words on screen. Meters are things in the world: a depth board on the pier, a wall clock, a gauge in the cockpit.
+- **L1 · Keep the view clear during work.** Put durable information in the world where it can be read. Leave captions, warnings, remapped inputs and requested assistance available.<br>*Test: Turn on the largest text, trigger a warning and complete a job. The player can read the warning and see the thing they need to use.*
 
-- **L2 · The hand and the tool are the character.** A thick glove low on the right, 10 to 25 % of the picture's width, in a colour nothing else in the world has. Two hands only for heavy things and big rewards.
+- **L2 · The hand and the tool are the character.** A thick glove low on the right, 10 to 25 % of the picture's width, in a colour nothing else in the world has. Two hands only for heavy things and big rewards.<br>*Test: Measure the glove while holding a light tool. It sits low on the right, fills 10 to 25 percent of the width and gains a second hand for a heavy load.*
 
-- **L3 · A white edge on exactly what the next press takes.** 2 px. A board, a cluster of bricks, a tool, a friend. One word and one key next to the thing, in the middle of the picture.
+- **L3 · A white edge on exactly what the next press takes.** 2 px. A board, a cluster of bricks, a tool, a friend. One word and one key next to the thing, in the middle of the picture.<br>*Test: Aim along a row of touching parts and use the key shown. Each press takes exactly the part outlined at that moment.*
 
-- **L4 · Every hit shows three ways.** The thing moves, particles fly, something stays on the ground.
+- **L4 · Every hit shows three ways.** The thing moves, particles fly, something stays on the ground.<br>*Test: Step through a hit frame by frame. The object moves on contact, chips fly and a piece remains where it lands.*
 
-- **L5 · Damage is a hole you see, not a meter.** A cut in a tree that grows. A hole that burns. Bricks that are gone.
+- **L5 · Damage is a hole you see, not a meter.** A cut in a tree that grows. A hole that burns. Bricks that are gone.<br>*Test: Stop halfway through breaking something and back away. Another player can point to the damaged spot and see the cut deepen on the next hit.*
 
-- **L6 · Buying and selling happen in the world.** The ware lies on the counter at real size. Payment is a shower of coins, a drone, a truck. No menu.
+- **L6 · Buying and selling happen in the world.** The ware lies on the counter at real size. Payment is a shower of coins, a drone, a truck. No menu.<br>*Test: Follow a sale through to the next purchase. You can see the goods change hands and take the new tool straight from the counter without opening a menu.*
 
-- **L7 · One value changes the whole world.** The water level, the tilt of a plane, the time of day. Everything loose follows.
+- **L7 · One value changes the whole world.** The water level, the tilt of a plane, the time of day. Everything loose follows.<br>*Test: Leave loose objects at opposite ends of the level and change the tide or tilt. Both ends respond to the same change, even when one is out of view.*
 
-- **L8 · The world teaches the rules.** Floor lines, colour-coded boards, striped warning tape on everything that can break. No signs that explain.
+- **L8 · The world teaches the rules.** Floor lines, colour-coded boards, striped warning tape on everything that can break. No signs that explain.<br>*Test: Watch a new player carry something fragile. They follow the markings to the right place and can point out what might break before touching it.*
 
-- **L9 · One colour per place.** A grey-blue cabin, a red cargo hatch, a purple night, a green forest.
+- **L9 · One colour per place.** A grey-blue cabin, a red cargo hatch, a purple night, a green forest.<br>*Test: Shuffle unlabelled pictures of the places a player has visited. They can sort the pictures by place using the colours alone.*
 
-- **L10 · Your friend is in the picture from the first second.** Name over the head, a speaker icon while talking, a hat for identity.
+- **L10 · Your friend is in the picture from the first second.** Name over the head, a speaker icon while talking, a hat for identity.<br>*Test: Join a friend and look at the first frame you can play. Their hat and name are visible, and the speaker icon follows their voice where voice chat is on.*
 
 ### Hands in first person
 
-- **FP1 · Empty hands.** Nothing in the picture. Only the aim dot in the middle.
+- **FP1 · Empty hands.** Nothing in the picture. Only the aim dot in the middle.<br>*Test: Put the last item down and stand still with empty hands. Only the aim dot remains over the scene.*
 
-- **FP2 · Holding.** The thing shows low on the right, with a little hand and forearm. It bobs with your steps, trails behind when you turn, and has weight.
+- **FP2 · Holding.** The thing shows low on the right, with a little hand and forearm. It bobs with your steps, trails behind when you turn, and has weight.<br>*Test: Walk with an item, turn sharply and stop. The hand follows the turn with a little weight and settles low on the right without blocking the target.*
 
-- **FP3 · Pressing or using.** A short move where the hand reaches toward what you aim at and pulls back, about 0.25 seconds.
+- **FP3 · Pressing or using.** A short move where the hand reaches toward what you aim at and pulls back, about 0.25 seconds.<br>*Test: Film a press from the side of a switch. The hand reaches the switch you aimed at and pulls back in about a quarter of a second.*
 
-- **FP4 · Running.** The hands show low at the edge of the picture in step with your feet, never in the middle.
+- **FP4 · Running.** The hands show low at the edge of the picture in step with your feet, never in the middle.<br>*Test: Run towards a small target at both ends of the field of view slider. The hands keep time with the steps and leave the target clear.*
 
 - **FP5 · Never two stiff hands.** Never two stiff hands that are always out.<br>*Test: four stills per game: empty, holding, pressing, running.*
 
@@ -1061,23 +1110,23 @@ New findings are written in with their source. A number without a source is mark
 
 ### Impact and feel
 
-- **FX1 · Every action gets impact.** Hitstop, shake, particles, squash and stretch, sound and a soft ease. The answer grows with the size of the action.<br>*Test: before and after clips.*
+- **FX1 · Make contact obvious.** Choose the smallest combination of pose, sound, movement and material change that makes contact readable. Offer reduced camera motion.<br>*Test: With shake off, tell a clean contact from a miss at full speed. Repeat with sound off and verify the same target changes.*
 
-- **FX2 · Warning.** Something shows before a danger hits.
+- **FX2 · Warning.** Something shows before a danger hits.<br>*Test: Approach each danger with sound muted. A player who sees the warning can still get clear before it hits.*
 
-- **FX3 · Motion.** Dust, speed lines, trails.
+- **FX3 · Motion.** Dust, speed lines, trails.<br>*Test: Start, turn and stop on a dusty stretch. The trail follows the path you took and clears once you stop.*
 
-- **FX4 · Reward.** Coins flying to the counter, confetti, a number that rolls up.
+- **FX4 · Reward.** Coins flying to the counter, confetti, a number that rolls up.<br>*Test: Collect a reward while the counter is changing from the previous one. Both arrivals are visible and the final total includes each reward once.*
 
-- **FX5 · Marks that stay.** Cracks, marks, debris.
+- **FX5 · Marks that stay.** Cracks, marks, debris.<br>*Test: Mark a wall, walk out of sight and return during the same job. The crack and fallen pieces still line up with the impact.*
 
-- **FX6 · Clip moments.** A short slow motion, or a freeze and zoom, at a big failure.
+- **FX6 · Clip moments.** A short slow motion, or a freeze and zoom, at a big failure.<br>*Test: Trigger a big failure while turning. The brief effect shows what went wrong, then the view follows your turn without a jump.*
 
-- **FX7 · Life in the world.** Wind, dust in the light, birds, steam, grass.
+- **FX7 · Life in the world.** Wind, dust in the light, birds, steam, grass.<br>*Test: Stand still in a quiet spot and watch the background. You can see what the wind or a running machine moves even when nobody touches it.*
 
-- **FX8 · The goal stays clearest.** With all of the above, the goal is still the clearest thing in the picture.
+- **FX8 · The goal stays clearest.** With all of the above, the goal is still the clearest thing in the picture.<br>*Test: Pause at the busiest instant of a collapse. A player seeing the scene for the first time can point to the next target through the effects.*
 
-- **FX9 · Particles.** Four bursts: sparks, puff, splash, glass.<br>Sparks glow: 4.5 cm, live 0.55 seconds, speed 4.5.<br>Puff is soft grey-blue. Splash goes wherever anything meets wet ground.<br>The number of particles grows with the speed of the hit. A hit shakes the camera by its distance.
+- **FX9 · Particles.** Four bursts: sparks, puff, splash, glass.<br>Sparks glow: 4.5 cm, live 0.55 seconds, speed 4.5.<br>Puff is soft grey-blue. Splash goes wherever anything meets wet ground.<br>The number of particles grows with the speed of the hit. A hit shakes the camera by its distance.<br>*Test: Compare light and hard impacts on each surface, then move the camera farther away. Each burst fits the material, harder hits throw more pieces and distant hits shake the view less.*
 
 - **FX10 · What you earn flies to where it is counted.** A coin, a fish or a part you pick up flies from the world into its counter in the HUD, along a curve, with a rising sound, and the counter bumps and ticks up as it lands. A thing that collects on its own, like a piggy bank or a magnet, pulls the coins in visibly and sends them on to the HUD the same way.<br>*Test: a clip of ten pickups with the HUD in view; every one travels to the counter, and the number changes only as it lands.*
 
@@ -1087,88 +1136,88 @@ New findings are written in with their source. A number without a source is mark
 
 ### The kit
 
-- **K1 · Hands.** The right glove sits low on the right: 10 % of the width when empty, 15 to 25 % with a tool, cut off by the picture's edge.<br>A colour nothing else has: yellow-orange or bright blue. Only a glove, no arm, when the scene is dark.<br>Five states: empty, holding, carrying, using, running. Every action starts with the hand moving there.<br>Long reach: the arm reaches up to 40 % of the width, to touch levers and friends.<br>The left hand may hold its own thing, like a torch, low on the left.<br>Both arms go up only for a big reward.<br>The tool head ends just right of the middle, below the horizon. A sleeve in the vest colour runs off the bottom.<br>Hands hide when riding, lying flat, or in an outside camera.
+- **KIT1 · Hands.** The right glove sits low on the right: 10 % of the width when empty, 15 to 25 % with a tool, cut off by the picture's edge.<br>A colour nothing else has: yellow-orange or bright blue. Only a glove, no arm, when the scene is dark.<br>Five states: empty, holding, carrying, using, running. Every action starts with the hand moving there.<br>Long reach: the arm reaches up to 40 % of the width, to touch levers and friends.<br>The left hand may hold its own thing, like a torch, low on the left.<br>Both arms go up only for a big reward.<br>The tool head ends just right of the middle, below the horizon. A sleeve in the vest colour runs off the bottom.<br>Hands hide when riding, lying flat, or in an outside camera.<br>*Test: Film the move from empty hands to carrying, using a tool and running. The glove reaches what you use, the tool clears the aim point and the hands disappear in an outside view.*
 
-- **K2 · Aim dot and edge.** A dot in the middle, about 1 % of the screen height. The only fixed HUD part.<br>A 2 px white edge along the aimed thing's own silhouette. Never a box, frame or rectangle around it.<br>On a built thing, it sits on the exact part the next press takes: one bolt, one clamp, the lever. On a friend, the whole body, hat included.<br>A thing without its own shape gets the edge on its nearest visible part, never on a box around it.<br>A dark hairline outside the white makes it read against bright bulbs and paint. By day it matters even more.<br>The line is the same width at any distance and grows with screen size. Things in front still hide it.<br>Next to the thing: a cream rounded chip with a dark key and one word, about 70 px below the aim point at 1080 lines, never more than 130 px from the dot.<br>Refused: no edge, only the name, dimmed.<br>Big targets: a dashed ring wrapped round the target at hit height.<br>Small things: if the thin aim line misses, a 16 cm thick one picks the target nearest the middle.<br>The edge and the hit use the same shape, so the edge never lies.<br>*Test: the edge shows against every background, and never on anything else.*
+- **KIT2 · Aim dot and edge.** A dot in the middle, about 1 % of the screen height. Leave room for captions, warnings and the assistance a player chooses (L1).<br>A 2 px white edge along the aimed thing's own silhouette. Never a box, frame or rectangle around it.<br>On a built thing, it sits on the exact part the next press takes: one bolt, one clamp, the lever. On a friend, the whole body, hat included.<br>A thing without its own shape gets the edge on its nearest visible part, never on a box around it.<br>A dark hairline outside the white makes it read against bright bulbs and paint. By day it matters even more.<br>The line is the same width at any distance and grows with screen size. Things in front still hide it.<br>Next to the thing: a cream rounded chip with a dark key and one word, about 70 px below the aim point at 1080 lines, never more than 130 px from the dot.<br>Refused: no edge, only the name, dimmed.<br>Big targets: a dashed ring wrapped round the target at hit height.<br>Small things: if the thin aim line misses, a 16 cm thick one picks the target nearest the middle.<br>The edge and the hit use the same shape, so the edge never lies.<br>*Test: the edge shows against every background, and never on anything else.*
 
-- **K3 · Click or hold, never drag the mouse.** Picking, harvesting and station work take one click or a held button. A station works while you hold and moves by itself: the crank turns, the saw runs, the pot stirs, and a ring fills (U33). Let go and it stops where it was. No small game with its own rules sits in the way of the work.<br>*Test: the whole first hour plays without dragging the mouse, and every station is worked by holding one button.*
+- **KIT3 · A tool has a clear contact point.** A short preparation, a definite contact and a readable follow-through let you see where the work happens. Let the player keep the target in view.<br>*Test: Use a shovel near two adjacent patches with camera motion off. The marked patch changes on contact and the sound comes from the same place.*
 
-- **K4 · Breaks in layers.** Three layers: boards with stepped ends, bricks in clusters of 4 to 6, and studs that never break.<br>Plaster: the first hit draws cracks over 15 to 20 cells, the next hit knocks the cells loose.<br>A big machine breaks bigger: pieces 5 to 10 times larger, plus fire and black smoke.<br>The pile stays: about 20 board pieces and 40 bricks per wall section. A cap on the count; the rest go to sleep.<br>Under 300 live physics bodies per place, so four players keep the frame rate.<br>*Test: the same wall after 1, 5 and 20 hits.*
+- **KIT4 · Breaks in layers.** Three layers: boards with stepped ends, bricks in clusters of 4 to 6, and studs that never break.<br>Plaster: the first hit draws cracks over 15 to 20 cells, the next hit knocks the cells loose.<br>A big machine breaks bigger: pieces 5 to 10 times larger, plus fire and black smoke.<br>The pile stays: about 20 board pieces and 40 bricks per wall section. A cap on the count; the rest go to sleep.<br>Under 300 live physics bodies per place, so four players keep the frame rate.<br>*Test: Open a route through two successive layers. Compare the visible hole with the collision boundary and pass through from both sides.*
 
-- **K5 · Loose world.** Fill the work room with 20 or more loose things and 10 figures that can fall over.<br>Slack bodies and loose things live in the same physics, so a suitcase can knock a person down.<br>Everything loose gets the edge and can be taken, carried and thrown. What you carry shows in your hands and bumps into things.<br>One global value, like a tilt or a level, moves everything loose at once.<br>A big lever that empties everything, easy to pull by mistake.<br>*Test: run through a room; at least ten things have moved.*
+- **KIT5 · Loose world.** Fill the work room with 20 or more loose things and 10 figures that can fall over.<br>Slack bodies and loose things live in the same physics, so a suitcase can knock a person down.<br>Everything loose gets the edge and can be taken, carried and thrown. What you carry shows in your hands and bumps into things.<br>One global value, like a tilt or a level, moves everything loose at once.<br>A big lever that empties everything, easy to pull by mistake.<br>*Test: Drop a full basket beside loose tools and follow one bouncing object. It settles in reach and the crew can still use the doorway.*
 
-- **K5b · Hold to throw far.** For everything you can throw: things, tools and friends. Same button and same feel in every game.<br>A tap: a small toss, or a drop at your feet. Hold: the power charges, full after about one second. Let go: the throw goes where you aim.<br>Distance follows the charge evenly, from about 2 m to the game's longest throw. Heavy things go shorter and charge slower.<br>The charge shows in the world, not in a HUD meter: the hand pulls back, the thing shakes more and more, and its edge turns toward a warm colour. At full power: a small sound and a short flash.<br>Another button cancels the charge without a throw.<br>You can move and look freely while charging. The camera is never taken.<br>A thrown friend is a real ragdoll and flies as far as the charge says.<br>Online, both players see the charge on the thrower, and the same path and landing.<br>On a controller, the same thing on the trigger.<br>*Test: a clip of three throws of the same thing (tap, half, full) landing clearly at different distances, and a bot that measures distance growing with the charge.*
+- **KIT5b · Hold to throw far.** For everything you can throw: things, tools and friends. Same button and same feel in every game.<br>A tap: a small toss, or a drop at your feet. Hold: the power charges, full after about one second. Let go: the throw goes where you aim.<br>Distance follows the charge evenly, from about 2 m to the game's longest throw. Heavy things go shorter and charge slower.<br>The charge shows in the world, not in a HUD meter: the hand pulls back, the thing shakes more and more, and its edge turns toward a warm colour. At full power: a small sound and a short flash.<br>Another button cancels the charge without a throw.<br>You can move and look freely while charging. The camera is never taken.<br>A thrown friend is a real ragdoll and flies as far as the charge says.<br>Online, both players see the charge on the thrower, and the same path and landing.<br>On a controller, the same thing on the trigger.<br>*Test: a clip of three throws of the same thing (tap, half, full) landing clearly at different distances, and a bot that measures distance growing with the charge.*
 
-- **K6 · Slack body.** A hit, a throw or a fall makes the body slack at once. Up again within 5 seconds.<br>A real ragdoll, never a stiff figure that spins. The body has joints: head, torso, two arms, two legs, each its own physics part with joint limits. Arms and legs flail, the head lags behind.<br>The body hits the world and other bodies, bounces, slides and ends up lying in a heap. It never passes through walls or floors.<br>Its speed comes from the throw or the blow, in direction and force. Not from a played animation or a made-up spin.<br>Getting up is soft: the body blends back to standing, it does not jump.<br>Online, both players see the same flight and the same landing spot.<br>Every kind of damage leaves its own mark on the body: paint, soot, splashes, glowing skin.<br>Death is a joke: a see-through copy rises 3 to 4 m in one second.<br>Customers and patients are slack bodies too, and can be dragged and thrown. The wrong solution should work.<br>*Test: a clip in motion per game where a figure is thrown, hits something and lands. A still does not count.*
+- **KIT6 · Slack body.** A hit, a throw or a fall makes the body slack at once. Up again within 5 seconds.<br>A real ragdoll, never a stiff figure that spins. The body has joints: head, torso, two arms, two legs, each its own physics part with joint limits. Arms and legs flail, the head lags behind.<br>The body hits the world and other bodies, bounces, slides and ends up lying in a heap. It never passes through walls or floors.<br>Its speed comes from the throw or the blow, in direction and force. Not from a played animation or a made-up spin.<br>Getting up is soft: the body blends back to standing, it does not jump.<br>Online, both players see the same flight and the same landing spot.<br>Every kind of damage leaves its own mark on the body: paint, soot, splashes, glowing skin.<br>Death is a joke: a see-through copy rises 3 to 4 m in one second.<br>Customers and patients are slack bodies too, and can be dragged and thrown. The wrong solution should work.<br>*Test: a clip in motion per game where a figure is thrown, hits something and lands. A still does not count.*
 
-- **K7 · The figure.** A capsule or bean in one colour, three heads tall. Eyes at 75 % of the height, each 20 % of the head's width.<br>Heavy lids carry the mood. Two big eyes are enough for a reaction.<br>The hat is wider than the body and says who you are. Hair is one chunky lump in a strong colour.<br>A big backpack, as wide as the body, when seen from behind.<br>Name tag: a thin white frame, see-through, a speaker icon while talking. Each player may get their own font.
+- **KIT7 · The figure.** A capsule or bean in one colour, three heads tall. Eyes at 75 % of the height, each 20 % of the head's width.<br>Heavy lids carry the mood. Two big eyes are enough for a reaction.<br>The hat is wider than the body and says who you are. Hair is one chunky lump in a strong colour.<br>A big backpack, as wide as the body, when seen from behind.<br>Name tag: a thin white frame, see-through, a speaker icon while talking. Each player may get their own font.<br>*Test: Watch a friend approach, react and turn away. You can read the reaction in the eyes and recognise the same friend by the hat and backpack from behind.*
 
-- **K8 · The look of the world.** Outside: blue sky, green grass, one warm main colour, soft shadows, white clouds. No haze.<br>Inside: pastel turquoise with pink or orange. A floor in a clean middle tone. A darker strip at knee height.<br>Night: a flat navy sky, big pale clouds, a black tree line with a blue rim, warm lamps, a wet road that mirrors.<br>Two light colours per room, no more. Night lives outside the windows; inside it is light.<br>Big shapes first: a few giant rocks, then groups of trees in three sizes, then small things.<br>Black and yellow stripes on everything that can break or open.
+- **KIT8 · Example palette for a bright workshop.** Try a warm work light, a cooler sky and a floor darker than the things players pick up. Group distant trees into a few large silhouettes. A little mist can separate the hills. Keep the path clear.<br>At night, let a lit doorway stand out against the sky. Keep a repeated shape or stripe for parts that open so colour is only one clue.<br>*Test: Use the same entrance in daylight, at night and in greyscale. A player spots the door, the loose part and the opening mechanism from the normal camera.*
 
-- **K9 · Water.** Three moods from one surface, blended by the current's speed: rapids (a net of white lines), river (turquoise with glitter), still (a dark mirror).<br>The colour follows the depth: clear with visible stones at ankle depth, full colour at one body length.<br>A foam edge where water meets stone, beach and hull.<br>The camera may go under the surface: blue-green fog, moving light on the bottom.<br>A wet band 20 % darker where the level has been.<br>A whirlpool: a flat disc lighter than the sea, 6 to 8 white spiral bands, a dark middle, 3 to 4 puffs of mist on the edge.
+- **KIT9 · Water.** Three moods from one surface, blended by the current's speed: rapids (a net of white lines), river (turquoise with glitter), still (a dark mirror).<br>The colour follows the depth: clear with visible stones at ankle depth, full colour at one body length.<br>A foam edge where water meets stone, beach and hull.<br>The camera may go under the surface: blue-green fog, moving light on the bottom.<br>A wet band 20 % darker where the level has been.<br>A whirlpool: a flat disc lighter than the sea, 6 to 8 white spiral bands, a dark middle, 3 to 4 puffs of mist on the edge.<br>*Test: Move from a still pool into a fast stretch and dip below the surface. Ripples follow the current, the shallows show the bottom and the view clears as you surface.*
 
-- **K10 · Boat and paddle.** Third-person camera 1.5 to 2 boat lengths behind, 30° down. The horizon never rolls with the boat.<br>One two-handed paddle per player, as long as the body, with a strong yellow blade.<br>The whole upper body leans 20 to 30° into the stroke. The blade shows under the water.<br>No automatic rhythm. Every player paddles on their own button.<br>Nobody is locked to a seat. You can stand and walk in the boat while it moves.<br>The waterline sits at half the tube's height. Water collects in the boat. A wave can push it right under; it floats back up within a second.<br>What we add: falling off, swimming that is fun, climbing back in, messing with friends, choosing a route.
+- **KIT10 · Boat and paddle.** Third-person camera 1.5 to 2 boat lengths behind, 30° down. The horizon never rolls with the boat.<br>One two-handed paddle per player, as long as the body, with a strong yellow blade.<br>The whole upper body leans 20 to 30° into the stroke. The blade shows under the water.<br>No automatic rhythm. Every player paddles on their own button.<br>Nobody is locked to a seat. You can stand and walk in the boat while it moves.<br>The waterline sits at half the tube's height. Water collects in the boat. A wave can push it right under; it floats back up within a second.<br>What we add: falling off, swimming that is fun, climbing back in, messing with friends, choosing a route.<br>*Test: Paddle out of step with a friend, then stand up and walk as the boat rolls. Each stroke follows its own button and the horizon stays level.*
 
-- **K11 · The loop in the world.** Shop wall: five plates, each ware at real size, the price in green numbers above. A ware you take falls as a loose thing.<br>The next upgrade lies out on the counter, where you see it every time you pass.<br>Selling: the goods lie where you worked, and the buyer gives a shower of 6 coins and 8 stars.<br>Delivery: a truck drops a crate that you break open with your tool.<br>The job ends by hand, like nailing up a sign. The pay rolls up like a counter for one second while the hand stays in view.<br>Upgrades pop into one fixed view of the room and one of the yard. The biggest comes last.<br>Tool levels differ in shape, not only colour: thickness 2 %, 5 %, 9 % of the width, one new part per level.
+- **KIT11 · The loop in the world.** Shop wall: five plates, each ware at real size, the price in green numbers above. A ware you take falls as a loose thing.<br>The next upgrade lies out on the counter, where you see it every time you pass.<br>Selling: the goods lie where you worked, and the buyer gives a shower of 6 coins and 8 stars.<br>Delivery: a truck drops a crate that you break open with your tool.<br>The job ends by hand, like nailing up a sign. The pay rolls up like a counter for one second while the hand stays in view.<br>Upgrades pop into one fixed view of the room and one of the yard. The biggest comes last.<br>Tool levels differ in shape, not only colour: thickness 2 %, 5 %, 9 % of the width, one new part per level.<br>*Test: Finish a job by hand, collect the pay and buy the next tool. A viewer can follow the payment and pick out the new tool by its shape when you start work again.*
 
-- **K12 · Growth you can see.** The same camera spot before and after.<br>A landmark far away at the start becomes a place you walk into later.<br>A wide picture where the player is 2 % of its height, to sell the scale.<br>Each zone has its own ground colour and its own things.<br>What you produce lies in a pile you watch grow.<br>The rival or the goal stays on the horizon.
+- **KIT12 · Growth you can see.** The same camera spot before and after.<br>A landmark far away at the start becomes a place you walk into later.<br>A wide picture where the player is 2 % of its height, to sell the scale.<br>Each zone has its own ground colour and its own things.<br>What you produce lies in a pile you watch grow.<br>The rival or the goal stays on the horizon.<br>*Test: Take the same wide shot before and after the job. The pile has grown and the landmark on the horizon matches the place you later walk into.*
 
-- **K13 · Rules in the world.** Zones colour-coded, with lines on the floor that lead to the goals.<br>A shift timer is a wall clock with a coloured sector.<br>Jokes live on signs and vehicles, never in menus.<br>House rule R1 decides how much text is allowed: none that explains, and at most one joke sign per room.
+- **KIT13 · Rules in the world.** Zones colour-coded, with lines on the floor that lead to the goals.<br>A shift timer is a wall clock with a coloured sector.<br>Jokes live on signs and vehicles, never in menus.<br>House rule R1 decides how much text is allowed: none that explains, and at most one joke sign per room.<br>*Test: Let a new player follow the floor markings during a timed job. They reach the right zone and can tell from the clock when the shift is nearly over.*
 
-- **K14 · A danger with one rule.** One monster, one rule. "It only moves when it isn't lit" forces one player to stand still with the lamp.<br>The threat shows itself in three steps: glimpses, a shape, a whole face.<br>Glowing eyes that ignore the light. In the dark the screen is almost black, with two dots growing from 1 % to 4 %.<br>One safe room in every zone, with a yellow frame.<br>Work comes in waves: 5 to 7 loose things at once that pile up.
+- **KIT14 · Example threat with one rule.** A creature freezes in the beam. Show a glimpse, then a shape, then a face. Give the crew a chance to test the rule from a safe doorway. Let the lamp point and the safe route stay legible with brighter assistance.<br>*Test: Try twice, once with the brighter view. A player can predict when the creature moves, hand the lamp to a friend and point out the way back.*
 
-- **K15 · The clip.** The first frame shows the hand, the tool and the impossible goal.<br>The promise is one sentence of at most seven words. It goes in the caption of the post, never in the picture.<br>A bigger version of the same thing every three to four seconds.<br>Clips showing one thing that grows do better than clips showing many systems.<br>The last picture leaves a question: two eyes in a black hole.<br>Viewers always ask the same things: price, platform, can I play alone, can I play with friends.
+- **KIT15 · The clip.** The first frame shows the hand, the tool and the impossible goal.<br>The promise is one sentence of at most seven words. It goes in the caption of the post, never in the picture.<br>A bigger version of the same thing every three to four seconds.<br>Clips showing one thing that grows do better than clips showing many systems.<br>The last picture leaves a question: two eyes in a black hole.<br>Viewers always ask the same things: price, platform, can I play alone, can I play with friends.<br>*Test: Show the clip once without its caption. A viewer can name the job from the opening, describe what grew and say what they want to see next.*
 
 ### Performance
 
-- **PF1 · 60 frames per second at least.** Steady. 60 is the floor, not the cap. An uneven frame rate is a glitch too.
+- **PF1 · Measure the busiest playable route.** Aim for at least 60 frames per second on the supported hardware at the recommended settings. Record delivered frames, render size and stalls in the actual player.<br>*Test: Repeat the same busy route with a partner. Include the first use of each effect, report the slowest frames and note the platform, tier and conditions behind the result.*
 
-- **PF2 · No crash in 30 minutes.** And the PC build runs.
+- **PF2 · Finish on the promised hardware.** Make a fresh start, run a busy scene, leave, resume and check a second session on every release target.<br>*Test: Record crashes, stalls and lost state in a thirty-minute run and a fresh launch. Record the build and machine alongside the result.*
 
-- **PF3 · Four players, same speed.** Under 300 live physics bodies per place. Debris has a cap, and the rest goes to sleep.
+- **PF3 · Four players, same speed.** Under 300 live physics bodies per place. Debris has a cap, and the rest goes to sleep.<br>*Test: Have four players fill a room with debris. The count stays below 300 active bodies as old pieces settle, and all four can keep moving at normal speed.*
 
-- **PF4 · Cheap light and glow.** A real light only where it must light something. Glow comes from bright colour and bloom. The mirror on wet ground is drawn at half resolution.
+- **PF4 · Cheap light and glow.** A real light only where it must light something. Glow comes from bright colour and bloom. The mirror on wet ground is drawn at half resolution.<br>*Test: Inspect a frame beside a wet road at night where reflections are used. The reflection is half resolution and each light you switch off removes visible light from a nearby surface.*
 
-- **PF5 · Steady physics.** Physics runs 10 solver passes per step. A falling part keeps the speed it had.
+- **PF5 · Steady physics.** Physics runs 10 solver passes per step. A falling part keeps the speed it had.<br>*Test: Release a part from a moving object and inspect the physics recording. The part carries its speed into the fall and the solver runs ten passes per step.*
 
-- **PF6 · The game follows the screen, with no cap.** The game draws as fast as the screen refreshes: 60, 120, 144, 165, 240 or 300 Hz and more. No hidden frame cap, and no speed tied to the frame rate. Physics runs on a fixed step with smooth in-between frames, and movement, timers, the camera and the mouse use real elapsed time, so the game plays the same at every rate. A frame cap, if there is one, is a setting the player chooses.<br>*Test: play the same minute at 60 Hz and at 144 Hz or more, and measure the frame rate; it matches the screen. A jump is as high, a throw lands in the same spot, a timer runs out at the same second, and the same mouse move turns the camera the same angle.*
+- **PF6 · Match the display responsibly.** Let input and simulation work at different display rates. Respect a chosen frame limit, battery settings and browser focus.<br>*Test: Compare movement and timing at 30, 60 and a higher supported refresh rate. Hide and restore the window. The game resumes without a burst of old input.*
 
-- **PF7 · Measure the frame before you guess.** Time each system per frame in the built game, not the editor, and print the top ten every minute. Fix the biggest line first. In Spear one ground-plant layer that never finished filling cost 4.2 ms of an 8 ms frame; after the fix the game went from 73 to 120 fps. A cache with a time budget counts only the time spent building, and a cache that is never complete is a bug.<br>*Test: a log line with the ten costliest systems per frame, from a built game at 120 fps.*
+- **PF7 · Measure the frame before you guess.** Time the costliest systems on the same route in the built game. Check the CPU, GPU and frames the player actually sees. If a cache keeps filling, measure its work and confirm that it finishes.<br>*Test: Name the device, resolution and chosen target. Record delivered frames, p95 time and the slowest systems before and after a change. Repeat on the same settings to check the gain.*
 
 - **PF8 · Answers you can feel.** A key moves the view in the next frame. A turn of the wheel turns a boat or raft 63 % of the way in 0.25 seconds or less. A mouse move turns the view the same frame, with no smoothing. Write these as numbers in a movement test that runs on every build at 60 and 120 fps.<br>*Test: the movement test's report, passed at both rates.*
 
-- **PF9 · The test holds the pace itself.** Unity's frame limiter misses (56 fps for 60, 106 for 120 on a Mac). A movement test sets no limit and waits out the rest of each frame itself, then waits for three steady seconds after loading before it measures. A row that ran below its rate is void, not passed.<br>*Test: every row in the report shows the rate it actually ran at.*
+- **PF9 · Measure the pace that actually ran.** Use a repeatable input trace at several target rates and record actual intervals. Let the test report when a machine missed its requested pace.<br>*Test: Deliberately run a scene that misses its frame budget. The report marks the miss and separates it from the movement result.*
 
 - **PF10 · Measure against the world's own motion.** Waves, a moving deck or a swinging rope move the player with no key pressed. A delay test compares the speed after the key with the speed just before it, never the position alone. Clear the test spot first: in Spear the raft from the row before sat on the spot and held the swimmer, which read as half a second of lag.<br>*Test: the delay at the surface and under water agree within one frame.*
 
-- **PF11 · Walking you can feel, in numbers.** Walk speed in 0.10 s, standing still in 0.08 s. The first motion comes one frame after the key or the stick. In the air there is 60 % grip. A running jump gives +1 m/s. Ten hops in a row end at the run speed, at 60 fps and at 120 fps. A stick resting at 0.1 does not walk (a deadzone on the move stick, not only the look stick). A key held while the window loses focus is let go (reset the keyboard and the pad on focus loss), so nobody walks off alone.<br>*Test: a built-in movement test drives the real player with a fake keyboard and a fake pad (Input System `AddDevice` + `QueueStateEvent`) on a free 40 m stretch it finds by itself, and prints one row per number with the rate it ran at. Snow Crew: `-movetest -movefps 120`.*
+- **PF11 · Snow Crew movement example.** One set of targets for a quick stop on snow is 0.10 s to walk speed and 0.08 s to rest. Compare with the longer stop in GP8a. Choose a curve for the surface and the job. Check the first motion, air control, repeated hops and a resting stick. Release held input when focus leaves.<br>*Test: Start from the same speed on the same surface at two supported frame rates. Measure time and distance to rest at a marked door. Try a keyboard and a stick, then check for drift after a focus change. Snow Crew can replay this with `-movetest -movefps 120` on a suitable display.*
 
 - **PF12 · Three movement bugs every kit has.** (1) A jump hooked to an input callback in `OnEnable` misses every press when the action is set after `AddComponent`: read `WasPressedThisFrame()` each frame, before any early return. (2) Air steering that pulls the speed toward the stick's top speed eats the jump's push in a few frames: in the air, keep the speed above the top while the stick points on, and let only the ground brake. (3) A push added on top of the speed stacks at 120 fps, because the ground brakes only half of it in one frame: cap the speed at the top first, then add the push.<br>*Test: the push row and the ten-hop row of PF11, at 60 and at 120 fps.*
 
-- **PF13 · Speed up and stop in a third of a second.** Measure two times in a simulated run, never by feel: from the key or the stick to 90 % of top speed, and from letting go to standing still. Both are 0.35 s or less. Boats, vehicles and swimmers too, where heavy is easy to tune into slow. The move stick's dead zone is rescaled radially: below the dead zone is zero, and from its edge the input starts again at zero and reaches full at the rim, so a small push past the dead zone gives a small, smooth move instead of a jump, and diagonals are as fast as straight lines.<br>*Test: a sim test prints the time to 90 % and the time to stop, at 60 and 120 fps; both are 0.35 s or less. A stick moved slowly from the centre to the rim gives a speed that rises with no step.*
+- **PF13 · Tune a stop against a real task.** Use the movement curve to set a target for each surface. Try a short stop on dry ground and a longer slide on ice. Check GP8a and GP8b alongside the numbers.<br>*Test: Enter a doorway at speed, stop at a mark and reverse. Repeat on the second surface and compare stopping distance with the visible boundary.*
 
-- **PF14 · Graphics settings, with Next-gen as the default.** Graphics tiers from Low to Next-gen. Next-gen is the default and shows the game at its best: full shadows, light, post-processing and draw distance. Every lower tier looks clearly different and runs faster, so a weak computer can drop to 60 fps. If the game holds well under 60 fps for a while, it offers one step down, it never drops on its own.<br>*Test: a fresh start is on Next-gen; four stills from the same spot, one per tier, look clearly different; Low holds 60 fps on the weakest computer we test.*
+- **PF14 · Next-gen by default on supported devices.** Start a fresh compatible device on Next-gen. Store a deliberate manual choice per device. If the measured rate stays low, offer a preview and a way back. Give an unsupported device a clear explanation and a suitable profile.<br>*Test: Compare the same busy route across levels. Log the active settings, actual pixels and frame times. Target at least 60 distinct frames per second on the minimum supported machine at its recommended level. Reopen and check the saved choice.*
 
 ## Sound and music
 _Part 19_
 
-- **SN1 · Every action makes a sound.** Hit, jump, buy, deliver. The sound grows with the size of the action.<br>*Test: a clip with sound of the five most common actions.*
+- **SN1 · Every action makes a sound.** Hit, jump, buy, deliver. The sound grows with the size of the action.<br>*Test: Listen to five frequent actions without looking at the screen. Match each one to its cause and verify that it begins on the visible event.*
 
-- **SN2 · Layers of sound.** The pitch varies every time. The pitch rises during a combo. Other sounds duck at big moments.
+- **SN2 · Make important sounds easy to hear.** Let the sound of repeated work vary gently. A celebration can dip the music. Keep warnings and voices intelligible at the chosen volume.<br>*Test: Play a warning during dialogue and a reward. A listener can name the danger and hear the spoken instruction at half master volume.*
 
-- **SN3 · Landings by size.** A loose part rings when it lands. Its size sets how loud and how deep it sounds.
+- **SN3 · Landings by size.** A loose part rings when it lands. Its size sets how loud and how deep it sounds.<br>*Test: Let two pieces of the same material fall from the same height. A listener with eyes closed can identify the larger piece by its lower, louder landing.*
 
-- **SN4 · Hear your friend.** What your friend does can be heard from far away.
+- **SN4 · Hear your friend.** What your friend does can be heard from far away.<br>*Test: Face away while a friend switches jobs across the room. A listener can say what the friend just did and point towards the sound.*
 
-- **SN5 · A sound at full charge.** A held throw at full power gives a small sound and a short flash.
+- **SN5 · A sound at full charge.** A held throw at full power gives a small sound and a short flash.<br>*Test: Hold a throw beyond full charge. The sound and flash happen together as it reaches full power and neither repeats while you wait.*
 
-- **SN6 · Loud sound gags.** Absurd, fast, loud. Made to turn into a clip.
+- **SN6 · Loud sound gags.** Absurd, fast, loud. Made to turn into a clip.<br>*Test: Play the loudest gag while a warning goes off. The joke lands on the right action, the recording stays clean and the player still hears the warning in time.*
 
-- **SN7 · Our own sounds.** Never copyrighted memes or sounds. Never a real person's voice.
+- **SN7 · Our own sounds.** Never copyrighted memes or sounds. Never a real person's voice.<br>*Test: Trace each sound and voice in the build back to its source. The records show who made it and rule out borrowed meme clips or copies of real voices.*
 
-- **SN8 · Sound faults get fixed with proof.** Worst first. Every fix gets a sound clip before and after.
+- **SN8 · Sound faults get fixed with proof.** Worst first. Every fix gets a sound clip before and after.<br>*Test: Replay the worst reported sound fault from the same spot at the same volume. Keep both recordings so a listener can hear the fault disappear and the nearby cues stay clear.*
 
-- **SN9 · Sound in clips only when checked.** Waveform and level checked, no clipping. Otherwise the clip is silent and marked "sound not checked".
+- **SN9 · Sound in clips only when checked.** Waveform and level checked, no clipping. Otherwise the clip is silent and marked "sound not checked".<br>*Test: Open the recording and inspect its waveform and peaks. If the sound clips or has yet to be checked, the review copy is silent and marked sound not checked.*
 
 - **SN10 · The dark has its own sound.** A scary place gets low room tone and rare, odd sounds: a creak far off, something that breathes, a knock behind you. They rise with one danger value and never come on a timer the player can learn.<br>*Test: a clip from safe to danger; the room tone changes before anything is seen.*
 
@@ -1190,7 +1239,7 @@ _Part 19_
 
 - **MU7 · A small band.** Few instruments that sound played by hand: strings you pluck, a whistle, brass, hand drums. A scary or still game uses fewer and lower, and more room tone.<br>*Test: name the instruments after one listen.*
 
-- **MU8 · The tempo follows the job.** Start values: 100 to 120 beats per minute when calm, 140 or more in the last minute.
+- **MU8 · The tempo follows the job.** Start values: 100 to 120 beats per minute when calm, 140 or more in the last minute.<br>*Test: Count the beats in a quiet stretch and again in the last minute of a timed job. The tempo rises with the pressure and matches the chosen pace for each part.*
 
 - **MU9 · Nothing loops short.** No loop under 90 seconds, and the layers shift so two hours do not grate.<br>*Test: twenty minutes of play; nobody reaches for the volume.*
 
@@ -1198,7 +1247,7 @@ _Part 19_
 
 - **MU11 · Safe to stream.** Only music we own or have clear rights to, played by people. A streamer never gets a clip pulled because of our game.<br>*Test: a list of every track with where its rights come from.*
 
-- **MU12 · Players may bring their own.** If the radio can play the player’s own files, a switch turns that off for streaming.
+- **MU12 · Players may bring their own.** If the radio can play the player’s own files, a switch turns that off for streaming.<br>*Test: Where the radio takes personal tracks, switch on streaming mode during one and skip ahead. The private track stops and skipping cannot start another personal track.*
 
 - **MU13 · The radio shows what is playing.** Whenever the radio plays, a small compact card shows the song and the artist, with the cover or the game's own picture, a thin bar for how far the song has come, and buttons for pause and next, like a music app's mini player. It slides in when a song starts, then stays small in its corner, and it never covers the middle.<br>*Test: let three songs play; each time the card names the right song, and the bar and the buttons work.*
 
@@ -1209,25 +1258,25 @@ _Part 20_
 
 ### The HUD in play
 
-During the core action the screen is clean: the aim dot and nothing else (L1). The rules below are for the little that shows between actions, like money and the tool you hold.
+Keep the work visible during play (L1). Check a small target with captions, a warning and a remapped action prompt together. Move secondary information such as the balance to a quieter moment.
 
-- **U1 · The world fills the screen.** The middle stays empty. The HUD sits in the four corners and in the middle at the top and bottom.
+- **U1 · The world fills the screen.** The middle stays empty. The HUD sits in the four corners and in the middle at the top and bottom.<br>*Test: Aim at a small object as the HUD fills up. The centre stays clear and the object remains visible while you act.*
 
-- **U2 · No plain panels or boxes.** Text and icons float with a soft shadow, or sit on small plates made of the game's own material (U36), with uneven, hand-cut edges. Never a grey, glass or square web box.
+- **U2 · No plain panels or boxes.** Text and icons float with a soft shadow, or sit on small plates made of the game's own material (U36), with uneven, hand-cut edges. Never a grey, glass or square web box.<br>*Test: Put the HUD over the brightest and darkest parts of the level. Each icon stays legible against both, and any plate behind it matches a material in the game.*
 
-- **U3 · Every corner has one job.** For example, money bottom right and the tool bottom left.
+- **U3 · Every corner has one job.** For example, money bottom right and the tool bottom left.<br>*Test: Switch tools while money comes in. The tool and the balance each update in their own corner without displacing the other.*
 
-- **U4 · One round, playful font per game.** Fredoka by default. Never Arial.
+- **U4 · One round, playful font per game.** Fredoka by default. Never Arial.<br>*Test: Open the same menu in every supported language and inspect the letters and numbers. The chosen typeface stays consistent and every character appears.*
 
-- **U5 · Two sizes.** Big values and tiny headings in capitals.
+- **U5 · Two sizes.** Big values and tiny headings in capitals.<br>*Test: Compare a heading and its value at the smallest supported screen size. The heading stays readable in small capitals and the larger value stands out at a glance.*
 
-- **U6 · One accent colour.** Everything else is white, plus dark key caps.
+- **U6 · One accent colour.** Everything else is white, plus dark key caps.<br>*Test: Move the selection across the screen. The same accent follows the choice and the unselected labels and key caps keep their usual colours.*
 
-- **U7 · Only what is needed now.** At most about six key hints at once. During a job, four fixed things on screen, never more. Key hints show only what works right now.<br>*Test: count everything in a picture taken in the middle of a job.*
+- **U7 · Show the instruction that matters now.** Keep each player’s action close to their own character or seat. Prefer one useful instruction over a row of unused keys.<br>*Test: Join on two different devices. Each player can point to their own action and complete it without reading the other person’s prompt.*
 
-- **U8 · Short numbers.** Big numbers are shortened: 12.3K, 1.2M.
+- **U8 · Short numbers.** Big numbers are shortened: 12.3K, 1.2M.<br>*Test: Cross each point where the display shortens a number and then spend back below it. The short value agrees with the full balance at the precision shown in both directions.*
 
-- **U9 · Almost no text.** Names and price tags.<br>*Test: at most five words on screen during play, names not counted.*
+- **U9 · Short prompts, readable help.** Keep action prompts brief. Captions and requested help can stay as long as their reader needs them.<br>*Test: At maximum text size, complete a task under a subtitle. The receiver can read both and still see the contact point.*
 
 - **U33 · Time you wait on shows as a ring.** Every action that takes time (cooking, charging, repairing, a cooldown, an automatic step) shows a small round progress ring on the thing or beside the aim dot, filling up, with the seconds left in the middle. Nothing happens silently on its own: when it is done, there is a sound and the thing changes (U29).<br>*Test: start every timed action in the game; each shows a ring with seconds that count down, and ends with a sound.*
 
@@ -1241,23 +1290,23 @@ During the core action the screen is clean: the aim dot and nothing else (L1). T
 
 When something has to be a menu, it follows this layout.
 
-- **U10 · The menu is a thing in the world.** A terminal, a kiosk, a tool wall, in the game's own theme. The band along the top of the frame is each game's own detail, taken from its own world.
+- **U10 · The menu is a thing in the world.** A terminal, a kiosk, a tool wall, in the game's own theme. The band along the top of the frame is each game's own detail, taken from its own world.<br>*Test: Walk up to the shop and open it. A player can match the top of the menu to the stall or terminal they just touched.*
 
-- **U11 · The top row.** A big heading on the left. The money in its own panel on the right, with one big button for what you do most, like Sell. A small line says the rate, like "1 coin a grain".
+- **U11 · The top row.** A big heading on the left. The money in its own panel on the right, with one big button for what you do most, like Sell. A small line says the rate, like "1 coin a grain".<br>*Test: Sell a known quantity at the rate shown beside the main button. The balance on the right rises by the amount the player worked out from that row.*
 
-- **U12 · Tabs.** One tab per kind of upgrade, along the top. The chosen tab has the accent colour. A dot on a tab means something new can be bought there.
+- **U12 · Tabs.** One tab per kind of upgrade, along the top. The chosen tab has the accent colour. A dot on a tab means something new can be bought there.<br>*Test: Earn enough to afford an upgrade on another tab. Its dot appears, the highlight follows your choice and the dot clears once nothing new is affordable there.*
 
-- **U13 · Cards.** A grid of cards on the left. Each card has a real 3D picture of the thing, its name on a strip below, and the price on a tag in the corner.
+- **U13 · Cards.** A grid of cards on the left. Each card has a real 3D picture of the thing, its name on a strip below, and the price on a tag in the corner.<br>*Test: Pick an item from its picture and price, then inspect it in hand. The model matches the card and the amount spent matches its tag.*
 
-- **U14 · The best next buy is ready.** It is marked and chosen when the menu opens. FULL, LOCKED and SAVE FOR show clearly on the cards.
+- **U14 · Show why a purchase helps.** When someone has chosen a goal, show the upgrade that addresses its current bottleneck. Make the other choices and their costs visible.<br>*Test: Give two crews the same balance and different goals. They can name a reason to choose different upgrades and undo the selection before spending.*
 
-- **U15 · The detail panel.** On the right: a big picture, one sentence on what the thing does, the rows NOW, NEXT and COST, and one big buy button.<br>If you can't afford it, the button says how much is missing ("NEED 11 400 MORE").<br>The panel has a fixed width, so nothing jumps when you change tab.
+- **U15 · The detail panel.** On the right: a big picture, one sentence on what the thing does, the rows NOW, NEXT and COST, and one big buy button.<br>If you can't afford it, the button says how much is missing ("NEED 11 400 MORE").<br>The panel has a fixed width, so nothing jumps when you change tab.<br>*Test: Switch between the shortest and longest item descriptions with too little money to buy. The panel stays put and the amount missing equals the price less your balance.*
 
-- **U16 · A purchase shows at once.** The money counts down, the card updates, and there is a sound and a small bounce.
+- **U16 · A purchase shows at once.** The money counts down, the card updates, and there is a sound and a small bounce.<br>*Test: Buy a tool and watch the first response. The sound and bounce accompany the card change, and the balance falls by the price exactly once.*
 
-- **U17 · Key hints along the bottom.** Dark key caps and one word: Select, Buy, Leave. Everything works with keyboard and controller.
+- **U17 · Key hints along the bottom.** Dark key caps and one word: Select, Buy, Leave. Everything works with keyboard and controller.<br>*Test: Select an item, buy it and leave using only the keyboard, then repeat on each supported controller. The hints follow the active device and each press performs the action shown.*
 
-- **U18 · The game's own coin.** Each game has its own currency, made for that game.
+- **U18 · Recognise the currency.** If a game has a currency, keep its name and shape distinct from any account points.<br>*Test: Follow the currency from the first payout to a price tag and the balance after a purchase. The same name and symbol identify it in all three places.*
 
 - **U35 · The shop shows only what matters now.** Upgrades for what you own, and the next step of each, nothing more. Far-off things stay hidden, except one teaser of something big. Everything further off folds into one card that says how many there are and what opens them ("6 more locked · needs the Shovel"). A maxed line folds away.<br>*Test: open the shop at three points in a run; every card shown is something the player could want now, and there are never more than about eight.*
 
@@ -1273,27 +1322,27 @@ When something has to be a menu, it follows this layout.
 
 ### Other menus
 
-- **U19 · Few choices, grouped.** For example Continue, Play, Online, Settings, Quit, with the modes one step down. Never a long list of every mode.
+- **U19 · Few choices, grouped.** For example Continue, Play, Online, Settings, Quit, with the modes one step down. Never a long list of every mode.<br>*Test: Ask a returning player to resume a save and a new player to find their preferred mode. Both can get there from the first screen, with the mode list inside Play.*
 
 - **U41 · A pause menu with five buttons.** Continue, Play with a friend, Settings, Report a bug, Quit, in that order, with Continue already chosen. Every setting lives behind Settings, never loose in the pause menu. Above the buttons, one line says how much of the job is left, in full (GP28), and one says when the game last saved ("Saved 27 s ago").<br>*Test: open the pause menu; it shows those two lines, those five buttons and nothing else, and Esc or one press of Continue puts you back in play.*
 
-- **U20 · One look for all menus.** The same frame as the shop, with the game's own detail on top. The same font, buttons and accent colour, so the whole game feels like one thing.
+- **U20 · One look for all menus.** The same frame as the shop, with the game's own detail on top. The same font, buttons and accent colour, so the whole game feels like one thing.<br>*Test: Put the shop, pause and settings screens side by side. The same frame detail, lettering and accent mark the same kinds of controls throughout.*
 
-- **U21 · Centred, with air.** The game shows dimmed and blurred behind. The accent colour only on the button you most often want.
+- **U21 · Centred, with air.** The game shows dimmed and blurred behind. The accent colour only on the button you most often want.<br>*Test: Open the menu over a busy scene. The background recedes, the panel stays centred and a player can pick out the main action before moving the selection.*
 
-- **U22 · Short, soft motion.** Fade in over 0.15 to 0.3 seconds. Numbers count up. Buttons bounce. Transitions and swipes are soft.
+- **U22 · Short, soft motion.** Fade in over 0.15 to 0.3 seconds. Numbers count up. Buttons bounce. Transitions and swipes are soft.<br>*Test: Record a menu opening and a balance change at normal motion settings. The fade takes 0.15 to 0.3 seconds and the numbers settle on the right amount without moving the buttons.*
 
 - **U30 · Field of view is a setting in every game.** A field of view slider sits in the picture settings of every game with a 3D camera, from about 60° to 110°, with the game's own value as the default (AR24 for first person). It changes at once while you drag it, is saved, and follows the player to the next session. The hands and the tool in first person keep their own fixed view, so they never stretch.<br>*Test: drag the slider from end to end during play; the view changes live, nothing breaks or clips at either end, and the value is still there after a restart.*
 
-- **U43 · Settings fit on one screen.** One page with no tabs and about nine rows: mouse sensitivity, invert Y, field of view, master, music and sound volume, graphics quality, fullscreen, language. Every row changes at once while you drag it and shows its value as a number. It opens from the main menu and from pause, on top of the live game, and Esc goes back. Key rebinding, where a game has it, is one step down.<br>*Test: change every setting with only the keyboard, then with only the mouse; each one shows live, and all are still there after a restart.*
+- **U43 · Make settings usable during play.** Give sound, controls, display, captions and motion clear names. Offer remapping for actions, a way to recover defaults and a preview for disruptive display changes.<br>*Test: Change a control and a sound level. Reopen the game and verify the values, the prompts and an accessible way back to defaults.*
 
 - **U44 · A few languages from the start.** Every word the player reads comes from one table, never from the code. English is written first (N13). The game ships with at least five languages, picks the browser's on the first start, and has the choice in Settings. The font has every letter those languages need, and the panels hold the longest one.<br>*Test: play the first ten minutes in each language; nothing is cut off, nothing is left in English, and no letter shows as an empty box.*
 
-- **U46 · No menu looks generated.** Before a build ships, run an unslop pass on the main menu, the pause menu, the shop, the HUD and the web page around the game. Check that it works first: no dead button, nothing that moved, no popup in the middle of play, and every failed load says so and offers Try again. Then cut the generated look: cards inside cards, emoji standing in for icons, numbers nobody measured, purple gradients and sparkles, and the tidy default of white cards, thin grey borders and one blue accent. Cover the logo, and the screen should still look like this game. The open tool unslop-anything (github.com/erkamyaman/unslop-anything, MIT) does this pass: `npx unslop-anything detect --json <folder>` for code, and its review for the running screens.<br>*Test: the detector finds nothing it can't explain, every button on those screens does what it says, and a person shown the menus with the logo covered names this game.*
+- **U46 · Judge a menu by what players can do.** Give the main action a clear place. Keep buttons steady while data arrives and preserve focus on return. Carry the game’s materials and tone into the interface.<br>*Test: Ask a newcomer to resume, change a setting and go back. Repeat with a controller and the longest translation. Record wrong selections, clipped labels and lost focus.*
 
 - **U31 · The main menu sits on the live game.** The first screen shows the game's own world moving behind the menu: a slow camera over the real level, its weather and its lights, never a flat colour or a still. A logo made for the game, in the game's font and colours. Few buttons (U19): Play, Play with a friend, Settings, Quit where there is something to quit to. Buttons answer the pointer: they move a little, light up and make a small soft sound on hover and a firmer one on press. A quiet song from the game fades in and fades out on Play. Settings opens on top of the same view. The menu works with mouse, keyboard and controller, and one button is already chosen when it opens. The HUD waits until Play. On the web, the start page is this menu and shows it while the game is still loading.<br>*Test: a still of the menu next to a still of the game; a stranger can tell what the game is and that it is alive. Then drive the whole menu with only a controller, and only a keyboard.*
 
-- **U32 · Controller support is clear per game.** Each game says whether it plays with a controller. Where it does, the whole game works with one: menus, play, shops and co-op invites, and the key hints switch to the controller's buttons the moment it is touched. On the web, the portal's "Connect controller" finds it before the game starts. A game that does not support one is marked plainly on its page and in its menu, so nobody plugs one in and wonders.<br>*Test: play from the menu to the end of a round with only a controller, and see the hints change when you switch. On a game without support, the mark is on the page and the menu.*
+- **U32 · State controller support before play.** Where a controller is supported, cover the title screen, every slider, play, pause, recovery and exit. Keep active prompts bound to that player.<br>*Test: Launch with a controller only. Change the volume, start, pause, reconnect and quit. A second player keeps their seat and inputs.*
 
 ### Onboarding
 
@@ -1303,7 +1352,7 @@ When something has to be a menu, it follows this layout.
 
 - **U25 · One number lives on the tool.** Keep the HUD small and clear, in the corners. Where it fits, the number that belongs to the tool sits on the tool too: a meter, a small screen, a dive watch.<br>*Test: during a job the HUD shows at most four things, and the tool shows its own number.*
 
-- **U27 · Fix where new players stand still.** Find the places in the first ten minutes where a new player stops, and fix those first.
+- **U27 · Fix where new players stand still.** Find the places in the first ten minutes where a new player stops, and fix those first.<br>*Test: Watch the first ten minutes of a new player's run and mark where they stop because the next step is unclear. After the change, another new player gets past that spot unaided.*
 
 - **U26 · No signs that explain.** Remove signs, arrows with text, notes, floor text, floating labels and boxes that say what to do, where to go or what a thing is.<br>Show it instead: light up the goal, give the thing a clear shape and colour, let it move or make a sound, put it in the player's way, let the first try show what happens.<br>*Test: one still from every room; count the signs. More than one, or a single one that explains, is wrong.*
 
@@ -1316,39 +1365,39 @@ _Part 21_
 
 ### Money and buying
 
-- **EC1 · One shared wallet.** The crew wins and loses together.
+- **EC1 · The balance has an owner.** For shared work, show the world balance and make personal progress separately identifiable. Confirm spending once.<br>*Test: Have two clients spend the last shared amount at once. Exactly one purchase completes, both see the same balance and neither personal account is charged.*
 
-- **EC2 · Pay is an event.** Selling: a shower of 6 coins and 8 stars. Delivery: a truck drops a crate you break open with your tool. The pay rolls up like a counter for one second.<br>*Test: the result is understood without reading.*
+- **EC2 · Pay is an event.** Selling: a shower of 6 coins and 8 stars. Delivery: a truck drops a crate you break open with your tool. The pay rolls up like a counter for one second.<br>*Test: Make one sale while a friend watches. Both can name what sold and what arrived before opening a ledger.*
 
-- **EC3 · The next purchase is close.** There is always an upgrade you can almost afford. The next one lies on the counter, where you see it every time you pass.<br>*Test: after every job, less than one job's pay is missing for something.*
+- **EC3 · See the next useful purchase.** Make a goal, its cost and the remaining work easy to find. Leave it optional when the current job is complete.<br>*Test: Preview a purchase and finish one delivery. The amount remaining falls by exactly what the player earned. Leaving now keeps the progress.*
 
-- **EC4 · A purchase changes the feel.** Something new, not ten percent more. At least eight such steps are planned from the start.<br>*Test: before and after clip of the same task.*
+- **EC4 · A purchase changes the feel.** Something new, not ten percent more. At least eight such steps are planned from the start.<br>*Test: Buy the tool and repeat one task. Compare the number of trips, time or reach with the previous tool and check whether a player notices the difference unaided.*
 
-- **EC5 · Interesting choices.** No option is always the best.
+- **EC5 · Interesting choices.** No option is always the best.<br>*Test: Try competing upgrades from the same save and budget. Find a job where each choice earns its place and show what the player gives up by choosing it.*
 
-- **EC6 · Upgrades appear where you see them.** Upgrades pop into one fixed view of the room and one of the yard. The biggest comes last.<br>*Test: three pictures from the same door: empty, half full, full.*
+- **EC6 · Upgrades appear where you see them.** Upgrades pop into one fixed view of the room and one of the yard. The biggest comes last.<br>*Test: Buy one improvement and enter through the regular door. The owner can spot the change and use it without reopening the shop.*
 
-- **EC7 · All money to one big thing.** One big build stands in the world and grows piece by piece. You see how far you have come just by looking at it.<br>*Test: pictures of the build at three stages.*
+- **EC7 · Let long projects show their progress.** For a game with a shared long-term build, let each contribution change a visible part. Keep ordinary work playable for people saving for other goals.<br>*Test: Bring two players back after a contribution. They can each identify the new part and the next useful action without asking the host.*
 
 ### Progression
 
-- **EC8 · Simple loop, real depth.** The core loop is understood in 10 seconds and still has depth.
+- **EC8 · Skill changes a familiar job.** Keep the controls stable while routes, timing or cooperation open up better choices.<br>*Test: Record the first and third run with the same equipment and reward. The player can show a new route, recovery or handoff and explain when to use it.*
 
-- **EC9 · Skilled, free, part of the crew.** The player should feel skilled, get to choose, and belong.
+- **EC9 · Skilled, free, part of the crew.** The player should feel skilled, get to choose, and belong.<br>*Test: After a shared job ask each player which role they chose, what they got better at and when a teammate needed them. Find each example in the round they just played.*
 
-- **EC10 · Harder every lap.** The quota, the time or the house grows.<br>*Test: level 5 is clearly harder than level 1 for the same player.*
+- **EC10 · Harder every lap.** The quota, the time or the house grows.<br>*Test: Play an early and a late order with the same gear. The later one calls for a changed plan that an experienced player can explain.*
 
-- **EC11 · Built to come back to.** Short sessions, something unfinished, something to show a friend.
+- **EC11 · Built to come back to.** Short sessions, something unfinished, something to show a friend.<br>*Test: Stop after a short job and resume the save with a friend. The returning player can show what they finished and pick up the next task where they left it.*
 
-- **EC12 · Something grows between sessions.** A home, a build, a collection. The crew sees it every time they come back.
+- **EC12 · Something grows between sessions.** A home, a build, a collection. The crew sees it every time they come back.<br>*Test: Add something to the shared home or collection, save and leave. When the crew returns, everyone can find the addition in the world.*
 
-- **EC13 · It turns into another game late.** In the last third, automation and big machines change the job from doing to tending.
+- **EC13 · Automation opens another decision.** In a game with machines, let a purchase remove a repeated chore and open a planning choice. Preserve a satisfying manual option where it matters.<br>*Test: Compare one delivery before and after automation. Count manual transfers removed and name the decision that took their place.*
 
 - **EC18 · Progression is a pillar.** The upgrades form a tree with a few categories, like tools, body and machines. You see the whole shape from the start, with locked nodes as ??? (U38), and each bought node opens the next ones. The tree is how the player plans, so it is worth a look in every session.<br>*Test: a new player opens the tree and says which category they want next and why.*
 
 - **EC19 · Saving for something.** The player can pick one upgrade as the thing they save for. Its picture and a bar sit in the HUD and fill as money comes in, and the game cheers when it is reached.<br>*Test: pick a target; the bar moves with every pickup, and reaching it plays a moment.*
 
-- **EC20 · Show what you can buy now.** Every node you can afford right now has a clear mark, like a green plus, and one button jumps to the best next buy. Nobody has to read prices to find something to buy.<br>*Test: open the tree with money in hand; a new player finds and buys something in under ten seconds.*
+- **EC20 · A recommendation follows a goal.** Explain the tradeoff between useful purchases. Let players decide and preserve the choice already being paid for.<br>*Test: Change the crew’s goal from carrying more to shortening a route. The recommendation follows the need, the price remains clear and no purchase happens automatically.*
 
 - **EC21 · A to-do card and the distance to the goal.** A small card lists the one to three things to do now, ticks them off with a sound, and the goal in the world shows how far it is, in metres or steps.<br>*Test: at any moment of the first hour, a still shows the current task and the distance to it.*
 
@@ -1360,13 +1409,13 @@ _Part 21_
 
 ### Length
 
-- **EC14 · At least two hours.** Players can get their money back under two hours. Upgrades must not run out. Don't fill the time with empty content. It holds with four players too, where the work goes faster (CO18).<br>*Test: a bot plays through with one and with four players and measures the time; both are over two hours.*
+- **EC14 · Respect the time the game promises.** A short game can deliver a complete journey. A long game needs meaningful changes throughout. Base its length on the content and the way people play.<br>*Test: Measure a human run from first action to a natural finish. Separate waiting, repetition and discoveries. Cut a stretch of pure delay and check that the journey still makes sense.*
 
-- **EC15 · Two hours without repeating.** Something new keeps arriving.<br>*Test: a list of what is new every twenty minutes.*
+- **EC15 · A run changes as you learn.** Use the intended session length. New combinations, discoveries or different decisions can give familiar actions a new use.<br>*Test: Mark the last time each player changed strategy in a full session. Find the longest stretch with no new decision and test a shorter version.*
 
-- **EC16 · Too short is the common failure.** Unhappy players quit after about an hour. Games with three levels and one to two hours of content get criticised. Physics levels with one single joke wear thin.
+- **EC16 · Ask why a session ended.** A short game can deliver a complete idea. Check whether players finished satisfied, lost the thread or ran out of decisions while the same job kept going.<br>*Test: Ask people where they stopped and why. Reopen the last playable state with permission. Point out what else they could have chosen and check whether they had noticed it.*
 
-- **EC17 · Leaderboards.** Per level, with friends shown first.
+- **EC17 · Leaderboards.** Per level, with friends shown first.<br>*Test: Where leaderboards are offered, record results on different levels with test accounts. Each board shows the right level and puts the signed-in player's friends first.*
 
 ### Why they play long and come back
 
@@ -1376,13 +1425,13 @@ The pull that keeps a player in the chair and brings them back tomorrow. It is b
 
 - **PL2 · Short loops that close often.** Do, get, spend in under two minutes, inside a bigger goal of ten to fifteen minutes, inside the big build of the whole game. There is always one of each in view.<br>*Test: at any moment of a one-hour run, the player can name the next small, middle and big goal.*
 
-- **PL3 · Rewards that vary.** The same action does not always give the same thing. Most drops are plain, some are good, and now and then a rare golden one, with its own sound. The odds are earned by play, never bought.<br>*Test: a hundred of the main action; at least three kinds of result, and the rare one shows at least once.*
+- **PL3 · Try every reward fairly.** Use controlled randomness to exercise each outcome. If an item is rare, state the odds and test the distribution separately. Keep a normal way to progress.<br>*Test: Force every outcome once in a test. For a separate sample, compare observed frequencies with the intended odds and report uncertainty. A dry streak cannot block the main route.*
 
 - **PL4 · Honest near-misses.** When you almost made it, the game shows how close: the fish that slipped at 90 %, the record missed by a second, the upgrade 40 coins away. The numbers are real, never faked to tease.<br>*Test: fail ten times on purpose; each fail shows how close it was, and the shown number matches the real one.*
 
-- **PL5 · One more round is one press.** A round is short. The end screen shows what you got, the next goal and a big button to go again, already chosen. No long screens between rounds.<br>*Test: from the end of a round to playing the next takes one press and under five seconds.*
+- **PL5 · Retry with one deliberate press.** Show the result, the next goal and equally clear ways to retry or leave. Keep the route back into a short round quick. Wait for the last input to be released.<br>*Test: Hold the last button through the result screen. Nothing restarts. Release it and choose Retry. On a warm short round, time the fresh press to control against five seconds.*
 
-- **PL6 · Stop with something half done.** A session never ends at a wall. There is always a build almost finished or an upgrade almost afforded, it is saved, and the menu says it on the next start ("The rocket is 80 % built").<br>*Test: quit at five random moments; each time, the next start shows what was almost done.*
+- **PL6 · End with a real choice.** Offer a satisfying stopping point, show what was saved and suggest one optional idea for a later session. Keep progress when people take a break.<br>*Test: Leave just after a reward. Return on another day. The earned result remains, the next option is clear and nothing has expired as a penalty.*
 
 - **PL7 · Reasons to come back that never punish.** Something new waits on a new day: a visitor, an order, a changed place. It is a bonus that waits for you. No streak resets, nothing rots or is lost while you are away.<br>*Test: come back after one day and after two weeks; both times there is something new, and nothing was taken away.*
 
@@ -1392,52 +1441,52 @@ The pull that keeps a player in the chair and brings them back tomorrow. It is b
 
 - **PL10 · Fair, always.** No pay to win, no loot boxes for money, no fake scarcity or countdown to buy, no punishing streaks, no messages that guilt. The game is played long because it is fun, not because it is hard to leave.<br>*Test: list every reason the game gives to play longer or come back; none costs money, and none punishes a break.*
 
-- **PL11 · A souvenir at the end.** When a run or a session ends, a short card shows what happened: a few stats, the things collected, one highlight (the biggest catch, the worst crash) and the dry award per player. It looks good enough to screenshot. Two buttons: Keep exploring, already chosen, and Return to menu. In a portal game the game also calls `Hyperscrap.end({…})` with the same summary, so the portal can offer what to play next.<br>*Test: finish a run; the card shows within two seconds, has stats, items and a highlight, Keep exploring puts you back in play with one press, and the portal logs the end call.*
+- **PL11 · A souvenir when the crew leaves.** Give each player a moment worth remembering on a short card, such as the catch they saved or a bridge they built. Show the save receipt. Distinguish a round result from leaving the session. Where the portal expects `Hyperscrap.end`, send it at the agreed boundary once.<br>*Test: Finish a round, keep exploring, then deliberately return to the library. The card names the highlight and the last save. Compare the portal events with the two decisions and check for duplicates.*
 
 ### A game that can grow
 
 A game is never built on one single joke. An idea must pass these six before it counts.
 
-- **GR1 · The core is a toy, not a level.** It is fun to just keep going with no goal. Then it holds for a hundred hours.
+- **GR1 · Try the toy without a prize.** Leave the main tool available once the goal is met. Watch what players do of their own accord. A second try tells you about this moment. Long-term play takes separate evidence.<br>*Test: Offer a clean exit and leave the tool within reach. Record who stops, who experiments and what they try. Treat any later return as a separate observation.*
 
-- **GR2 · New places are cheap.** A new level is new data (a lake, a house, a river), not new code. We should be able to ship a new place in a day.
+- **GR2 · New places are cheap.** A new level is new data (a lake, a house, a river), not new code. We should be able to ship a new place in a day.<br>*Test: Build a fresh location from the existing kit in a day. A player can complete its job in the normal build and the change contains only level data.*
 
-- **GR3 · Every new tool changes how you play.** Not ten percent more. At least eight such steps planned from the start.
+- **GR3 · Every new tool changes how you play.** Not ten percent more. At least eight such steps planned from the start.<br>*Test: List the new action each planned upgrade makes possible. All eight steps have a distinct use, and a player can demonstrate each finished one on the same job.*
 
-- **GR4 · Something grows between sessions.** A home, a build, a collection.
+- **GR4 · Something grows between sessions.** A home, a build, a collection.<br>*Test: Compare the first view of the base or collection across successive visits. A returning player can point out what each session added.*
 
-- **GR5 · Rules you can twist.** Weather, night, a new danger, one team rule per session.
+- **GR5 · Rules you can twist.** Weather, night, a new danger, one team rule per session.<br>*Test: Replay the same place with one rule changed. The crew can show where the change made them take a different route or split the work differently.*
 
-- **GR6 · Your friend is the content.** Tools that work on friends never run out.<br>*Test: write ten updates the game could get after release, one line each. If you can't, the idea is too narrow.*
+- **GR6 · Give a friend room to surprise you.** Let a partner use a familiar tool in a way that changes your next decision. Keep a way to recover from a mistake without ruining the shared job.<br>*Test: Invite the same pair back on a later day without a reward or deadline. Record whether they return. If they do, see whether either player invents a different use or rescue.*
 
 ## Multiplayer and netcode
 _Part 22_
 
-- **MP1 · Two to four players.** The host decides how many.
+- **MP1 · Two to four players.** The host decides how many.<br>*Test: Set each supported room size in turn and fill the last place. An extra player sees that the room is full and can join when someone leaves.*
 
-- **MP2 · Local and online.** Both work. Local play runs over the home network. Online play runs player to player over Steam.<br>*Test: co-op over the internet works between two computers.*
+- **MP2 · Advertise the modes that work.** Choose local, online or both. Name the supported player counts and platforms. An online game needs a working connection path for each promised edition.<br>*Test: Use fresh machines or profiles on each advertised pair. Join, perform a shared action and reconnect. The correct group and result survive.*
 
-- **MP3 · Same result on every machine.** Same physics, same ragdoll flight, same landing spot, same throw.
+- **MP3 · Same result on every machine.** Same physics, same ragdoll flight, same landing spot, same throw.<br>*Test: Record both screens as a moving load knocks a player over. Both players see the same collision, landing place and final position of the load.*
 
-- **MP4 · What a co-op game on PC has.** A lobby and invites, controller support, settings, a save file.
+- **MP4 · What a co-op game on PC has.** A lobby and invites, controller support, settings, a save file.<br>*Test: On PC, use a controller to invite a friend from the lobby, change a setting and finish a job. Restart and check that the setting and each player's promised progress return to the right account.*
 
-- **MP5 · In a game with a friend in a minute.** Inviting is one step.<br>*Test: time from launch to both players in the same level.*
+- **MP5 · In a game with a friend in a minute.** Inviting is one step.<br>*Test: Start the timer at the invitation. Stop when the guest can influence the same object as the host. Record time spent waiting, choosing and connecting separately.*
 
-- **MP6 · Both see the throw.** Both players see the charge on the thrower, and the same path and landing.
+- **MP6 · Both see the throw.** Both players see the charge on the thrower, and the same path and landing.<br>*Test: Charge a throw, cancel it and then throw again while a friend watches. Both screens show the cancelled wind-up, then the same flight and landing for the real throw.*
 
-- **MP7 · See and hear your friend.** Character, tool and load readable at 30 metres. Name over the head, a speaker icon while talking.
+- **MP7 · See and hear your friend.** Character, tool and load readable at 30 metres. Name over the head, a speaker icon while talking.<br>*Test: From 30 metres away name the player, the tool and the load they carry. Where voice chat is available, the icon follows the person speaking as players take turns.*
 
 - **MP8 · Talk without a microphone.** A ping button.<br>*Test: two players without microphones finish a step.*
 
-- **MP9 · Levels need the crew.** Levels that don't need co-op get criticised. Two players are faster than one and do different things.
+- **MP9 · Levels need the crew.** Levels that don't need co-op get criticised. Two players are faster than one and do different things.<br>*Test: Time the same job alone and with a friend using the same tools and workload. The pair finishes sooner and each player can show the part the other made easier.*
 
-- **MP10 · Fun alone too.** Nobody should need a friend online to play.<br>*Test: a whole level can be finished solo.*
+- **MP10 · Feel the smallest crew at work.** Watch the fewest players the mode promises handle an ordinary job. A solo player may take a different route. Check whether time spent waiting still leaves a decision to make.<br>*Test: Have the smallest supported group finish the first job unaided. Record idle stretches and ask each player what they decided while the work was moving.*
 
-- **MP11 · Four players keep the frame rate.** Under 300 live physics bodies per place.
+- **MP11 · Four players keep the frame rate.** Under 300 live physics bodies per place.<br>*Test: Record frame times and active body counts on all four machines during the biggest collapse. Each stays at the target frame rate with fewer than 300 active bodies in the area.*
 
-- **MP12 · Every co-op game is tested with one player.** A part built for two, like two people steering, two levers or one holding while one acts, has a solo way that works: the controls switch to one person, or a helper takes the other seat. A co-op game where one player can only turn one way is broken, not hard.<br>*Test: a bot plays alone with the solo controls and reaches the goal of every level, run automatically on each build.*
+- **MP12 · Check every required role.** List actions that depend on a second seat. Where solo is supported, try a latch, a helper or a second trip. In a pairs-only mode, tell a lone player how a friend can join and protect the unfinished job.<br>*Test: Run the required sequence in each advertised party size. Drop a partner halfway through, then rejoin. Check both directions of steering and every required lever. A recorded input run can check reachability.*
 
-- **MP13 · Host or join, two buttons.** The multiplayer menu has two big choices: Host game and Join game. Host gives a short room code, four letters, shown large, plus the invite link. Join asks only for the code and a name that is already filled in, and one line says what you keep: your own money and upgrades. In a portal, the party panel does the same with one click.<br>*Test: a new player hosts, reads the code aloud, and a friend joins by typing it, in under 30 seconds.*
+- **MP13 · Host and join one clear room.** Give the host a shareable link or short code. Tell guests whose world they are entering and what they keep when they leave.<br>*Test: Join from a fresh profile. Compare the room, world owner, shared balance and personal unlocks after leaving and returning.*
 
 ## Guard, load and grow
 _Part 22b_
@@ -1454,7 +1503,7 @@ _Part 22b_
 
 - **J6 · Side ways to earn.** Something secret on the side, and a place to gamble the money away.<br>*Test: a player can win or lose money without doing the main job.*
 
-- **J7 · Several things to watch at once.** At least three things that need tending in different places, so the crew splits up and shouts.<br>*Test: one player alone cannot keep up; four can if they talk.*
+- **J7 · A crew can divide the work.** Offer worthwhile tasks in different places. Keep the required route possible for the smallest group the game supports.<br>*Test: Reduce the crew during a busy handoff. The remaining players can finish the job or pause at a safe place while a required partner returns.*
 
 - **J8 · Clear and simple.** A new player sees what to guard, what is coming and where to sell, without a single sign.<br>*Test: someone who has never seen the game says it right after 15 seconds.*
 
@@ -1471,7 +1520,7 @@ _Part 22b_
 ## What we noticed when we played
 _Part 22c_
 
-From a real playtest of Hot Beans. It holds for every game.
+These observations came from playing Hot Beans. Check whether your game has the same problem before adopting the solution.
 
 - **K1 · Saves.** Several saved worlds. Continue, start new and go back to the menu without quitting. Pause saves and says SAVED. With friends, the host saves.<br>*Test: play, go to the menu, start a new world, go back to the first; everything is still there.*
 
@@ -1489,28 +1538,28 @@ From a real playtest of Hot Beans. It holds for every game.
 
 - **K8 · No odd lonely things.** A loose wall, a crate in the middle of nowhere or half a building looks like a bug. Everything belongs to something.<br>*Test: walk round the whole place; nothing looks like a bug.*
 
-- **K9 · Throw is on Q in every game.** Tap Q or hold Q to throw. No other key throws, and Q does nothing else.<br>*Test: throw short and long with Q alone; no card names an old key.*
+- **K9 · One throw action throughout.** Use Q as the keyboard default where a throw fits. Respect rebinding, provide a controller equivalent and allow a gentle set-down.<br>*Test: Remap the throw, pick up two different objects and put one down gently. The other travels in the intended direction. No old prompt or accidental throw remains.*
 
-- **K16 · A click on a station never walks you there.** Clicking a station, a machine or a thing to work on never takes over the body and slides the player slowly toward it. If the work needs you close, you are moved into place at once (a snap in one frame, with a short sound), or the click only works within reach and the edge (K2) says so. The player keeps the camera and the keys the whole time.<br>*Test: click every station from just outside reach and from right next to it; the player is never pulled along, and is working within one frame or told plainly it is too far.*
+- **K16 · A click on a station never walks you there.** Clicking a station, a machine or a thing to work on never takes over the body and slides the player slowly toward it. If the work needs you close, you are moved into place at once (a snap in one frame, with a short sound), or the click only works within reach and the edge (KIT2) says so. The player keeps the camera and the keys the whole time.<br>*Test: click every station from just outside reach and from right next to it; the player is never pulled along, and is working within one frame or told plainly it is too far.*
 
 - **K17 · The game notices when you are confused.** It watches for the signs: no progress for a while, walking back and forth, the same useless action again and again, standing at something locked. Then it gives one gentle hint that says what to do next, in the world or on the goal line, never a wall of text. It also tells the portal where it happened (`Hyperscrap.stuck()` in a portal game), so the studio sees where players get lost and fixes that place first.<br>*Test: play each sign on purpose; within 15 seconds the game hints at the next step, and the portal logs the spot.*
 
 - **K18 · Every lock says what opens it.** A locked area or a thing in the way shows the tool it needs and what that tool costs, as a picture of the tool, not a sentence. Trying it with the wrong tool answers with a hint toward the right one. After every milestone the next goal is always on screen.<br>*Test: a new player walks up to every lock and says which tool opens it and where to buy it; after each milestone, a still shows the next goal.*
 
-- **K19 · Continue is the first button.** The main menu opens with Continue on top for the latest save, with a one-line summary: how far, how much money, which tool. A Saves screen lists the other saves with the same summary and the date, and each can be loaded, deleted (after one confirm) or started fresh. New game makes a new save and never overwrites an old one. Saves sync through the portal (WB11), so the list is the same on every computer.<br>*Test: make three saves; Continue starts the newest in one press, the Saves screen loads, deletes and starts a new one, and the same list shows on a second computer.*
+- **K19 · Continue a known save.** For a game with persistent worlds, show the most recent playable save, its location and a useful detail such as the last finished job. List other slots with dates. Keep New game separate. Confirm a deletion. Label local and synced copies as in WB11.<br>*Test: Make three saves, close and reopen. Continue loads the expected world. Start a new one without replacing the old ones. Cancel one deletion, confirm another and verify the list after restarting.*
 
 - **K20 · A save is never lost.** The game saves by itself at least every 30 seconds and at every purchase. It writes the new save beside the old one and swaps only when the write is whole, and it keeps the two before it. A new version of the game reads old saves. If a save cannot be read, the game loads the one before and says so. It never starts from zero in silence.<br>*Test: close the tab in the middle of a save, twenty times; every restart loads a whole save at most 30 seconds old. Load a save from each of the last three versions; each one opens.*
 
 ## The idea, before we build
 _Part 22d_
 
-A new idea is not built until all twelve have a yes.
+Use N1 to N13 as questions. Test the promise on paper, test the action in a playable corner and test shared decisions once there is a second player. An unbuilt feature stays unknown.
 
-- **N1 · One verb that carries.** The thing you do a thousand times feels good in one finished corner of the game.<br>*Test: one finished corner in a day or two; someone wants to keep going after five minutes.*
+- **N1 · Choose an action worth trying.** Describe the move that might be worth repeating. Make a small playable corner to find out. Keep the untested promise open.<br>*Test: Watch someone try the action without a bonus. Ask what they would change next time and give them a free choice to stop.*
 
 - **N2 · One treasure, one threat.** What the crew owns, and what comes to take it. Both show in one picture.<br>*Test: a sketch; a new person points at both in five seconds.*
 
-- **N3 · The whole ladder is drawn.** Tools, guarding, selling and base, from hands to automation, on paper before the build.<br>*Test: a table for two hours with every purchase, how long you work towards it, and why that work feels good.*
+- **N3 · Draw the next choice before adding a ladder.** Write what the first upgrade changes and why someone would choose it over another option. Extend the table across the planned session only when the game has a longer economy.<br>*Test: Compare two routes from the first purchase. Name an action each route changes and show when a player gets to use it. Remove a tier that only repeats the previous wait.*
 
 - **N4 · First minute, ten minutes, hour.** Written step by step: what the player does and sees.<br>*Test: three short lists with no line that says the player is taught.*
 
@@ -1535,17 +1584,17 @@ A new idea is not built until all twelve have a yes.
 ## Games in the browser
 _Part 22e_
 
-From a night of putting our games on a web portal. A browser game is held to the same bar as a game on Steam. The player should never feel they are in a web page.
+Open the link a friend would receive. Record the browser, game version, drawing size, graphics level and what happens before the first input works. For a game with multiple editions, compare the same playable route on each.
 
 ### Input that feels right
 
 - **WB1 · Raw mouse, no smoothing.** In first and third person the camera reads raw mouse movement: pointer lock with `unadjustedMovement: true` where the browser has it, so the system's mouse acceleration is off. The game adds no smoothing, no easing and no lag on the camera. One sensitivity setting, and the same feel on every frame rate.<br>*Test: move the mouse slowly and quickly over the same distance on a mouse pad; the camera turns the same angle both times, and there is no drift after the hand stops.*
 
-- **WB2 · No jumps in the mouse.** The first movement after pointer lock, and any single jump far bigger than the frames around it, is thrown away. A browser sometimes sends one wild value.<br>*Test: lock and unlock the mouse twenty times; the camera never snaps.*
+- **WB2 · Keep the first real mouse movement.** Give pointer control to the game only once play begins. Ignore a confirmed synthetic recenter event without losing the player’s first movement. Leave the pointer free in menus.<br>*Test: Open Settings before Play, move a slider and go Back with the mouse. Start, pause and resume. A small turn in either direction registers once without a sudden jump.*
 
 - **WB3 · Input lands in the next frame.** Keys and mouse are read as events and used in the very next frame. Nothing waits for a fixed physics step, a network message or a timer. Physics can run at a fixed rate, but the camera and the player's own hands move every drawn frame.<br>*Test: film the screen and the mouse with a slow-motion phone camera; from click to the first change on screen takes no more than three frames at 60 fps.*
 
-- **WB4 · Even frame pacing.** One `requestAnimationFrame` loop drives everything, and time between frames comes from its timestamp. No `setTimeout` or `setInterval` loops, and no work that blocks a frame now and then (loading, garbage, shader builds mid-game). The game runs at the screen's own rate, with no cap (PF6).<br>*Test: record frame times for one minute of play; no frame takes more than twice the median.*
+- **WB4 · Even frame pacing.** Use the browser frame clock and elapsed time. Respect the selected limit, display and battery setting in PF6. Keep large loads and shader work out of the first input where possible.<br>*Test: Record one minute on a named device at the selected target. Compare delivered frames, p95, p99 and the longest pause to the frame budget. Locate the action behind each pause over twice that budget.*
 
 - **WB15 · Let go of every key when focus goes.** When the window loses focus, the tab is hidden, the pointer lock is lost or a menu or overlay opens, the game drops every held key, button and mouse button at once. A key that was down when focus left is never still held when it comes back; the browser does not send its release. This holds in a desktop build too, on Alt+Tab.<br>*Test: hold W, then Alt+Tab, click outside the game, press Esc to lose pointer lock and open the portal panel, each time letting go of W while away; when you come back the player stands still every time.*
 
@@ -1567,19 +1616,19 @@ From a night of putting our games on a web portal. A browser game is held to the
 
 - **WB10 · Every game has its own age limit.** Each game says its age limit on its page, and a game above the limit is behind an age check before any of its files load. The limit fits the content of that game, not the whole site.<br>*Test: open an age-limited game without passing the check; the game's files are never fetched.*
 
-- **WB11 · Saves follow the player.** The game saves through the portal, so progress is the same on another computer or browser after signing in. Signed out, it saves in the browser and offers to move that save to the account on sign-in.<br>*Test: play on one computer, sign in on another; the save is there. Play signed out, then sign in; nothing is lost.*
+- **WB11 · Name where progress lives.** Confirm the local write before leaving. Show sync separately and say when it is unavailable. Only promise account transfer when it works in a second profile.<br>*Test: Save offline and close. Reload locally. If sync is offered, sign in on a second device, read the same revision and keep both copies when changes conflict.*
 
-- **WB12 · Game files live on their own domain.** The games are served from a different domain than the site with the accounts, inside a frame that is allowed fullscreen, pointer lock and gamepads but cannot read the site's sign-in. The game and the site talk only through a small, checked message channel.<br>*Test: from the game's console, try to read the site's cookies and storage; nothing comes back. Fullscreen, pointer lock and saving still work.*
+- **WB12 · Game files live on their own domain.** The games are served from a different domain than the site with the accounts, inside a frame that is allowed fullscreen, pointer lock and gamepads but cannot read the site's sign-in. The game and the site talk only through a small, checked message channel.<br>*Test: review the agreed frame permissions and the documented message contract with the portal owner. Fullscreen, pointer lock and saving still work.*
 
 - **WB13 · Ready for the portal.** A game speaks to the portal through one small script and nothing else: it says how far loading has come, waits for **ready** (the player's name, picture, language, room and sound), **saves** and **loads** through the portal, tells the portal its **room** code, asks it for the **invite** link a friend opens to land in that room, and **quits** back to the portal. It also saves when the portal says so and pauses when the tab is hidden. If the portal gives no invite link, the game builds one from `?room=` in the address. Without the portal around it, the game still runs on its own, with a local save and a plain name. The full contract is at [hyperscrap.com/docs](https://hyperscrap.com/docs).<br>*Test: start the game inside the portal; it shows the player's name, a friend joins with the invite link, a save made there loads on another computer, and quit lands on the portal. Then open the game file alone; it still starts and plays.*
 
 - **WB14 · In the portal, its party panel invites.** Inside the portal, "Play with a friend" calls `Hyperscrap.party()`: the page opens its party panel, copies the link at once and shows who is in. The game shows no link screen of its own. It opens its room when the panel asks (`party`), tells the page the room with the number of players and their names (`Hyperscrap.room`) and tells it again whenever someone joins or leaves, and joins a room when the page says `join`. The online sign-in starts while the menu shows, so the room is ready a moment after the click. Outside the portal, the game's own one-button link (WB7) is the fallback.<br>*Test: in the portal, time from the click to "Copied" (under half a second) and to a room (under three seconds); a friend opens the copied link and lands in the town, and the panel lists both.*
 
-- **WB16 · The portal never covers the game's own clicks.** The portal's buttons, panels and notes sit outside the game's frame or in a corner the game leaves free, and they only catch the pointer where they are drawn. A closed or empty layer lets every click and every key through. While a portal panel is open the game pauses its input (WB15), and closing the panel gives the game its pointer back.<br>*Test: with every portal layer closed and open, click every button in the game's menus and every corner of the game; each click reaches the game, and nothing in the game is under a portal button.*
+- **WB16 · Give clicks to one layer at a time.** Keep portal controls clear of the game’s own controls. An empty or closed layer lets input through. A modal panel takes focus and suspends game input as in WB15. Closing it returns control after the release.<br>*Test: Click a game button with the panel closed. Cover it with the open panel and close that panel over the button. The game receives only the first click. A fresh click or key then works.*
 
 - **WB17 · Errors and bugs reach the studio.** The game sends its own errors (uncaught errors, failed loads, a crash in the network code) through the portal script, with the game, its version, the browser and the last few lines of its log. A "Report a bug" button in the pause menu and in the portal sends a short note from the player with the same details and, where it fits, a still. Both land in the studio's own inbox, sorted by game and version, never only in the player's console.<br>*Test: throw an error on purpose and send one report from the pause menu; both show up in the studio's inbox within a minute, with the game, version and log.*
 
-- **WB18 · The web build looks like the desktop build.** An engine's web export can pick a lower quality level than the desktop by default (in Unity, level 0, Mobile), and one setting there can break the picture: in Unity WebGL a shadow setting on that level dropped every lit draw, so the screen came out pale and the boat was gone. Set the web quality level to the one the desktop uses, and change it only on purpose. After every web build, look at a screenshot taken from that build in a browser, not from the editor.<br>*Test: a screenshot of the web build in a browser and one of the desktop build from the same spot, side by side; the same things are there, lit the same way. Every web build has its screenshot before it ships.*
+- **WB18 · Keep the same playable scene on web.** Compare the browser with a known good view on the same route. A lighter profile can simplify distant materials and shadows. Preserve the goal, contacts, obstacles, other players and every useful clue.<br>*Test: Capture a browser pass in motion with the active tier and drawing size visible in the record. Compare at the same camera position with desktop if available. Both players choose the same safe path.*
 
 - **WB19 · A pad touched while loading still works.** In the browser a gamepad is often seen only through the `gamepadconnected` event (Unity WebGL works this way). A pad pressed while the game loads fires that event before the game listens, and the pad stays dead for the whole session. Fix it in the page template: once the game is ready, send `gamepadconnected` again for every pad in `navigator.getGamepads()`. Sending it twice does no harm.<br>*Test: in a browser with a simulated standard gamepad, press a button during loading; after loading the pad moves the player. Do the same with the pad plugged in before the page opens, and after loading.*
 
@@ -1595,6 +1644,16 @@ From a night of putting our games on a web portal. A browser game is held to the
 
 - **WB25 · Every build has its own address.** Each version of a game lives at its own path (…/the-game/1.0.11/), is cached for good and is never changed after upload. The portal points at the newest, so going back is one switch, and nobody gets half an old build and half a new one. The frame allows what a game needs: fullscreen, pointer lock, gamepad, sound, keeping the screen awake, and the isolation that threads need.<br>*Test: upload a new version while someone plays the old; their game keeps running whole. Point back to the old one; it loads. Play five minutes with only a pad; the screen never dims.*
 
+## Games on the desktop
+
+Use this section when a game can be installed. At Hyperscrap, the design calls for one library on the website, Mac and Windows. An installed edition should launch its own native player. Confirm support before advertising shared rooms or progress.
+
+- **DX1 · One library entry, honest choices.** Choose direct web play, download recommended with a viable web alternative, or download only. Use one game identity and state supported systems, space and co-op modes before download.<br>*Test: Open the same invite with a compatible install, with only a browser and on an unsupported system. Each person reaches the matching room or a clear explanation. No click starts a surprise download.*
+
+- **DX2 · Keep a working version.** Install a verified build beside the active one and keep player data separate. Change versions between sessions. Preserve a path back for compatible saves.<br>*Test: Simulate low space, an interrupted update and a failed first launch. The previous playable version and a readable world survive. Removing the game preserves player progress.*
+
+- **DX3 · Test the transfers you offer.** Say when a save stays on this device. For supported transfers, link it to the confirmed profile, distinguish waiting, synced and conflicting copies, and count active play once.<br>*Test: Reopen a local save offline. For each supported device pair, move both ways and switch profiles with work queued. Each player recovers the right world, minutes and achievements. Unsupported pairs make no transfer promise.*
+
 ## Marketing clips
 _Part 23_
 
@@ -1602,65 +1661,65 @@ _Part 23_
 
 - **CL1 · Three clips, 6 to 12 seconds each.** Each is a moment that is funny without explanation: a friend flying, something collapsing, a failure, one big moment. More good clips is better; the site plays a game's clips one after another.<br>*Test: three such clips per game.*
 
-- **CL2 · The fun in the first two seconds.** No intro, no logo, no text in the picture, no HUD. Only the game.
+- **CL2 · The fun in the first two seconds.** No intro, no logo, no text in the picture, no HUD. Only the game.<br>*Test: Stop the clip at two seconds with the sound off. A new viewer can already point to the funny action and has seen only the game, free of titles, logos and HUD.*
 
-- **CL3 · Two formats per clip.** Upright 1080 × 1920 (9:16) for short-video apps, composed for upright, never a wide picture with black bars.<br>Wide 1920 × 1080 (16:9) for the site and long video.
+- **CL3 · Two formats per clip.** Upright 1080 × 1920 (9:16) for short-video apps, composed for upright, never a wide picture with black bars.<br>Wide 1920 × 1080 (16:9) for the site and long video.<br>*Test: Play the vertical and wide exports at 1080 by 1920 and 1920 by 1080 respectively. Both fill the frame and keep the cause and the result of the action in view.*
 
-- **CL4 · Encoding.** 30 or 60 frames per second, H.264, yuv420p, fast start.<br>A web version of the wide clip under 4 MB, 1280 wide.
+- **CL4 · Encoding.** 30 or 60 frames per second, H.264, yuv420p, fast start.<br>A web version of the wide clip under 4 MB, 1280 wide.<br>*Test: Inspect each export for H.264 video, yuv420p, fast start and a frame rate of 30 or 60. The wide web copy is 1280 pixels across, weighs under 4 MB and starts before the download finishes.*
 
-- **CL5 · A poster per clip.** The best single frame, as a still.
+- **CL5 · A poster per clip.** The best single frame, as a still.<br>*Test: Show the poster alone at the size used on the site. A viewer can pick out the action and match the still to the exact frame in the clip.*
 
-- **CL6 · Sound only when checked.** Waveform and level checked, no clipping. Otherwise silent, marked "sound not checked".
+- **CL6 · Sound only when checked.** Waveform and level checked, no clipping. Otherwise silent, marked "sound not checked".<br>*Test: Listen to the final export and check its loudest peaks for clipping. An export without a sound check plays silently and carries the note sound not checked.*
 
-- **CL7 · Close camera, warm light.** A bot or a demo may play, but it must look like a real game.
+- **CL7 · Close camera, warm light.** A bot or a demo may play, but it must look like a real game.<br>*Test: Repeat the filmed action in the playable build. The player can reach the same close view and see the same light and result as in the clip.*
 
-- **CL8 · Record while you test.** Every test of a level, a physics thing or a new feature is filmed. Raw footage you can cut together counts.
+- **CL8 · Record while you test.** Every test of a level, a physics thing or a new feature is filmed. Raw footage you can cut together counts.<br>*Test: Match each level, physics and feature test to its raw recording. The footage shows what the player tried and what happened afterwards.*
 
-- **CL9 · Look before you call it done.** Pull five frames from each clip onto one contact sheet, and look at it.
+- **CL9 · Look before you call it done.** Pull five frames from each clip onto one contact sheet, and look at it.<br>*Test: Lay five frames from each clip on one sheet in time order. A reviewer can follow the action across the row and flag any crop or jump before export.*
 
-- **CL10 · No glitches.** No flicker, walls through each other, holes, floating things or blinking shadows. Fix the fault in the game before the clip.
+- **CL10 · No glitches.** No flicker, walls through each other, holes, floating things or blinking shadows. Fix the fault in the game before the clip.<br>*Test: Play the original take and the final cut frame by frame through the busiest movement. The corrected build shows solid walls, grounded props and steady shadows throughout the shot.*
 
-- **CL11 · Nothing from anyone else.** No names, characters or pictures from other games. No real person's name or look.
+- **CL11 · Nothing from anyone else.** No names, characters or pictures from other games. No real person's name or look.<br>*Test: Check the visible characters, names and pictures against their sources, including player tags in the background. Every one belongs to the game and no real person appears.*
 
 ### What makes a clip sell
 
-- **CL12 · The first frame.** The hand, the tool and the impossible goal.
+- **CL12 · The first frame.** The hand, the tool and the impossible goal.<br>*Test: Freeze the very first frame. A new viewer can point to the hand, identify the tool and show what makes the job look impossible.*
 
-- **CL13 · Escalate.** A bigger version of the same thing every three to four seconds.
+- **CL13 · Escalate.** A bigger version of the same thing every three to four seconds.<br>*Test: Mark each moment the action gets bigger on the timeline. The marks fall three to four seconds apart and each step is visible with the sound off.*
 
-- **CL14 · One thing that grows.** Beats many systems shown at once.
+- **CL14 · One thing that grows.** Beats many systems shown at once.<br>*Test: Show a cut that follows one growing thing and a cut that jumps between systems in alternating order. Compare how many viewers finish each and can describe what changed.*
 
-- **CL15 · End on a question.** The last picture leaves something open.
+- **CL15 · End on a question.** The last picture leaves something open.<br>*Test: Stop on the last frame and let a viewer speak first. They can say what they want to find out next and point to the detail that made them wonder.*
 
-- **CL16 · Answer what viewers ask.** They always ask the same four things: the price, the platform, can I play alone, can I play with friends.
+- **CL16 · Answer what viewers ask.** They always ask the same four things: the price, the platform, can I play alone, can I play with friends.<br>*Test: Let someone read the clip caption and the linked game page. They can state the price, supported platforms and solo and co-op options, and each answer matches the current offer.*
 
 ## Quality checks
 _Part 24_
 
 ### Glitches in motion
 
-- **Q1 · Faults show when you move.** Walk, run and turn the camera for five seconds. Save every frame. Compare frames that sit next to each other by their difference, which shows what jumps.<br>*Test: five seconds of walking and turning, frame by frame.*
+- **Q1 · Faults show when you move.** Walk, run and turn the camera for five seconds. Save every frame. Compare frames that sit next to each other by their difference, which shows what jumps.<br>*Test: Turn past a moving prop at the edge of the camera. Review the frames where its detail changes and check the shadow, outline and contact on both sides.*
 
-- **Q2 · What to look for.** Flicker, walls passing through each other, holes, floating things, blinking or swimming shadows.
+- **Q2 · What to look for.** Flicker, walls passing through each other, holes, floating things, blinking or swimming shadows.<br>*Test: Walk past touching walls, loose props and a moving shadow while turning the camera. Step through the frames and check that surfaces stay whole, props rest on the ground and shadows stay attached.*
 
-- **Q3 · The usual causes.** The camera moves on one clock and the body on the physics clock without smoothing, so it jerks.<br>Shadows swim when the camera moves: unstabilised shadow cascades, or a shadow distance too short.<br>Temporal anti-aliasing or motion blur smears.<br>Ambient occlusion (SSAO) that is noisy.<br>Level of detail, or things popping in.<br>Z-fighting, which flickers more in motion.<br>An uneven frame rate.
+- **Q3 · The usual causes.** The camera moves on one clock and the body on the physics clock without smoothing, so it jerks.<br>Shadows swim when the camera moves: unstabilised shadow cascades, or a shadow distance too short.<br>Temporal anti-aliasing or motion blur smears.<br>Ambient occlusion (SSAO) that is noisy.<br>Level of detail, or things popping in.<br>Z-fighting, which flickers more in motion.<br>An uneven frame rate.<br>*Test: Replay a camera hitch on the same route and change one suspected cause at a time. The hitch disappears with the fix and returns when you undo just that change.*
 
 ### The bug sweep
 
-- **Q4 · Four kinds of fault.** Sound, collision, things in the wrong place, broken textures.
+- **Q4 · Four kinds of fault.** Sound, collision, things in the wrong place, broken textures.<br>*Test: Carry a loose prop along the busiest route and drop it beside a wall. Check where it lands, what it hits, how it sounds and whether its surface stays intact up close.*
 
-- **Q5 · Worst first, with proof.** Every fix gets a picture before and after from the same camera, or a sound clip.
+- **Q5 · Worst first, with proof.** Every fix gets a picture before and after from the same camera, or a sound clip.<br>*Test: Replay the fault that most disrupted the job from the same spot before and after the fix. The paired pictures or recordings show exactly where the player can now continue.*
 
-- **Q6 · Nothing to walk through or get stuck in.** Collision everywhere.<br>*Test: a bot runs into every big thing and fails if it ends up inside it or under the floor.*
+- **Q6 · Nothing to walk through or get stuck in.** Collision everywhere.<br>*Test: Challenge each major collision surface from a corner and while carrying the largest prop. Check that the player can back out and that dropped cargo stays reachable.*
 
-- **Q14 · Play several whole rounds in a row after every fix.** After a fix, play at least three full rounds or days back to back without a restart: start, finish, the end card, the next start. Anything that does not reset between rounds is a P0 bug, the worst kind: a pick you cannot pick again, a basket that shows 100 % but is empty, a timer, a score or a held item from the last round. Every round starts the same as the first.<br>*Test: a bot plays three rounds in a row and compares the state at the start of each; every value matches round one. A person then plays the same three rounds and nothing is stuck.*
+- **Q14 · Know what resets and what lasts.** List the state that starts fresh each round and the progress that persists. Cover both after changes to a round or save.<br>*Test: Buy a tool, finish a job and start another. Reload on the third run. The purchase is still there, the old order is gone and the first route remains playable.*
 
 ### Before a still is shown
 
 1. Open the still yourself, at full size.
 2. The thing the game is about fills at least a third of the picture.
 3. Nothing stands between the camera and it: a pole, a hand, another figure.
-4. Two light colours are visible on the main object.
+4. The working edge of the main object stands out from its background in the actual player view.
 5. Nothing is blown out to flat white or yellow. Nothing important is black.
 6. Faces read at thumbnail size. Shrink to 320 px and look.
 7. In first person, the glove and the tool are in the picture, and the tool looks like a tool.
@@ -1681,36 +1740,60 @@ _Part 24_
 
 ### Reviews that never stop
 
-- **Q7 · Standing reviews.** Feel, readability, juice, humour, clip, difficulty, edges, network, performance, accessibility, reference, the new player.<br>When something feels done, run a review first. Done means a review finds nothing new.
+- **Q7 · Standing reviews.** Feel, readability, juice, humour, clip, difficulty, edges, network, performance, accessibility, reference, the new player.<br>When something feels done, run a review first. Done means a review finds nothing new.<br>*Test: Ask a fresh reviewer to replay the affected job, including a run with the available accessibility settings. The review stays open if they can reproduce a new problem.*
 
-- **Q8 · Compare with games that work.** Always with a game that sells, never only with our own last build.
+- **Q8 · Compare the decision with a reference.** Learn from another game’s timing and clarity. Look for an original choice in the work that this game asks a player to do.<br>*Test: Describe a test run without using names or artwork. A player can identify a decision that belongs to this game and a familiar control that helped them try it.*
 
-- **Q9 · A score for every point.** The latest build is scored 1 to 5 on each of the 13 points of the bar, from stills, clips and bot data.
+- **Q9 · Grade the promise with evidence.** Review the relevant qualities in the bar. Keep a score, build, observation and limitation together. A missing measurement stays unknown.<br>*Test: Read two results back to a second reviewer. They can locate the same scene and distinguish an observed failure from a risk in code.*
 
-- **Q15 · A strong reviewer before release, a builder for the fixes.** Before a game ships, the strongest model you have plays and scores it against the whole recipe, with proof for each point (we use Fable for the review). It writes the gaps worst first into the game's audit file. The fixes are then built by a model that is good at building (we use Opus), and the reviewer looks again once they land. The one who built a thing is never the only one who judges it.<br>*Test: the game has an audit file from a strong reviewer dated after the last big change, and every P0 in it is fixed with proof.*
+- **Q15 · A second reviewer tries to disprove the fix.** Give someone who did not implement the change the build, the observed failure and the expected outcome. Keep the original route and add one variation.<br>*Test: They can reproduce the original problem or mark it unconfirmed. They can explain what changed on the same route and what remains uncertain.*
 
-- **Q16 · Three computers, three browsers.** Before release the web build is played on a weak school laptop, an ordinary laptop with built-in graphics and a gaming computer, in Chrome, Safari and Firefox. Each gets ten minutes of play and a screenshot. A grey square over the picture, a missing shadow or a key the browser steals on any of them is a P0.<br>*Test: one screenshot per computer and browser, with the frame rate and the graphics tier written on each (PF14); none shows a broken picture.*
+- **Q16 · A device matrix that matches the release.** Name the least capable supported device and a typical one. Include each supported browser, operating system, input type and platform pairing. Test the expensive scene as well as the menu.<br>*Test: For each promised route, report a cold start, a busy turn, an interruption and a save round trip. Mark an untested combination as unknown.*
 
-- **Q17 · Off and on, side by side.** Every point about feel (movement, impact, warnings, motion in menus, pay) is shown as one short clip of the same moment twice: once without the point, once with it, next to each other. If nobody who watches can tell which one is on, the point is not done, or it is not needed. Keep the values that won in the clip, in seconds or frames.<br>*Test: one clip per feel point, off left and on right, with the values written under it; a person who did not build it picks the on side.*
+- **Q17 · Test the difference a player can feel.** Show the same moment with one change. Vary which version comes first and hide the labels. Include a playable comparison for changes to control.<br>*Test: Record preference alongside an outcome such as missed inputs, recovery time or discomfort. If the preferred clip makes play worse, revise it. Keep the values and version that were tested.*
 
 ### Ready to sell
 
-1. At least two hours of play, measured.
-2. Online co-op works between two computers.
+1. The promised length and the decisions that filled it have been measured.
+2. Each advertised multiplayer mode works between real players on the supported devices.
 3. Finished art and finished sound.
-4. The Windows build runs.
+4. The build runs on each advertised platform. An unsupported platform has a clear explanation before anyone downloads.
 5. A stranger can play from start to end.
 6. Every upload goes to a private draft page first. It goes public only when a person says so.
+
+## Playtests that catch lost progress
+
+Choose the risk that could change the next decision. Name the build and what evidence would overturn your conclusion. Report who played. Use synthetic data for destructive cases.
+
+- **QA1 · Identify the version that actually ran.** Record the public route, game build, SDK revision, source revision, relevant settings and local edits where known.<br>*Test: A second tester can reopen the same build. Unknown links between a local change and a live result are clearly marked.*
+
+- **QA2 · Keep both valid saves.** Treat an offline change and a late reply as two possible histories. Keep an explicit deletion distinct from an empty slot.<br>*Test: Change one world offline and another on a second device. Delay the reply past an autosave. Both histories remain readable and a deliberate deletion stays deleted.*
+
+- **QA3 · Preserve work in flight.** Count value in a machine, in the world, in a player's hands and in the balance. Include a full output queue.<br>*Test: Reload just before and just after a payment with one more batch ready than the pile can hold. Compare totals with an uninterrupted run. Nothing disappears or pays twice.*
+
+- **QA4 · Release a missing player's input.** The receiver needs to know when a held control is no longer current. Apply the same rule to a hidden tab and a disconnected pad.<br>*Test: Hide a guest tab in a turn and lose the last release message. The host returns to neutral within the declared timeout. Resuming requires fresh input.*
+
+- **QA5 · Agree on a shared consequence.** Trace one action, its owner and its reward across every promised client type. Swap host and guest.<br>*Test: Add a delay and a missed update. One player changes tools while the other delivers. Reconnect. Everyone agrees on the owner, amount, progress and work remaining.*
+
+- **QA6 · A story beat is different from leaving.** Distinguish a fake ending, a round finish, a replay and the player's decision to leave.<br>*Test: Play through a false ending, complete a real round and retry. The portal receives one result for the completed round and leaves the retry playable.*
+
+- **QA7 · Each seat gets its own help.** Associate hints, focus, bindings and learned actions with a player and device.<br>*Test: Join with two seats. Let only the second player perform the action and change devices. Their hint follows them. The first player's hint stays until they learn it.*
+
+- **QA8 · Two clocks for the first minute.** Measure click to control and control to the first visible consequence separately. Note a missed input or a moment of hesitation.<br>*Test: Watch a newcomer start unaided. Repeat with a new target after help fades. Report what they did, both times and how many people took part.*
+
+- **QA9 · Leaving is a complete action.** Give players a clear exit after a real achievement, with a precise save receipt and a way to continue later.<br>*Test: Leave at three natural stopping points. Reopen on a later day and compare what stayed with what each person expected. No expiry or guilt message pressures them to continue.*
+
+- **QA10 · Test the idea without its costume.** Compare the player's decision with two games in the same genre. Use independently made examples and describe the difference in actions.<br>*Test: Hide branding and rewards. A player can describe something they chose, changed or rescued here that they could not do in either reference.*
 
 ## Proof, and when a game differs
 _Part 25_
 
-Every game keeps a score sheet with one line per point: yes, no, differs or unknown, and a link to the proof. A yes without proof counts as unproven.
+Keep one line per relevant question. Write the build, scene, person or tool, action, expected result, observed result and a link to the evidence. Record a yes, no, differs or unknown. Explain a deliberate difference. Leave irrelevant modules out of the denominator.
 
-The three lowest points are always the next job.
+A screenshot can prove where a sign is. A measured run can prove a delay. A bot can check the money. Learning, enjoyment and shared recovery need people playing the game. A claim about returning needs a later visit. If the evidence cannot answer the question, report unknown.
 
-A game that is meant to be scary or still may mark a point as "differs" and write why. More than five "differs" on groups A to H means it is another kind of game, and it should be judged as one.
+Choose the most damaging failure first. Protect entry, control, safe recovery and progress before adding variety. Then fix the decision that costs people the most enjoyment. Choose one change and write down a result that would make you drop it.
 
-If a game scores low on funny, satisfying or curious twice in a row, it gets fixed in one decided way or paused.
+Try the same situation again after the change. If a second try still fails, reconsider the underlying move or route before adding hints, money or effects. Keep the result beside the original observation.
 
-[Vote HYPE or SCRAP](https://hyperscrap.com/index.html#vote) on what we build next, or [ask for a change](https://hyperscrap.com/ideas.html).
+[Vote HYPE or SCRAP](https://hyperscrap.com/#games) on what we build next, or [ask for a change](https://hyperscrap.com/ideas).

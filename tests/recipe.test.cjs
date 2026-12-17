@@ -1,0 +1,62 @@
+const {test} = require('node:test')
+const assert = require('node:assert/strict')
+const path = require('node:path')
+const fs = require('node:fs')
+
+const read = file => fs.readFileSync(path.resolve(__dirname, '..', file), 'utf8')
+const recipe = read('RECIPE.md')
+const readme = read('README.md')
+const instructions = read('AGENTS.md')
+const skill = read('skills/game-recipe/SKILL.md')
+const plugin = JSON.parse(read('.claude-plugin/plugin.json'))
+const index = JSON.parse(read('.claude-plugin/marketplace.json'))
+const checks = recipe.split('\n').filter(s => /^- \*\*[A-Z]+\d/.test(s))
+const rows = checks.map(s => s.match(/^- \*\*([A-Z]+\d+[a-z]?) · ([^*]+)\*\* (.+?)<br>\*Test: (.+)\*$/))
+
+test('named checks have a stable ID, advice and a single nonempty test', () => {
+  assert.ok(checks.length > 0)
+  assert.deepEqual(checks.filter((_, i) => !rows[i]), [])
+  for (const [line, id, title, advice, proof] of rows) {
+    assert.equal(line.split('*Test: ').length, 2, id)
+    for (const field of [title, advice, proof]) assert.ok(field.replace(/<br>/g, '').trim(), id)
+  }
+  const unique = n => new Set(rows.map(r => r[n].trim().toLowerCase())).size
+  assert.equal(unique(1), rows.length, 'IDs')
+  assert.equal(unique(4), rows.length, 'test instructions')
+})
+
+test('point references resolve, including the former K collisions and movement variants', () => {
+  const points = new Map(rows.map(([, id, title]) => [id, title]))
+  for (const [, id] of (recipe + '\n' + instructions + '\n' + skill).matchAll(/\b([A-Z]{1,4}\d{1,3}[a-z]?)\b/g)) {
+    assert.ok(points.has(id), 'unknown check ' + id)
+  }
+  for (const id of ['GP8a', 'GP8b', 'GP9a', 'GP9b', 'KIT5b', 'QA10', 'DX3', 'LT6']) assert.ok(points.has(id), id)
+  assert.match(points.get('KIT2'), /aim/i)
+  assert.match(points.get('KIT3'), /contact point/i)
+  assert.match(points.get('K3'), /click/i)
+  assert.match(recipe, /edge \(KIT2\)/)
+})
+
+test('release, agent prompts and published check count agree', () => {
+  const version = recipe.match(/^_The recipe · version (\d+\.\d+\.\d+) · /)?.[1]
+  assert.ok(version)
+  assert.equal(version, plugin.version)
+  assert.ok(readme.includes('Version ' + version + ' includes ' + rows.length + ' individually named checks'))
+  assert.equal(index.plugins[0].name, plugin.name)
+  assert.ok(skill.includes('name: ' + plugin.name + '\n'))
+  const source = 'https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md'
+  for (const text of [instructions, readme, skill]) assert.ok(text.includes(source))
+})
+
+test('local quick-start links, anchors and the twelve questions stay in sync', () => {
+  const slug = title => title.trim().toLowerCase().replace(/[^\p{Letter}\p{Number} _-]/gu, '').replace(/ /g, '-')
+  const anchors = doc => new Set(Array.from(doc.matchAll(/^#+ (.+)$/gm), match => slug(match[1])))
+  for (const doc of [readme, instructions, recipe]) {
+    for (const [, file, hash] of doc.matchAll(/\]\((RECIPE\.md)?#([^)]+)\)/g)) {
+      assert.ok(anchors(file ? recipe : doc).has(hash), hash)
+    }
+  }
+  const twelve = doc => doc.split('## The first twelve\n')[1].split('\n## ')[0].match(/^\d+\. .+$/gm)
+  assert.equal(twelve(recipe).length, 12)
+  assert.deepEqual(twelve(readme), twelve(recipe))
+})

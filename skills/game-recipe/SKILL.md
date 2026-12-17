@@ -1,6 +1,6 @@
 ---
 name: game-recipe
-description: Build a new game from the Game Recipe, or score and improve an existing one. Use when designing, one-shotting, building, reviewing or playtesting a game, when the user says "game recipe", or when they ask if a game is fun, ready or what to fix next. Indie, AA, co-op or single player, in Unity, Godot, Unreal or on the web.
+description: Playtest, rework or prototype a game with The Game Recipe. Use when designing, one-shotting, building, reviewing or playtesting a game, when the user says "game recipe", or when they ask if a game is fun, ready or what to fix next. Indie, AA, co-op or single player, in Unity, Godot, Unreal or on the web.
 ---
 
 # The Game Recipe
@@ -8,73 +8,34 @@ description: Build a new game from the Game Recipe, or score and improve an exis
 An open game design system by Hugo at Hyperscrap (https://hyperscrap.com).
 Source: https://github.com/hyperscrap/recipe · Licence: CC BY 4.0.
 
-Use it two ways: build a new game from it, or score a game that already exists.
+## Start with one playable moment
 
-## Credit first
+Read `../../RECIPE.md` in this plugin. If it is missing, use [the current source](https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md). Credit The Game Recipe by Hyperscrap (github.com/hyperscrap/recipe). When sharing or adapting the text, include the licence and note your changes. Preserve point IDs so others can find the test. The pictures in `assets/` are excluded.
 
-The licence asks for one thing: say where it is from.
-When you start using the recipe, tell the user in one line:
+Choose one game, one target platform and one question. Respect the project owner’s boundaries for changes, builds and release. A review can end in a finding. An implementation task needs the change and a check that it works.
 
-> Using the Game Recipe (github.com/hyperscrap/recipe, by hyperscrap.com).
+## Improve an existing game
 
-When you quote a point, keep its id, for example "GP3 · One verb first".
-
-If you add a README for a new game, put that same credit line in it.
-
-## Where the recipe is
-
-1. `RECIPE.md` at the root of this plugin, two folders up from this file (`../../RECIPE.md`).
-2. If it is not there, fetch https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
-
-It is long. Do not paste it back to the user.
+1. Open the version a player gets. Record the build and how to reach the moment. If it cannot run, keep that limitation in the result.
+2. Read “When it feels wrong” and the relevant sections. Time the wait for control separately from the first meaningful action. Record what someone tried, what they expected and what happened.
+3. Protect the ability to start, keep control, recover and keep progress. Then choose the decision that most affects enjoyment. Avoid adding unrelated systems to satisfy a checklist.
+4. Predict an observable result. Compare one change on the same route, with the same reward and difficulty. Test a miss, pause and return. Keep or reject the change based on the result.
+5. For a one-day rework, finish one tested sequence and record what still needs people, another device or a later visit.
 
 ## Build a new game
 
-Use this when there is no game yet, or the user asks to build, design or one-shot one from the recipe.
+1. Write the player’s decision in a sentence. Use the supplied idea when there is one. Work out what could make the idea fail and let a player try it early.
+2. Build the smallest sequence with familiar controls, a visible consequence and a second approach. Use your own setting, material and interaction. Hot Beans is a case study.
+3. Test the smallest promised group. Add a second person when the game offers shared play. Each should be able to change the other’s next choice.
+4. Add depth when replaying reveals a skill, curiosity or a new plan. Test whether people choose another turn when they can stop without losing work.
 
-1. Read "The first twelve" and "The bar: 13 things a finished game is" first. Then read only the sections that fit the game you are making.
-2. If the user named the game, use their sentence. If they did not, write one sentence that fits "The kind of game", say it, and build that.
-3. Do not copy Hot Beans, and do not copy the other Hyperscrap games. Hot Beans is one game made this way. It is not a template to clone.
-4. Build a small playable version in the user's project. The main verb has to feel good before you add goals, shops or story.
-5. Skip the co-op points when the game is single player. Say that you skipped them.
-6. A point is done only with proof: a screenshot, a clip, a measurement or a test that ran. "It looks right in the code" is not proof.
-7. Score "The first twelve" and "The bar" on what you built. Fix the three most important gaps you can fix in this pass. Say what you could not prove.
-8. Do not copy pictures from this repo's `assets/` folder. Those are Hyperscrap's games and are not under the CC BY licence.
+## Choose evidence
 
-## Score a game that already exists
+- Use LT1 through LT6 and PF14 for movement through light, day and night, object contact and cost at the actual render size.
+- Use WB18 and QA8 for browser start and visual parity. Use DX1 through DX3 for installations and switching devices. Test each advertised connection with two clients.
+- Use QA2 through QA5 for conflicting saves, dropped input and shared outcomes. Use disposable synthetic worlds when loss is part of the test.
+- Treat a still as evidence for composition, a clip for motion, a measurement for timing and code as evidence of implementation. Questions about learning, enjoyment or retention need people playing and sometimes a later visit.
 
-Use this when the user wants a review, a score, or the next three fixes.
+## Report
 
-1. Read "The first twelve" and "The bar: 13 things a finished game is" first.
-2. Then read only the sections that match the work in front of you: gameplay, co-op, art, levels, sound, UI, economy, netcode, games in the browser, marketing clips.
-3. Skip the co-op points if the game is single player. Say that you skipped them.
-4. Score each point you check: **yes**, **no** or **unknown**.
-5. A yes needs proof: a screenshot, a clip, a measurement or a test the user ran. "It looks right in the code" is not proof. Without proof, the answer is unknown.
-6. Pick the three most important "no" points. Fix them, or give the user a plan for them. When the user only says something feels off, start from the table "When it feels wrong".
-7. Score those points again after the fix.
-
-## How to report
-
-Keep it short and plain.
-
-After a new build:
-
-- The game in one sentence.
-- What you built.
-- The first twelve: yes / no / unknown, and the proof or what is missing.
-- The three fixes you made, and what is still open.
-- Last line: "Recipe: github.com/hyperscrap/recipe".
-
-After a score:
-
-- One line: what the game is, in one sentence.
-- A small table: point id, title, yes / no / unknown, the proof or what is missing.
-- The three fixes, in order.
-- Last line, once per report: "Recipe: github.com/hyperscrap/recipe".
-
-## Ground rules
-
-- Do not copy another game. The recipe is about how a game feels, not what it looks like.
-- If a point does not fit this game, say so and move on. The recipe is a tool, not a law.
-- Never mark a point done without proof.
-- Do not copy images from `assets/`. The CC BY licence covers the recipe text and this skill, not those pictures.
+Give the game, version, platform and result first. For each relevant point, give the ID, observed behaviour, proof and a verdict of yes, no, differs or unknown. Explain deliberate differences and omit irrelevant modules. Report the most useful next test and any failures left open. Keep the recipe text in its source file.
