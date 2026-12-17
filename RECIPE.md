@@ -1,4 +1,4 @@
-_The recipe · version 16 Dec 2026_
+_The recipe · version 17 Dec 2026_
 
 # The Hyperscrap recipe: how we make games people buy
 
@@ -169,6 +169,29 @@ A game is done when all thirteen hold, each with proof.
 11. **Long enough.** The first playthrough takes at least two hours. Upgrades never run out early.
 12. **Solid.** 60 frames per second, no crash in 30 minutes, nothing to walk through or get stuck in.
 13. **The last test.** Would we want to play it with our friends tonight? "Sort of" means it isn't done, however many boxes are ticked.
+
+## When it feels wrong
+
+Start here when a player says something is off but not what. Find the sentence closest to what they said, read those points, and fix the first one that is a no. Then play the same moment again, off and on (Q17).
+
+| What the player says | Read these first |
+|---|---|
+| "The jump is unfair", "I fell but I pressed it" | GP8, PF13 |
+| "It feels slow", "heavy", "floaty", "it slides" | PF13, WB1, WB2, PF1 |
+| "Hits feel weak", "nothing happens when I hit it" | FX1, L4, SN1, SN3, C2 |
+| "I don't know what to do" | GP30, G4, U24, K17, GP18, U27 |
+| "What does this button do?", "which key?" | GP7, G4, K3 |
+| "I didn't see that coming", "that was cheap" | W7, FX2 |
+| "How much is left?" | GP1, W5 |
+| "Buying it did nothing" | U16, F3, EC4, GP6 |
+| "Getting paid is boring" | EC2, U22, U29 |
+| "Boring after ten minutes" | GP16, F2, EC3, GP17 |
+| "My friend just stood there" | CO14, D4, CO2, CO10 |
+| "Took ages to get into a game together" | CO16, MP5, MP13 |
+| "It looks cheap", "it looks unfinished" | AS13, AR23, TX11, AR5, U46 |
+| "The character looks dead" | CH12, CH4 |
+| "It took forever to start" | U23, SY14, K19 |
+| "Short", "nothing left to do" | EC16, GP6, PL1 |
 
 ## The points
 _Part 4_
@@ -1667,6 +1690,8 @@ _Part 24_
 - **Q15 · A strong reviewer before release, a builder for the fixes.** Before a game ships, the strongest model you have plays and scores it against the whole recipe, with proof for each point (we use Fable for the review). It writes the gaps worst first into the game's audit file. The fixes are then built by a model that is good at building (we use Opus), and the reviewer looks again once they land. The one who built a thing is never the only one who judges it.<br>*Test: the game has an audit file from a strong reviewer dated after the last big change, and every P0 in it is fixed with proof.*
 
 - **Q16 · Three computers, three browsers.** Before release the web build is played on a weak school laptop, an ordinary laptop with built-in graphics and a gaming computer, in Chrome, Safari and Firefox. Each gets ten minutes of play and a screenshot. A grey square over the picture, a missing shadow or a key the browser steals on any of them is a P0.<br>*Test: one screenshot per computer and browser, with the frame rate and the graphics tier written on each (PF14); none shows a broken picture.*
+
+- **Q17 · Off and on, side by side.** Every point about feel (movement, impact, warnings, motion in menus, pay) is shown as one short clip of the same moment twice: once without the point, once with it, next to each other. If nobody who watches can tell which one is on, the point is not done, or it is not needed. Keep the values that won in the clip, in seconds or frames.<br>*Test: one clip per feel point, off left and on right, with the values written under it; a person who did not build it picks the on side.*
 
 ### Ready to sell
 
