@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "game-recipe",
-      "description": "The Game Recipe by Hyperscrap: an open game design system for your agent. Build a new game from it, or score the one you have and fix the three biggest gaps.",
+      "description": "The Game Recipe by Hyperscrap. Playtest an existing game, improve one important decision or build a first playable idea with evidence.",
       "source": "./",
       "category": "development",
       "homepage": "https://github.com/hyperscrap/recipe"
