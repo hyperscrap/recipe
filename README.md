@@ -2,7 +2,9 @@
   <a href="https://hyperscrap.com/"><img src="assets/hero.jpg" alt="Hyperscrap key art: Hot Beans, Tivolit, Do Not Feed the Meteorite, Mild Panic, Multi-Planetary and Wreck the House" width="100%"></a>
 </p>
 
-<h1 align="center">The Hyperscrap Recipe</h1>
+<h1 align="center">The Game Recipe</h1>
+
+<p align="center"><i>for your agent · by Hyperscrap</i></p>
 
 <p align="center">
   <b>An open-source game design system for making games that are actually fun.</b><br>
@@ -33,7 +35,7 @@ Nothing to install. Works in Claude, ChatGPT, Cursor, Gemini, Codex, or any AI c
 ### The one-liner
 
 ```text
-Use the Hyperscrap recipe and help me make my game: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
+Use the Game Recipe and help me make my game: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
 ```
 
 Want more control? Use one of these two.
@@ -41,7 +43,7 @@ Want more control? Use one of these two.
 ### 1) Build a new game from scratch
 
 ```text
-Build a new game from the Hyperscrap Recipe: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
+Build a new game from the Game Recipe: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
 
 Read "The first twelve" and "The bar" before you write code. Write the game in one sentence, then build a playable first version in this folder. Do not copy Hot Beans or any existing game. Skip the co-op points only if I asked for single player. Show proof before you call a point done: a screenshot, a clip or a measurement.
 ```
@@ -53,7 +55,7 @@ Put your own one-sentence idea on the first line if you already have one.
 Paste this inside the game's project:
 
 ```text
-Use the Hyperscrap Recipe to score my game: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
+Use the Game Recipe to score my game: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
 Mark each point yes, no or unknown, and only say yes with proof. Then fix the three most important gaps.
 ```
 
@@ -62,7 +64,7 @@ Mark each point yes, no or unknown, and only say yes with proof. Then fix the th
 Made a browser game and want it on [hyperscrap.com](https://hyperscrap.com/)? Paste this inside the game's project first:
 
 ```text
-Prepare my game for Hyperscrap, using the Hyperscrap Recipe: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
+Prepare my game for Hyperscrap, using the Game Recipe: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
 
 Read "Games in the browser" (WB1 to WB17). Make the game a web build that runs from its own folder with relative paths and no server of its own. Connect it to the Hyperscrap portal with the SDK described at https://hyperscrap.com/docs: report loading, await Hyperscrap.ready() and use the name and room it gives you, save and load through Hyperscrap.save and Hyperscrap.load, register the room with Hyperscrap.room and open Hyperscrap.party() for "Play with a friend" (Hyperscrap.invite() outside the portal), save on "saveNow" and pause on "pause", and call Hyperscrap.quit() when the player leaves. Keep it working on its own when there is no portal. Then check WB1 to WB17 and show proof for each: raw mouse, input lag, fullscreen with Esc, invite link, save on another computer.
 ```
@@ -221,17 +223,17 @@ None of these games is on sale yet. Some you can play as free playtests in the b
 
 Add this badge to your README. It links back here, so other developers can find the recipe too.
 
-[![Made with the Hyperscrap Recipe](https://img.shields.io/badge/made%20with-the%20Hyperscrap%20Recipe-ff6a00)](https://github.com/hyperscrap/recipe)
+[![Made with the Game Recipe](https://img.shields.io/badge/made%20with-the%20Game%20Recipe-ff6a00)](https://github.com/hyperscrap/recipe)
 
 ```markdown
-[![Made with the Hyperscrap Recipe](https://img.shields.io/badge/made%20with-the%20Hyperscrap%20Recipe-ff6a00)](https://github.com/hyperscrap/recipe)
+[![Made with the Game Recipe](https://img.shields.io/badge/made%20with-the%20Game%20Recipe-ff6a00)](https://github.com/hyperscrap/recipe)
 ```
 
 Then tell us on [X](https://x.com/hyperscrap). We would love to play it.
 
 ## FAQ
 
-**What is the Hyperscrap Recipe?**
+**What is the Game Recipe?**
 An open-source game design system from Hyperscrap, a small co-op game studio in Malmö, Sweden. Paste it into an AI coding agent and build a new game from it, or score a game you already have. Every point has a test you can prove with a screenshot, a clip or a measurement.
 
 **How do I build a new game with it?**
@@ -253,7 +255,7 @@ Paste the [prepare prompt](#3-prepare-a-game-for-hyperscrap) into your game's pr
 Yes. The points are about what the player sees and feels, not about the engine.
 
 **Is it free for commercial games?**
-Yes. It is CC BY 4.0. Credit it as "The Hyperscrap Recipe (github.com/hyperscrap/recipe)".
+Yes. It is CC BY 4.0. Credit it as "The Game Recipe by Hyperscrap (github.com/hyperscrap/recipe)".
 
 **What games are made with it?**
 Six co-op games in development: Spearfishing Simulator, Hot Beans, Do Not Feed the Meteorite, Tivolit, Multi-Planetary and Mild Panic. Three more are on the way: Wreck the House, Find the Ring and Snaplings. See [what we have built with it](#what-we-have-built-with-it). Made one yourself? [Tell us](#made-a-game-with-it).
@@ -264,7 +266,7 @@ Found a point that is wrong, or one we missed? Open an issue or a pull request. 
 
 ## Licence
 
-The recipe is free to use under [CC BY 4.0](LICENSE). Copy it, change it, use it in your own games, even commercial ones. Just say it is from the Hyperscrap Recipe, with a link back here.
+The recipe is free to use under [CC BY 4.0](LICENSE). Copy it, change it, use it in your own games, even commercial ones. Just say it is from the Game Recipe, with a link back here.
 
 The licence covers the recipe text and the skill. The game pictures in `assets/` show Hyperscrap's own games and are not under CC BY: please don't reuse them.
 

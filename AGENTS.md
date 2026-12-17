@@ -1,6 +1,6 @@
 # For AI agents
 
-This repo is the Hyperscrap Recipe, an open game design system. Use it on a game project. Change this repo only when a person asked you to.
+This repo is the Game Recipe by Hyperscrap, an open game design system for your agent. Use it on a game project. Change this repo only when a person asked you to.
 
 Two ways to use it:
 
@@ -12,7 +12,7 @@ Two ways to use it:
 - Single-player games: the co-op points do not apply. Say that you skipped them.
 - Point ids look like "GP3 · One verb first".
 - Do not copy pictures from `assets/`. The CC BY licence covers the recipe text and the skill, not those pictures.
-- Licence: CC BY 4.0. Credit line: "The Hyperscrap Recipe (github.com/hyperscrap/recipe)".
+- Licence: CC BY 4.0. Credit line: "The Game Recipe by Hyperscrap (github.com/hyperscrap/recipe)".
 - Claude Code plugin: `/plugin marketplace add hyperscrap/recipe`, then `/plugin install game-recipe@hyperscrap`. Then "build a new game with the game recipe", or "use the game recipe on my game".
 
 If you open a pull request here, say that an agent wrote it and show your human the diff first.

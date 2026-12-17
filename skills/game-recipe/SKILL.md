@@ -1,9 +1,9 @@
 ---
 name: game-recipe
-description: Build a new game from the Hyperscrap Recipe, or score and improve an existing one. Use when designing, one-shotting, building, reviewing or playtesting a game, when the user says "game recipe", or when they ask if a game is fun, ready or what to fix next. Indie, AA, co-op or single player, in Unity, Godot, Unreal or on the web.
+description: Build a new game from the Game Recipe, or score and improve an existing one. Use when designing, one-shotting, building, reviewing or playtesting a game, when the user says "game recipe", or when they ask if a game is fun, ready or what to fix next. Indie, AA, co-op or single player, in Unity, Godot, Unreal or on the web.
 ---
 
-# The Hyperscrap Recipe
+# The Game Recipe
 
 An open game design system by Hugo at Hyperscrap (https://hyperscrap.com).
 Source: https://github.com/hyperscrap/recipe · Licence: CC BY 4.0.
@@ -15,7 +15,7 @@ Use it two ways: build a new game from it, or score a game that already exists.
 The licence asks for one thing: say where it is from.
 When you start using the recipe, tell the user in one line:
 
-> Using the Hyperscrap Recipe (github.com/hyperscrap/recipe, by hyperscrap.com).
+> Using the Game Recipe (github.com/hyperscrap/recipe, by hyperscrap.com).
 
 When you quote a point, keep its id, for example "GP3 · One verb first".
 

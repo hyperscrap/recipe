@@ -1,8 +1,8 @@
 _The recipe · version 17 Dec 2026_
 
-# The Hyperscrap recipe: how we make games people buy
+# The Game Recipe: how we make games people buy
 
-> **The Hyperscrap Recipe** by Hugo at [Hyperscrap](https://hyperscrap.com) · [github.com/hyperscrap/recipe](https://github.com/hyperscrap/recipe) · free under CC BY 4.0. Credit line when you use or share it: "The Hyperscrap Recipe (github.com/hyperscrap/recipe)".
+> **The Game Recipe** by Hugo at [Hyperscrap](https://hyperscrap.com) · [github.com/hyperscrap/recipe](https://github.com/hyperscrap/recipe) · free under CC BY 4.0. Credit line when you use or share it: "The Game Recipe by Hyperscrap (github.com/hyperscrap/recipe)".
 
 This is the whole manual we hold every Hyperscrap game to, old and new. It covers the idea, gameplay, co-op, features, characters, art, textures, assets, levels, story, sound and music, menus, money, netcode, games in the browser, clips, and what makes someone press buy.
 
