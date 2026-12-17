@@ -77,7 +77,7 @@ If it helps you, a ⭐ helps us. It is how other developers find it.
 
 ## What it is
 
-Version 1.10.0 includes 626 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
+Version 1.10.1 includes 626 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
 
 > **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.
 >
@@ -87,7 +87,7 @@ A screenshot shows layout. A recording shows movement. A measurement shows timin
 
 ## Games in the browser
 
-Check the first visible input, keyboard and pointer focus, Esc, controller support and recovery from interrupted loading. Compare the same route in a busy scene across the hardware the game supports. Lighting tests LT1–LT6 cover object contact, readable materials and movement between bright and dark places.
+For a browser port, start with WB18. Play the same action in the original and the browser. Check the first visible input, keyboard and pointer focus, Esc, controller support and recovery from interrupted loading. Compare the same route in a busy scene across the hardware the game supports. Lighting tests LT1–LT6 cover object contact, readable materials and movement between bright and dark places.
 
 For games that also offer downloads, use DX1–DX3. A link should open a compatible version or explain the installation. A game might support the web directly, recommend an install for better graphics or need a download. Account support and shared rooms need a round trip on the promised devices.
 
