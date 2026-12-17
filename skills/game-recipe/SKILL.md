@@ -50,7 +50,7 @@ Use this when the user wants a review, a score, or the next three fixes.
 3. Skip the co-op points if the game is single player. Say that you skipped them.
 4. Score each point you check: **yes**, **no** or **unknown**.
 5. A yes needs proof: a screenshot, a clip, a measurement or a test the user ran. "It looks right in the code" is not proof. Without proof, the answer is unknown.
-6. Pick the three most important "no" points. Fix them, or give the user a plan for them.
+6. Pick the three most important "no" points. Fix them, or give the user a plan for them. When the user only says something feels off, start from the table "When it feels wrong".
 7. Score those points again after the fix.
 
 ## How to report
