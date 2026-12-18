@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Recipe"
+  short_description: "Playtest a game and fix one playable moment"
+  default_prompt: "Use $game-recipe to find the first point where someone loses control in my game and test one change."

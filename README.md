@@ -14,7 +14,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f" alt="Licence CC BY 4.0"></a>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/works%20with-Claude%20Code-d97757" alt="Works with Claude Code"></a>
+  <a href="#install-the-skill"><img src="https://img.shields.io/badge/works%20with-Codex-17644c" alt="Works with Codex"></a>
+  <a href="#install-the-skill"><img src="https://img.shields.io/badge/works%20with-Claude%20Code-d97757" alt="Works with Claude Code"></a>
   <a href="https://hyperscrap.com/"><img src="https://img.shields.io/badge/made%20by-hyperscrap.com-ff6a00" alt="Made by hyperscrap.com"></a>
 </p>
 
@@ -31,6 +32,23 @@
 ## Quick start
 
 Open [the interactive guide](https://hyperscrap.com/recipe) or read [RECIPE.md](RECIPE.md). Choose the game, the platform and the shortest stretch that would tell you something useful. Work on one game at a time.
+
+### Try one test
+
+In Hot Beans, the player was already holding a coffee sack. An outside camera showed a gap between both gloves and the bag. We attached the bag to the hands. Then a friend picked up the player, the arms flew apart and the bag went through the player’s face. Try **AS13** on your game.
+
+```text
+Pick up one object, turn and drop it. Repeat while another action interrupts the carry. Compare the last held frame with the first free frame from the side. Show where the hands touch. If the view is wrong, keep the original aim and landing spot. Tell me which parts you could actually run.
+```
+
+| What you saw | Try this first |
+| --- | --- |
+| My friend joined and stood still | [Time the first useful choice](skills/game-recipe/references/field-tests.md#a-friend-joined-and-stood-still) |
+| The jump feels late | [Replay the same presses at two rates](skills/game-recipe/references/field-tests.md#the-jump-feels-late) |
+| One click buys twice | [Hold confirm as the menu closes](skills/game-recipe/references/field-tests.md#one-click-buys-twice) |
+| We have an idea and no game yet | [Give one choice two outcomes](skills/game-recipe/references/field-tests.md#i-have-an-idea-but-no-game-yet) |
+
+[All eight short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
 
 ### The one-liner
 
@@ -56,7 +74,21 @@ Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/
 Read “Games in the browser” in https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md and the current SDK contract at https://hyperscrap.com/docs. Check cold start, input, pause and resume, local saves, recovery and the exact modes advertised. Try a real invitation with two clients if co-op is offered. Verify account transfer on a second device before promising it. Prepare the game locally and report what is still unverified.
 ```
 
-**Want it always on in Claude Code?** Install it as a plugin:
+### Install the skill
+
+**Codex** · In Codex, ask the skill installer to install the folder.
+
+```text
+$skill-installer install https://github.com/hyperscrap/recipe/tree/main/skills/game-recipe
+```
+
+Restart Codex and open your game project. For a project-local install, copy [the whole game-recipe folder](skills/game-recipe) into `.agents/skills/` in the game project. Keep the `references` folder with it. The eight short tests work offline.
+
+```text
+$game-recipe My friend joins halfway through and just stands there. Check the first useful choice. Separate what two clients show from what needs a new player.
+```
+
+**Claude Code** · Install the plugin and open your game project.
 
 ```text
 /plugin marketplace add hyperscrap/recipe
@@ -77,7 +109,7 @@ If it helps you, a ⭐ helps us. It is how other developers find it.
 
 ## What it is
 
-Version 1.11.0 includes 649 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
+Version 1.12.0 includes 649 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
 
 > **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.
 >

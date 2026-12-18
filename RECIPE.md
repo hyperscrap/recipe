@@ -1,4 +1,4 @@
-_The recipe · version 1.11.0 · 18 Dec 2026_
+_The recipe · version 1.12.0 · 18 Dec 2026_
 
 # The Game Recipe
 
@@ -46,6 +46,8 @@ These are design options for this farm. Record what people actually did before c
 - **Which errand can go?**<br>Try a short chute between two machines. Count decisions and unnecessary trips per delivery before and after.
 
 - **What can the crew read from here?**<br>From one point in the yard, see the ripe fruit, the hatch and the route between them. Keep distant prices out of that sightline.
+
+- **Who has the sack?**<br>We paused a Hot Beans development build with the sack already held. The outside camera showed daylight between the gloves and the sack. We moved the visible bag between the palms. Walking looked right. Then another player lifted the carrier. Both arms flew apart and the bag went through the face. Repeat a pickup with an interruption while the object is still held (AS13).
 
 ### The loop
 
@@ -218,6 +220,9 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "Took ages to get into a game together" | CO16, MP5, MP13 |
 | "It looks cheap", "it looks unfinished" | AS13, AR23, TX11, AR5, U46 |
 | "The character looks dead" | CH12, CH4 |
+| "I can’t tell how they feel" | CH6, CH9 |
+| "It looks like they’re holding thin air" | AS13, KIT3 |
+| "I joined halfway and had no idea what to do" | CO17, MP5, CO3 |
 | "It took forever to start" | U23, SY14, K19 |
 | "It feels like chores" | HB2, GP3, GP12, EC8 |
 | "I lost my progress" | K20, QA2, QA3, DX3 |
@@ -487,7 +492,7 @@ A co-op moment works when one person changes what another person decides to do. 
 
 - **CO16 · Join in one step.** An invite, or a short code you can read out loud. Friends only by default.<br>*Test: time from launch to both players in the same level, under a minute.*
 
-- **CO17 · Drop in during a job.** A friend can arrive in the middle and leave in the middle. The job goes on.<br>*Test: join at 50 % of a job.*
+- **CO17 · Drop in during a job.** A late arrival can see what the group has done, make a useful choice and leave without stopping everyone else.<br>*Test: Invite a newcomer halfway through a task. Let the host keep going without coaching. Time the wait for control and the guest's first choice that changes the host's next move separately. Ask what was already done. Record any help or a job finished without the guest. After they leave, the host can continue. With bots alone, understanding stays unknown.*
 
 - **CO18 · It scales with the crew.** The quota, the load or the place grows with two, three and four players, so four is not four times easier.<br>*Test: job time for one, two and four players stays inside the 5 to 15 minute window.*
 
@@ -635,7 +640,7 @@ Tivolit and the meteorite game hold our best characters so far.
 
 - **CH5 · At least four faces.** The face changes on a hit, a fall, a job done and while waiting.<br>Tivolit has six: tired, glad, shocked, grumpy, dizzy, asleep.<br>*Test: one picture per face.*
 
-- **CH6 · Faces read in a thumbnail.** What makes a face read: mouth 11.5 cm wide, mouth opening up to 16 cm, brows tilted up to 28° and lifted up to 5.5 cm.<br>Lids alone do not read.<br>*Test: shrink the still to 320 px wide; every face still reads.*
+- **CH6 · Faces read in a thumbnail.** Start with the size of the face in the actual shot. A raised brim can reveal the eyebrows. At a distance the whole pose may need to carry the reaction.<br>*Test: Show two expressions from the same camera at the smallest intended display size. Try a 320 px wide frame for a mobile preview. Hide captions and sound. Ask fresh viewers what happened in each and record any mix-ups. Repeat from behind if that is the usual view. A close-up alone leaves this open.*
 
 ### Colour, hat and silhouette
 
@@ -851,7 +856,7 @@ For the Hyperscrap look, start with a few chunky shapes. Choose other proportion
 
 - **AS12 · Nothing looks unfinished.** No grey boxes. No placeholder look. Nothing that pops in as you move.<br>*Test: every still: does anything look unfinished? Fix the worst first.*
 
-- **AS13 · Nothing hangs in the air.** No floating parts. No tool or hand left in an outside camera shot.<br>*Test: Switch to an outside view while dropping a tool. It comes to rest on the floor and the player walks away with both hands attached.*
+- **AS13 · Nothing hangs in the air.** Watch the grip from the side. A close camera can hide a gap that a teammate sees with every step.<br>*Test: Carry one object through a turn and put it down. Repeat with an interruption such as a jump or another player lifting the carrier. Compare the last held frame with the first free frame from the normal camera and an outside view. The object touches the intended grip until release, leaves once and settles on the ground. Walk away with both hands attached. No duplicate hands or tools stay behind. If you change the pose, recheck the same throw and landing spot.*
 
 - **AS14 · The tool in your hand is the best-made thing in the game.** It is on screen all the time, so it gets the most parts: vents, a rubber grip, screws, paint worn at the edges.<br>*Test: a still of only the tool holds up at full size.*
 
