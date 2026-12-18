@@ -77,7 +77,7 @@ If it helps you, a ⭐ helps us. It is how other developers find it.
 
 ## What it is
 
-Version 1.10.0 includes 626 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
+Version 1.11.0 includes 649 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
 
 > **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.
 >
@@ -234,6 +234,10 @@ Yes. It is CC BY 4.0. Credit it as "The Game Recipe by Hyperscrap (github.com/hy
 
 **What games are made with it?**
 See [the studio’s games](https://hyperscrap.com/#games) for the current line-up and playtest status. Made one yourself? [Tell us](#made-a-game-with-it).
+
+## Thanks
+
+Some checks in 1.11.0 (GP31, GP32, W27, W28, ST21, CH20, FX13 to FX15, PF15 to PF18, SN12, SN13, MU15, U47, U48, EC25, PL12, Q18, QA11, QA12) were prompted by [GameDev Craft](https://github.com/ndragun92/gamedev-craft) by Nemanja Dragun (MIT), a set of lessons from making two games. We rewrote them in our own words and tests.
 
 ## Help make it better
 

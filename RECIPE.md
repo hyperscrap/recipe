@@ -1,4 +1,4 @@
-_The recipe · version 1.10.0 · 17 Dec 2026_
+_The recipe · version 1.11.0 · 18 Dec 2026_
 
 # The Game Recipe
 
@@ -226,6 +226,11 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "I lost the cursor in Settings" | U32, WB15, QA7 |
 | "It looks good until I move" | LT2, LT5, PF14, WB18 |
 | "The update failed" | DX2, QA2 |
+| "The alarm keeps going off" | FX13, FX15, SN12 |
+| "I had no time to hit back" | GP32, W27, FX2 |
+| "I pressed once and it did two things", "it ignored my jump" | U47, GP31 |
+| "It stutters" though the frame rate looks fine | PF17, PF18, PF1 |
+| "I fell through", "I slid off the raft" | PF16, PF15, CH20 |
 
 ## The points
 _Part 4_
@@ -395,6 +400,8 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP27 · The shop follows you forward.** After each big checkpoint the place to upgrade moves up to it, or a new one opens there: the bench is carried along, the trader's cart drives up, a new stall unfolds. The move is a small moment you see. Nobody has to walk back across the map to spend.<br>*Test: at every big checkpoint, a place to upgrade is within 30 seconds of walking; in a one-hour run, no trip to spend money takes longer than that.*
 
+- **GP31 · A stray direction never cancels a move.** Compare what the player meant with what the game threw away. A stick held slightly up while jumping, or a key still down from running, must not turn a valid jump, throw or dodge into a different action or nothing.<br>*Test: Repeat each main action ten times while also holding the nearest unrelated direction. Log every press the game ignored or changed, then fix the rule that dropped it.*
+
 ### Choices and risk
 
 - **GP9 · Fast is risky.** The quick way can break something: carry more and you are slower and wider, throw it and it may smash. The safe way always works but takes time.<br>*Test: two ways through the same task, one fast and risky, one slow and safe.*
@@ -420,6 +427,8 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 - **GP16 · New uses for old skills.** Vary an obstacle, timing or partner so that a move the player already knows solves a different problem.<br>*Test: Let a returning player tackle two jobs with the same kit. Record the new decision they make on the second.*
 
 - **GP17 · Waiting has a purpose.** Let quiet moments carry anticipation, conversation or a useful choice. Cut a walk that only delivers the next instruction.<br>*Test: Mark each wait on a full route. Shorten one uneventful stretch and compare what people notice, discuss or miss.*
+
+- **GP32 · The opening after a dodge can be used.** Time the gap a danger leaves: when it can first be reached after the required dodge, and when it closes. Count travel, wind-up and the slowest approach you mean to allow. An opening that ends before the first hit can land is no opening.<br>*Test: Play the slowest intended way through the danger five times. Write down the time ready to act and the time the opening closes. The player can act inside it at least four times out of five.*
 
 - **GP18 · You can never get stuck.** Every vehicle can be left. Every stuck thing can be pushed or dragged by hand. Running out of something has a slow way out. If all else fails, holding one key for three seconds puts the player back on the last safe ground, with everything they carry.<br>*Test: a bot tries every trapped state it can find and always gets out. The hold key works from inside every hole and gap we can find.*
 
@@ -659,6 +668,8 @@ Tivolit and the meteorite game hold our best characters so far.
 - **CH18 · Short barks, with subtitles.** Characters speak in one to four words at the moment something happens: a warning, a cheer, a complaint. Never a speech. Each bark has a subtitle that can be turned off, and the same line never plays twice in a row.<br>*Test: ten minutes of play; list every bark heard, with its subtitle on screen.*
 
 - **CH19 · A family resemblance.** For a series, try a shared face or movement with a silhouette specific to the job (CH7). Carry it from the cover into play.<br>*Test: Mix three covers, hide their titles and ask which belong together. The viewer can still tell the characters and their jobs apart.*
+
+- **CH20 · Feet stay on what carries them.** On a raft, a deck or a moving floor, the feet stay planted and footsteps play only when the character really steps. The floor's motion is not a step.<br>*Test: Stand still on a moving platform for ten seconds, then walk across it. Count the footstep sounds and watch the feet: no slide and no steps while standing.*
 
 ### How a character is judged
 
@@ -921,6 +932,10 @@ _Part 15_
 
 - **W26 · Wide enough for two.** Every door, stair, ramp, jetty and walkway fits two players side by side with room to spare. Steps are even, and there is nothing on the edges to snag on. In co-op a narrow path is a queue, and a queue is not fun.<br>*Test: a walk bench sends two players through every door and up every stair side by side; nobody stops or gets stuck. A still of each stair shows even steps.*
 
+- **W27 · A hidden danger keeps pointing at itself.** When the source of danger goes behind a wall, under the ground or off screen, keep a sound and a mark that say where it is until it has passed. Remove the mark when the danger is cancelled.<br>*Test: Trigger the danger with its source out of sight. A player can point to where it comes from before it lands and sees the mark disappear once it is gone.*
+
+- **W28 · The way on stands apart from a side path.** Make the exit you must take look different from an optional branch. Put a landmark where it can be seen from more than one side, so a player coming back from a detour knows where they are.<br>*Test: Send a newcomer down a side path, then ask them to return to the main route without help. Repeat from the opposite direction. Note where they hesitate.*
+
 ## Story, humour and tone
 _Part 16_
 
@@ -1005,6 +1020,8 @@ _Part 16_
 - **ST19 · Expecting beats getting.** Surprise rewards on top of progress you can see.<br>*Test: Pause one step before a visible reward and ask what comes next. The player predicts the prize and gets a surprise alongside it.*
 
 - **ST20 · A threat shows itself in three steps.** Glimpses, then a shape, then a whole face.<br>*Test: Freeze the first three sightings in order. The first shows a passing detail, the second gives away the outline and only the last reveals the face.*
+
+- **ST21 · A scripted wait has a way out.** A scene that waits for a signal, a door or a late friend needs a plan for when the signal never comes, the player skips or someone arrives late. Nobody waits forever.<br>*Test: Skip the scene, block its signal and join late in co-op. Each time the game continues within a few seconds or offers a clear way on.*
 
 ## Systems depth
 _Part 17_
@@ -1134,6 +1151,12 @@ New findings are written in with their source. A number without a source is mark
 
 - **FX12 · Hits burst in the material.** Every hit throws chunks, dust or sparks made of what was hit, ice as ice and wood as wood, sized by the force, with a sound to match.<br>*Test: hit five materials; a still of each hit tells what was hit without the object in view.*
 
+- **FX13 · An alarm that does not chatter.** A warning for low health, fuel or air turns on at one level and turns off only at a higher one. Between the two it keeps its state. It sounds once when it starts. Small heals never restart it.<br>*Test: Drop below the warning level, heal a little, take a small hit and heal again. The alarm sounds once and switches off only after a real recovery.*
+
+- **FX14 · Many hits at once show one total.** When several hits land together, the player sees and hears the whole cost, not just the last hit. Each hit is shown once, even after a resync.<br>*Test: Take three hits in the same moment. The player can say how much was lost in total, and no hit plays twice after a reconnect.*
+
+- **FX15 · When marks pile up, one leads.** A warning, a reward and a friend's call can all appear at once. Decide which one matters most, keep the rest smaller and calmer, and limit how much of the screen they cover together. With reduced motion, each mark still has a steady version that says the same thing.<br>*Test: Trigger three marks together, then repeat with reduced motion on. A player names the most urgent one first in both runs.*
+
 ### The kit
 
 - **KIT1 · Hands.** The right glove sits low on the right: 10 % of the width when empty, 15 to 25 % with a tool, cut off by the picture's edge.<br>A colour nothing else has: yellow-orange or bright blue. Only a glove, no arm, when the scene is dark.<br>Five states: empty, holding, carrying, using, running. Every action starts with the hand moving there.<br>Long reach: the arm reaches up to 40 % of the width, to touch levers and friends.<br>The left hand may hold its own thing, like a torch, low on the left.<br>Both arms go up only for a big reward.<br>The tool head ends just right of the middle, below the horizon. A sleeve in the vest colour runs off the bottom.<br>Hands hide when riding, lying flat, or in an outside camera.<br>*Test: Film the move from empty hands to carrying, using a tool and running. The glove reaches what you use, the tool clears the aim point and the hands disappear in an outside view.*
@@ -1198,6 +1221,14 @@ New findings are written in with their source. A number without a source is mark
 
 - **PF14 · Next-gen by default on supported devices.** Start a fresh compatible device on Next-gen. Store a deliberate manual choice per device. If the measured rate stays low, offer a preview and a way back. Give an unsupported device a clear explanation and a suitable profile.<br>*Test: Compare the same busy route across levels. Log the active settings, actual pixels and frame times. Target at least 60 distinct frames per second on the minimum supported machine at its recommended level. Reopen and check the saved choice.*
 
+- **PF15 · Ride what moves.** A body on a raft, a lift or a swinging deck is drawn from the same moment as the thing it stands on. A different display rate or physics step must not open a gap between them.<br>*Test: Stand on a moving platform at 60 and 144 Hz. Step through the frames. The feet stay in the same place on the deck and nothing shakes.*
+
+- **PF16 · Solid where it looks solid.** Collision follows the art. An edge holds where the drawing ends. A slope you should slide down cannot be climbed by stepping up it.<br>*Test: Walk into a visible edge from both sides and note where support ends. Run up the steepest slope that should slide. The player slides.*
+
+- **PF17 · Count stalls in a row, not the average.** A fine average can hide a stop. Record the longest run of missed frames and how often it happens, on the display the player uses, while the camera moves normally.<br>*Test: Turn the camera through the busiest route twice. Report the average, the slowest frame and the longest run of missed frames. The second turn shows no stall that the first did not.*
+
+- **PF18 · Automatic quality settles.** If the game lowers quality under load, it raises it again after the hard spot and does not flip back and forth.<br>*Test: Walk into the heaviest area and back out. Log every quality change. It drops once, recovers once and stays.*
+
 ## Sound and music
 _Part 19_
 
@@ -1222,6 +1253,10 @@ _Part 19_
 - **SN10 · The dark has its own sound.** A scary place gets low room tone and rare, odd sounds: a creak far off, something that breathes, a knock behind you. They rise with one danger value and never come on a timer the player can learn.<br>*Test: a clip from safe to danger; the room tone changes before anything is seen.*
 
 - **SN11 · A guide voice, used lightly.** One character talks to you in short spoken lines: a greeting, the next job, a dry joke when you fail. The voice can be made with AI from a designed voice, never a copy of a real person's (SN7). Every line is one sentence, has a subtitle, comes from something that just happened, and never more than about one every 30 seconds. A setting turns it off.<br>*Test: one hour of play; every line is subtitled, no line repeats more than twice, there is never a talking streak, and the setting silences it.*
+
+- **SN12 · Warnings you can count by ear.** Count the separate sounds a player hears, not only the events in code. One long warning and two short ones must sound different.<br>*Test: Play one long warning and two short ones with eyes closed. A listener tells them apart every time.*
+
+- **SN13 · Rewards sound like a family.** All reward sounds share a character, and a better reward is clearly bigger in the same family. A player hears both that something dropped and how good it was.<br>*Test: Play three reward sounds in random order. A listener names which is the best without looking.*
 
 ### Music
 
@@ -1252,6 +1287,8 @@ _Part 19_
 - **MU13 · The radio shows what is playing.** Whenever the radio plays, a small compact card shows the song and the artist, with the cover or the game's own picture, a thin bar for how far the song has come, and buttons for pause and next, like a music app's mini player. It slides in when a song starts, then stays small in its corner, and it never covers the middle.<br>*Test: let three songs play; each time the card names the right song, and the bar and the buttons work.*
 
 - **MU14 · Every game starts at 50 % volume.** On the first start the master volume is 50 %, music and effects are balanced under it, and the player's choice is saved from then on. Nobody gets blasted by a game they just opened.<br>*Test: clear the save and start the game; the settings show master 50 %.*
+
+- **MU15 · Music credits match what plays.** Keep one list of every track with its source, licence and credit line, ready to copy. It must match what is heard in the game and in each clip.<br>*Test: Record a clip, copy the credits and compare them track by track with what played.*
 
 ## UI, HUD and onboarding
 _Part 20_
@@ -1317,6 +1354,10 @@ When something has to be a menu, it follows this layout.
 - **U38 · Locked things are shadows with question marks.** Tools and upgrades you can't get yet show as dark silhouettes with ???, so you see that there is more and roughly what shape, but not what. Each one turns into a real picture the moment it unlocks.<br>*Test: at the start, the shop shows at least three silhouettes; players guess what they are.*
 
 - **U39 · Hints leave once you have got them.** A control hint or a tutorial line fades out within a second after you have done the thing, or after you have clearly looked at it for about two seconds. It does not come back, unless the game sees you are stuck (K17).<br>*Test: do each hinted action once; every hint is gone within a second and does not return in the next ten minutes of normal play.*
+
+- **U47 · One press does one thing.** A press that confirms a menu or ends a scene is used up. It does not also start the next scene, jump or buy something.<br>*Test: Hold confirm through every scene change and menu close. Each press causes exactly one action.*
+
+- **U48 · Help shows the key you actually use.** A hint or demonstration uses the player's current bindings and device. If the player has already solved the step when the hint becomes due, it never appears.<br>*Test: Rebind the main action, switch to a controller and play the first minute. Every prompt shows the new key. Solve a step early and check that its hint stays away.*
 
 - **U40 · Change your look, for free.** A screen to pick colours and a few looks for your character, reached from the menu and the home, free from the start. Friends see your choice.<br>*Test: change look in under 20 seconds; your friend sees the new look at once.*
 
@@ -1407,6 +1448,8 @@ _Part 21_
 
 - **EC24 · The first price is three.** The first upgrade costs about three rounds of the loop, so it is bought inside the first two minutes. The second costs about ten times that. The rate is simple enough to count in your head ("1 coin a grain"), and the shop says it.<br>*Test: a new player owns the first upgrade before two minutes and the second before ten.*
 
+- **EC25 · Value reads without colour.** Better items differ in shape, size, frame or icon as well as hue. Once a colour means something, it means the same thing everywhere.<br>*Test: View three reward tiers in greyscale. A player ranks them correctly.*
+
 ### Length
 
 - **EC14 · Respect the time the game promises.** A short game can deliver a complete journey. A long game needs meaningful changes throughout. Base its length on the content and the way people play.<br>*Test: Measure a human run from first action to a natural finish. Separate waiting, repetition and discoveries. Cut a stretch of pure delay and check that the journey still makes sense.*
@@ -1442,6 +1485,8 @@ The pull that keeps a player in the chair and brings them back tomorrow. It is b
 - **PL10 · Fair, always.** No pay to win, no loot boxes for money, no fake scarcity or countdown to buy, no punishing streaks, no messages that guilt. The game is played long because it is fun, not because it is hard to leave.<br>*Test: list every reason the game gives to play longer or come back; none costs money, and none punishes a break.*
 
 - **PL11 · A souvenir when the crew leaves.** Give each player a moment worth remembering on a short card, such as the catch they saved or a bridge they built. Show the save receipt. Distinguish a round result from leaving the session. Where the portal expects `Hyperscrap.end`, send it at the agreed boundary once.<br>*Test: Finish a round, keep exploring, then deliberately return to the library. The card names the highlight and the last save. Compare the portal events with the two decisions and check for duplicates.*
+
+- **PL12 · Simulate the unlucky player.** Run many short sessions with random rewards before release. Count how many end without anything useful. Raise the floor if that share is too high.<br>*Test: Simulate a thousand twenty-minute sessions and report how many give nothing useful. Repeat after a change to drop rates and compare.*
 
 ### A game that can grow
 
@@ -1752,6 +1797,8 @@ _Part 24_
 
 - **Q17 · Test the difference a player can feel.** Show the same moment with one change. Vary which version comes first and hide the labels. Include a playable comparison for changes to control.<br>*Test: Record preference alongside an outcome such as missed inputs, recovery time or discomfort. If the preferred clip makes play worse, revise it. Keep the values and version that were tested.*
 
+- **Q18 · Shortcuts for testers, none for players.** Let a tester jump to a hard-to-reach state and reset to defaults from a clean start. Keep every such shortcut out of the shipped build.<br>*Test: Open the shipped build and try every test key and command. None changes progress, money or unlocks.*
+
 ### Ready to sell
 
 1. The promised length and the decisions that filled it have been measured.
@@ -1785,6 +1832,10 @@ Choose the risk that could change the next decision. Name the build and what evi
 
 - **QA10 · Test the idea without its costume.** Compare the player's decision with two games in the same genre. Use independently made examples and describe the difference in actions.<br>*Test: Hide branding and rewards. A player can describe something they chose, changed or rescued here that they could not do in either reference.*
 
+- **QA11 · Tell a crash from a pause from a stop.** Among players who reached an area, separate those whose game crashed, who paused or hid the tab, and who chose to leave. Only the last tells you about the design.<br>*Test: Crash a test build on purpose, pause another and quit a third. The report puts each in the right group.*
+
+- **QA12 · A bug report the player can read first.** Report a bug shows a short preview before sending: what happened, the build, the device and the last steps. Nothing private goes with it.<br>*Test: Send a report from a run with a known fault. A developer can reproduce the fault from it alone, and the preview contains no name, email or saved chat.*
+
 ## Proof, and when a game differs
 _Part 25_
 
@@ -1793,6 +1844,8 @@ Keep one line per relevant question. Write the build, scene, person or tool, act
 A screenshot can prove where a sign is. A measured run can prove a delay. A bot can check the money. Learning, enjoyment and shared recovery need people playing the game. A claim about returning needs a later visit. If the evidence cannot answer the question, report unknown.
 
 Choose the most damaging failure first. Protect entry, control, safe recovery and progress before adding variety. Then fix the decision that costs people the most enjoyment. Choose one change and write down a result that would make you drop it.
+
+Give each change one owner and one test that says it is done. Write down why an important decision was made, and what new evidence would make you reopen it. Describe each fix by what a player can now do that failed before.
 
 Try the same situation again after the change. If a second try still fails, reconsider the underlying move or route before adding hints, money or effects. Keep the result beside the original observation.
 
