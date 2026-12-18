@@ -37,6 +37,17 @@ test('point references resolve, including the former K collisions and movement v
   assert.match(recipe, /edge \(KIT2\)/)
 })
 
+test('a port review is reachable from the guide, skill and player complaints', () => {
+  const intro = recipe.split('### Choose the relevant checks\n')[1].split('\n## ')[0]
+  for (const entry of [intro, readme, skill]) assert.match(entry, /\bWB18\b/)
+  const complaints = recipe.split('## When it feels wrong\n')[1].split('\n## ')[0]
+  const routes = complaints.split('\n').filter(row => row.startsWith('| "'))
+    .map(row => row.split('|')[2].trim().split(', '))
+  for (const group of [['WB18', 'QA1', 'Q17'], ['W4', 'Q6', 'K7'], ['AR12', 'LT3', 'LT4']]) {
+    assert.ok(routes.some(route => group.every(id => route.includes(id))), group.join(', '))
+  }
+})
+
 test('release, agent prompts and published check count agree', () => {
   const version = recipe.match(/^_The recipe · version (\d+\.\d+\.\d+) · /)?.[1]
   assert.ok(version)

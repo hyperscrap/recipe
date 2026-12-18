@@ -37,7 +37,8 @@ Choose one game, one target platform and one question. Respect the project owner
 - For a handoff, compare the last held frame and first free frame from the normal camera and the side. If the object looks wrong, check ownership and the landing spot independently of the pose.
 
 - Use LT1 through LT6 and PF14 for movement through light, day and night, object contact and cost at the actual render size.
-- Use WB18 and QA8 for browser start and visual parity. Use DX1 through DX3 for installations and switching devices. Test each advertised connection with two clients.
+- For a browser port, start with WB18. Compare both playable builds on the same route. Use W4 for movement at the edges and QA8 for the first minute.
+- Use DX1 through DX3 for installations and switching devices. Test each advertised connection with two clients.
 - Use QA2 through QA5 for conflicting saves, dropped input and shared outcomes. Use disposable synthetic worlds when loss is part of the test.
 - Treat a still as evidence for composition, a clip for motion, a measurement for timing and code as evidence of implementation. Questions about learning, enjoyment or retention need people playing and sometimes a later visit.
 

@@ -119,7 +119,7 @@ A screenshot shows layout. A recording shows movement. A measurement shows timin
 
 ## Games in the browser
 
-Check the first visible input, keyboard and pointer focus, Esc, controller support and recovery from interrupted loading. Compare the same route in a busy scene across the hardware the game supports. Lighting tests LT1–LT6 cover object contact, readable materials and movement between bright and dark places.
+For a browser port, start with WB18. Play the same action in the original and the browser. Check the first visible input, keyboard and pointer focus, Esc, controller support and recovery from interrupted loading. Compare the same route in a busy scene across the hardware the game supports. Lighting tests LT1–LT6 cover object contact, readable materials and movement between bright and dark places.
 
 For games that also offer downloads, use DX1–DX3. A link should open a compatible version or explain the installation. A game might support the web directly, recommend an install for better graphics or need a download. Account support and shared rooms need a round trip on the promised devices.
 

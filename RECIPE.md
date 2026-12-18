@@ -29,7 +29,8 @@ Write one sentence about what players will do for each other. Make the shortest 
 - **Everyone** needs a way in, control, a legible consequence and a way out. Start with GP3, GP30, U1 and QA8.
 - **For shared play**, add CO3, QA4 and QA5. Test the promised number of players and every advertised way to connect.
 - **For a persistent world**, add QA2, QA3 and QA9. For a race, name what resets and what remains on the next run.
-- **For a 3D game**, test one real camera route with LT1 to LT6 and PF14. For the browser, add WB18. For downloadable games, add DX1 to DX3.
+- **For a 3D game**, test one real camera route with W4, LT1 to LT6 and PF14.
+- **For a browser port**, start with WB18. For downloadable games, add DX1 to DX3.
 - **For a new idea**, use N1 to N13 in stages. For a familiar complaint, go to When it feels wrong.
 
 The chapters about a crew, a shop, a physical job, long progression and selling a game describe particular formats. Skip a format you do not offer. Use your own game, audience and platform to choose the test. Record why a skipped check does not apply and leave it out of any score.
@@ -227,6 +228,9 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "It feels like chores" | HB2, GP3, GP12, EC8 |
 | "I lost my progress" | K20, QA2, QA3, DX3 |
 | "We cannot play together" | CO16, WB8, QA5, DX1 |
+| "The browser version feels like a different game" | WB18, QA1, Q17 |
+| "I can see a way through but I hit an invisible wall" | W4, Q6, K7 |
+| "The ground looks flat and the water looks grey" | AR12, LT3, LT4 |
 | "The shadows hide my friend" | LT1, LT4, LT6 |
 | "I lost the cursor in Settings" | U32, WB15, QA7 |
 | "It looks good until I move" | LT2, LT5, PF14, WB18 |
@@ -718,7 +722,7 @@ Decide how this place should feel to play in. Keep its silhouettes and surfaces 
 
 - **AR11 · Light the thing you want someone to touch.** Try a warm side light and a cooler sky fill. Turn the object until its working edge, grip and contact separate. Add another light only when it solves a visible problem.<br>*Test: Move the object from sun to shade and view it at playing distance. A player can still point out the grip and tell which side is facing them.*
 
-- **AR12 · Protect detail in daylight.** Angle the sun across the playable path. A soft sky fill should keep material in the shadow and leave room for a bright highlight.<br>*Test: Follow a shallow groove in snow into shade. The last untouched strip stays visible in both halves of the shot.*
+- **AR12 · Protect detail in daylight.** Angle the sun across the route. Let skylight fill the shade and pale ground bounce warm light onto a hand or a hull.<br>*Test: Turn from a bright horizon to a shallow groove at your feet. Follow it into shade. The rim, its shadow and the grain of the untouched surface stay distinct.*
 
 - **AR13 · Let a lamp guide the night route.** Separate the light on a destination from the background. A warm lamp and a cool sky are one starting combination.<br>*Test: Turn away and back on the darkest route. A newcomer finds the correct door without mistaking a bright distant window for it.*
 
@@ -768,9 +772,9 @@ Choose a route, an object and a decision. A still can show colour. Walk through 
 
 - **LT2 · Contact through movement.** Check a wheel, foot or floating object across a slope, a corner and a change of detail level.<br>*Test: Pause on both sides of each transition. A viewer can tell when it touches, lifts or gets stuck. No sliding patch of shadow suggests a false landing.*
 
-- **LT3 · A material shows its state.** Use shape, surface and response to show a useful change such as wet to dry, empty to full or packed to loose.<br>*Test: Put two stages of one material side by side, then swap their positions. A player picks the usable one in both lights without reading a label.*
+- **LT3 · A material shows its state.** Show the change from a distance and up close. A receding wave leaves a thin sheen beside dry sand.<br>*Test: Put two states side by side in sun and shade. Swap their positions. A player picks the usable one at both distances without a label.*
 
-- **LT4 · A crossing keeps its bearings.** Follow a friend through a door, across the waterline or into night. Hold the camera exactly on the boundary.<br>*Test: Replay at 30 and 60 frames per second. No white flash, repeated fog switch or sudden roll hides the friend or exit.*
+- **LT4 · A crossing keeps its bearings.** Track a friend or an exit as you cross a doorway or waterline. Pause at the boundary and turn back. If the inverse projection expects [−1, 1], check that the engine or shader converts WebGL depth from [0, 1] exactly once.<br>*Test: Cross at 30 and 60 frames per second. No flash, fog jump or roll hides the exit. For water, verify that 10 cm reads as 10 cm in the browser and foam follows the shore as you turn.*
 
 - **LT5 · Measure one lighting change.** Freeze the route, weather and camera. Verify the selected effect actually changes in the tested build before comparing its cost.<br>*Test: Capture frame times with and without the effect. Report median, p95, p99, worst stall, real drawing size and hardware. A difference within normal run variation stays unknown.*
 
@@ -883,7 +887,7 @@ _Part 15_
 
 - **W3 · One colour per place.** Each zone has its own mood, its own ground colour and its own things.<br>*Test: Show one cropped view of the ground and nearby props from each zone. A returning player can place every picture on the map.*
 
-- **W4 · Check the edges.** Ends, back sides, the sea, the sky.<br>Where does the player walk and find nothing? What looks empty, unfinished or boring? What would a good game have here? Build the best answer.<br>*Test: Walk the boundary and look behind the largest building. At each dead end there is something to find, a view worth stopping for or a clear way onward.*
+- **W4 · Keep open routes passable.** Let players leave the path and round the end of a pier. Match collision to visible barriers. Give a dead end a discovery, a view or a way home.<br>*Test: Record a trip along each boundary and behind the largest landmark. Cross open gates both ways, slowly and at speed. An invisible wall or a shortcut through a solid barrier fails the trip.*
 
 ### Readable goals
 
@@ -1584,7 +1588,7 @@ These observations came from playing Hot Beans. Check whether your game has the 
 
 - **K6 · Text over heads is small.** Names and labels in the world shrink with distance and are never bigger than the numbers on the screen.<br>*Test: a still at 2 m and at 30 m; the text reads but does not take over.*
 
-- **K7 · Past the edge, something scary happens.** No silent teleport back. Something in the world grabs the player and drags them back.<br>*Test: walk out four ways; every time you see and hear what fetches you.*
+- **K7 · Let the world bring you back.** Let players see and hear what brings them back to safety. A rising wave can warn a swimmer and carry them ashore.<br>*Test: Turn back once, then ignore the warning on the next trip. After the rescue, move immediately and check that any loss matches the warning.*
 
 - **K8 · No odd lonely things.** A loose wall, a crate in the middle of nowhere or half a building looks like a bug. Everything belongs to something.<br>*Test: walk round the whole place; nothing looks like a bug.*
 
@@ -1634,7 +1638,9 @@ Use N1 to N13 as questions. Test the promise on paper, test the action in a play
 ## Games in the browser
 _Part 22e_
 
-Open the link a friend would receive. Record the browser, game version, drawing size, graphics level and what happens before the first input works. For a game with multiple editions, compare the same playable route on each.
+Open the link a friend would receive. Record the browser, game version, drawing size, graphics level and what happens before the first input works. For a port, keep both builds playable side by side with separate test saves. If either build cannot run, mark the comparison unknown.
+
+Isolate desktop services such as store sign-in and native file access. If a dependency blocks the core action, name it and mark the port blocked. Get explicit agreement before substituting a smaller game. Use DX1 to explain which edition people can play.
 
 ### Input that feels right
 
@@ -1678,7 +1684,7 @@ Open the link a friend would receive. Record the browser, game version, drawing 
 
 - **WB17 · Errors and bugs reach the studio.** The game sends its own errors (uncaught errors, failed loads, a crash in the network code) through the portal script, with the game, its version, the browser and the last few lines of its log. A "Report a bug" button in the pause menu and in the portal sends a short note from the player with the same details and, where it fits, a still. Both land in the studio's own inbox, sorted by game and version, never only in the player's console.<br>*Test: throw an error on purpose and send one report from the pause menu; both show up in the studio's inbox within a minute, with the game, version and log.*
 
-- **WB18 · Keep the same playable scene on web.** Compare the browser with a known good view on the same route. A lighter profile can simplify distant materials and shadows. Preserve the goal, contacts, obstacles, other players and every useful clue.<br>*Test: Capture a browser pass in motion with the active tier and drawing size visible in the record. Compare at the same camera position with desktop if available. Both players choose the same safe path.*
+- **WB18 · Port the original action.** Preserve the camera, controls, aim, reach and result on contact. Simplify distant detail first. Keep the goal, clues, obstacles and other players readable.<br>*Test: Identify both builds (QA1). Match the camera position, then record a miss, recovery and reward on the same route in each. Replay with normal controls and compare progress after reloading. Replacing a first-person dig with a map click fails even when the reward matches.*
 
 - **WB19 · A pad touched while loading still works.** In the browser a gamepad is often seen only through the `gamepadconnected` event (Unity WebGL works this way). A pad pressed while the game loads fires that event before the game listens, and the pad stays dead for the whole session. Fix it in the page template: once the game is ready, send `gamepadconnected` again for every pad in `navigator.getGamepads()`. Sending it twice does no harm.<br>*Test: in a browser with a simulated standard gamepad, press a button during loading; after loading the pad moves the player. Do the same with the pad plugged in before the page opens, and after loading.*
 
