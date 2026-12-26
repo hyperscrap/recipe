@@ -1,4 +1,4 @@
-_The recipe · version 1.12.1 · 26 Dec 2026_
+_The recipe · version 1.12.2 · 26 Dec 2026_
 
 # The Game Recipe
 
@@ -1295,7 +1295,7 @@ _Part 19_
 
 - **MU12 · Players may bring their own.** If the radio can play the player’s own files, a switch turns that off for streaming.<br>*Test: Where the radio takes personal tracks, switch on streaming mode during one and skip ahead. The private track stops and skipping cannot start another personal track.*
 
-- **MU13 · The radio shows what is playing.** Whenever the radio plays, a small compact card shows the song and the artist, with the cover or the game's own picture, a thin bar for how far the song has come, and buttons for pause and next, like a music app's mini player. It slides in when a song starts, then stays small in its corner, and it never covers the middle.<br>*Test: let three songs play; each time the card names the right song, and the bar and the buttons work.*
+- **MU13 · The radio opens a card when you stand at it.** The radio is a thing in the world with no small buttons on it to aim at. Walk up and a card slides into a corner: the cover, the song's name, a wave that shows how far the song has come, and back, pause, next and volume, each with its key drawn beside it. Walk away and the card slides out. From further off no key reaches the radio, and nothing about it is on the screen. On a phone you press the card itself. The volume is the same as Music in the settings. With friends everybody hears the same song at the same place in it, and a pause is only your own.<br>*Test: walk up to the radio, change the song twice, pause and turn it down without aiming at anything. Then take five steps back: the card is gone and the same keys no longer touch the music.*
 
 - **MU14 · Every game starts at 50 % volume.** On the first start the master volume is 50 %, music and effects are balanced under it, and the player's choice is saved from then on. Nobody gets blasted by a game they just opened.<br>*Test: clear the save and start the game; the settings show master 50 %.*
 
