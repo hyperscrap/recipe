@@ -1,4 +1,4 @@
-_The recipe · version 1.12.0 · 18 Dec 2026_
+_The recipe · version 1.12.1 · 26 Dec 2026_
 
 # The Game Recipe
 
@@ -438,6 +438,8 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 - **GP17 · Waiting has a purpose.** Let quiet moments carry anticipation, conversation or a useful choice. Cut a walk that only delivers the next instruction.<br>*Test: Mark each wait on a full route. Shorten one uneventful stretch and compare what people notice, discuss or miss.*
 
 - **GP32 · The opening after a dodge can be used.** Time the gap a danger leaves: when it can first be reached after the required dodge, and when it closes. Count travel, wind-up and the slowest approach you mean to allow. An opening that ends before the first hit can land is no opening.<br>*Test: Play the slowest intended way through the danger five times. Write down the time ready to act and the time the opening closes. The player can act inside it at least four times out of five.*
+
+- **GP35 · What gets stolen should hurt.** For every thief, animal or accident that takes something. It comes early, within the first two minutes or so, as soon as there is something to take. It takes what the player cares about: the most valuable thing, the money just earned, the tool used most, never only what lies nearest. You can see what it carries, hear it before it arrives, and chase it. If it gets away the loss is felt, about a minute of work. Something bought can always be fetched back and never disappears from the save. It comes more often and gets smarter all the way.<br>*Test: Make a table with one row for every five minutes from the start: how many times it came, what it took, how many seconds of work that cost, and how often the player saved it. No row is empty. A new player saves about half. Let it get away with a bought tool, save, quit and load: the tool can still be won back.*
 
 - **GP18 · You can never get stuck.** Every vehicle can be left. Every stuck thing can be pushed or dragged by hand. Running out of something has a slow way out. If all else fails, holding one key for three seconds puts the player back on the last safe ground, with everything they carry.<br>*Test: a bot tries every trapped state it can find and always gets out. The hold key works from inside every hole and gap we can find.*
 
@@ -1356,6 +1358,8 @@ When something has to be a menu, it follows this layout.
 
 - **U35 · The shop shows only what matters now.** Upgrades for what you own, and the next step of each, nothing more. Far-off things stay hidden, except one teaser of something big. Everything further off folds into one card that says how many there are and what opens them ("6 more locked · needs the Shovel"). A maxed line folds away.<br>*Test: open the shop at three points in a run; every card shown is something the player could want now, and there are never more than about eight.*
 
+- **U61 · The shop key works at the shop.** The key that opens the shop, Tab for example, works only within about 5 metres of it, without having to aim. The key is shown on screen only there. Far away the screen may say how many things you can afford, and that they are at the shop. Pressing the key there gives a short sound and one line about where the shop is. The same key always closes it.<br>*Test: Press the key 20 metres away. The shop stays shut and the line says where it is. Walk up: the key appears and one press opens the shop. Press again and it is closed. Repeat with a controller.*
+
 - **U36 · Menus made of the world.** Buttons and panels are built from the game's own material: planks, ice, metal, cloth, with thick outlines, a soft drop and a big round font. The title logo is drawn for the game, and the start menu sits over a live view of the world. It should look like a shop-bought game, never like a web form.<br>*Test: put the start menu and the shop next to a well-selling game in the same genre; ours looks at least as finished, and nothing in it is a plain grey box.*
 
 - **U37 · A toolbar you read without looking.** The tools you carry sit in numbered slots at the bottom with real pictures. The one in hand is lit, and a number key or the wheel swaps at once. The shop or bench shows the same loadout, so you see where a new tool goes.<br>*Test: a new player swaps between three tools with number keys within a minute, without being told.*
@@ -1528,7 +1532,7 @@ _Part 22_
 
 - **MP6 · Both see the throw.** Both players see the charge on the thrower, and the same path and landing.<br>*Test: Charge a throw, cancel it and then throw again while a friend watches. Both screens show the cancelled wind-up, then the same flight and landing for the real throw.*
 
-- **MP7 · See and hear your friend.** Character, tool and load readable at 30 metres. Name over the head, a speaker icon while talking.<br>*Test: From 30 metres away name the player, the tool and the load they carry. Where voice chat is available, the icon follows the person speaking as players take turns.*
+- **MP7 · See and hear your friend.** Character, tool and load readable at 30 metres. Every other player has their name over the head all the time: close up, far away and behind a house. Use the name they already have where the game is played. A player without one gets a funny temporary name that suits the game, different from everybody else's in the room, never "Player 2" or only a colour. The name reaches the ones who join late, and changes at once when the player signs in or changes it. A speaker icon while talking.<br>*Test: Two players, one signed in and one not. Each reads the other's name at 1, 6 and 30 metres and with a wall between them. One changes name while playing and the other sees it within seconds. A third joins late and sees both. Where voice chat is available, the icon follows the person speaking as players take turns.*
 
 - **MP8 · Talk without a microphone.** A ping button.<br>*Test: two players without microphones finish a step.*
 
