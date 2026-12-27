@@ -10,6 +10,8 @@ Source: https://github.com/hyperscrap/recipe · Licence: CC BY 4.0.
 
 ## Start with one playable moment
 
+Ask GP36 for every game. How can friends mess with each other? In each shared mode, [let a friend get even](references/field-tests.md#let-a-friend-get-even) with an ordinary move during the first round. Check that either player can opt out and carry on. Skip the pair test for solo-only games.
+
 For a specific symptom, start with [the short playtests](references/field-tests.md). They travel with the skill and work offline. Pick the relevant test for a floating prop, a late join, a slow start, a jump, a double input, a hard-to-read face, lost work or a new idea. For help and settings, [hold H while moving](references/field-tests.md#hold-for-help-during-play) and [compare graphics on the same route](references/field-tests.md#try-each-graphics-step).
 
 [Close the game from pause](references/field-tests.md#close-the-game-from-pause) and reload each player's own save. If the game has voice chat, [hold to talk nearby](references/field-tests.md#hold-to-talk-nearby) and check who hears it.
@@ -28,13 +30,14 @@ Choose one game, one target platform and one question. Respect the project owner
 2. Use a matching short playtest or the “When it feels wrong” table. Time the wait for control separately from the first meaningful action. Record what someone tried, what they expected and what happened.
 3. Protect the ability to start, keep control, recover and keep progress. Then choose the decision that most affects enjoyment. Avoid adding unrelated systems to satisfy a checklist.
 4. Predict an observable result. Compare one change on the same route, with the same reward and difficulty. Test a miss, pause and return. Keep or reject the change based on the result.
-5. For a one-day rework, finish one tested sequence and record what still needs people, another device or a later visit.
+5. Check GP36 on the same route in shared games. Record both the prank and what the other player could do about it.
+6. For a one-day rework, finish one tested sequence and record what still needs people, another device or a later visit.
 
 ## Build a new game
 
 1. Write the player’s decision in a sentence. Use the supplied idea when there is one. Work out what could make the idea fail and let a player try it early.
 2. Build the smallest sequence with familiar controls, a visible consequence and a second approach. Use your own setting, material and interaction. Hot Beans is a case study.
-3. Test the smallest promised group. Add a second person when the game offers shared play. Each should be able to change the other’s next choice.
+3. Test the smallest promised group. Add a second person when the game offers shared play. Have each person try one move to help and again to make trouble (GP36). Swap roles and check recovery.
 4. Add depth when replaying reveals a skill, curiosity or a new plan. Test whether people choose another turn when they can stop without losing work.
 
 ## Choose evidence

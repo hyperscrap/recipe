@@ -9,6 +9,7 @@ Read [Start with one playable moment](RECIPE.md#start-with-one-playable-moment).
 3. **For a review**, keep untested claims unknown. Distinguish source inspection, measured runs, automated checks and people playing. A new player has to try the action before you can say they understood it.
 
 - The recipe: [`RECIPE.md`](RECIPE.md). Raw link: https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md
+- Every game gets the GP36 question. How can friends mess with each other and get even? Test the first shared turn with roles reversed. Check that a person can carry on when the other repeats the trick.
 - Single-player games: the co-op points do not apply. Say that you skipped them.
 - Point ids look like "GP3 · One move first".
 - Do not copy pictures from `assets/`. The CC BY licence covers the recipe text and the skill, not those pictures.

@@ -37,6 +37,35 @@ test('point references resolve, including the former K collisions and movement v
   assert.match(recipe, /edge \(KIT2\)/)
 })
 
+test('mischief is a first-round question across games and a two-way test outside the vehicle examples', () => {
+  const core = recipe.split('## Gameplay\n')[1].split('## Co-op gameplay')[0]
+  const start = recipe.split('## Start with one playable moment')[1].split('## Hot Beans')[0]
+  const exercise = read('skills/game-recipe/references/field-tests.md').split('## Let a friend get even\n')[1].split('\n## ')[0]
+  for (const part of [instructions, readme, start, core, exercise, skill]) assert.match(part, /\bGP36\b/)
+  for (const [part, headings] of [
+    [start, ['### Improve an existing game today', '### Try a new game', '### Choose the relevant checks']],
+    [skill, ['## Improve an existing game', '## Build a new game']]
+  ]) {
+    for (const heading of headings) {
+      const section = part.split(heading + '\n')[1]?.split('\n#')[0]
+      assert.match(section ?? '', /\bGP36\b/, heading)
+    }
+  }
+  for (const prompt of readme.match(/^.*raw\.githubusercontent\.com\/hyperscrap\/recipe\/main\/RECIPE\.md.*$/gm).filter(line => /^(Use|Read) /.test(line))) {
+    assert.match(prompt, /\bGP36\b/)
+  }
+  const [, , , move, proof] = rows.find(([, id]) => id === 'GP36')
+  assert.match(move, /ordinary move/)
+  assert.match(move, /card/)
+  assert.match(proof, /Swap roles.*as fast as possible.*without permission/)
+  assert.match(exercise, /voice off.*host/)
+  assert.match(exercise, /saved progress.*Only the players/)
+  assert.match(skill, /field-tests\.md#let-a-friend-get-even/)
+  assert.match(skill, /solo-only/)
+  assert.match(recipe, /\| "I can't mess with my friends" \| GP36,/)
+  assert.match(recipe, /\| "My friend won't let me play" \| GP36, D2, CO11/)
+})
+
 test('a port review is reachable from the guide, skill and player complaints', () => {
   const intro = recipe.split('### Choose the relevant checks\n')[1].split('\n## ')[0]
   for (const entry of [intro, readme, skill]) assert.match(entry, /\bWB18\b/)

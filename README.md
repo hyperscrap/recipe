@@ -33,6 +33,8 @@
 
 Open [the interactive guide](https://hyperscrap.com/recipe) or read [RECIPE.md](RECIPE.md). Choose the game, the platform and the shortest stretch that would tell you something useful. Work on one game at a time.
 
+**How can I mess with my friends?** Ask this for every game. In the first shared round, let the same move help a friend or spoil their plan. Give them a chance to get even and a way to keep playing. Try [GP36](RECIPE.md#the-core).
+
 ### Try one test
 
 In Hot Beans, the player was already holding a coffee sack. An outside camera showed a gap between both gloves and the bag. We attached the bag to the hands. Then a friend picked up the player, the arms flew apart and the bag went through the player’s face. Try **AS13** on your game.
@@ -43,6 +45,7 @@ Pick up one object, turn and drop it. Repeat while another action interrupts the
 
 | What you saw | Try this first |
 | --- | --- |
+| I can’t mess with my friends | [Let a friend get even](skills/game-recipe/references/field-tests.md#let-a-friend-get-even) |
 | My friend joined and stood still | [Time the first useful choice](skills/game-recipe/references/field-tests.md#a-friend-joined-and-stood-still) |
 | The jump feels late | [Replay the same presses at two rates](skills/game-recipe/references/field-tests.md#the-jump-feels-late) |
 | I forgot the controls | [Hold for help during play](skills/game-recipe/references/field-tests.md#hold-for-help-during-play) |
@@ -60,30 +63,30 @@ Pick up one object, turn and drop it. Repeat while another action interrupts the
 | Every arrival feels the same | [Take the crew home](skills/game-recipe/references/field-tests.md#take-the-crew-home) |
 | We have an idea and no game yet | [Give one choice two outcomes](skills/game-recipe/references/field-tests.md#i-have-an-idea-but-no-game-yet) |
 
-[All twenty short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
+[All twenty-one short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
 
 ### The one-liner
 
 ```text
-Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md in this game project. Start with one playable moment. Find the first place a player hesitates, loses control or risks losing progress. Tell me what they tried, what happened and what you expect instead. Choose one change, test it on the same route and show the result. Mark anything you could not verify as unknown. Stay within the changes I have authorised.
+Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md in this game project. Start with one playable moment. In shared play, check how friends can mess with each other (GP36). Find the first place a player hesitates, loses control or risks losing progress. Tell me what they tried, what happened and what you expect instead. Choose one change, test it on the same route and show the result. Mark anything you could not verify as unknown. Stay within the changes I have authorised.
 ```
 
 ### 1) Build a new game from scratch
 
 ```text
-Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md. Start with my idea in one sentence. Build the smallest playable sequence where my idea could fail. Use familiar controls and an original decision. Give the player a second attempt, a visible result and a clean stop. Test the modes the game promises. Tell me what needs a real player.
+Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md. Start with my idea in one sentence. Build the smallest playable sequence where my idea could fail. Use familiar controls and an original decision. Give the player a second attempt, a visible result and a clean stop. Test the modes the game promises. Give friends a way to make trouble and get even in the first round (GP36). Tell me what needs a real player.
 ```
 
 ### 2) Upgrade an existing game
 
 ```text
-Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md. Read “Start with one playable moment” and “When it feels wrong”. Describe a problem in the version a player gets. Keep the route and reward the same. Try one change that could prove your diagnosis wrong. Compare both attempts, check an interruption and a return, then keep, revise or drop the change. Preserve unrelated work.
+Use The Game Recipe at https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md. Read “Start with one playable moment” and “When it feels wrong”. Describe a problem in the version a player gets. In shared modes, check how friends can spoil each other’s plans and recover (GP36). Keep the route and reward the same. Try one change that could prove your diagnosis wrong. Compare both attempts, check an interruption and a return, then keep, revise or drop the change. Preserve unrelated work.
 ```
 
 ### 3) Prepare a game for Hyperscrap
 
 ```text
-Read “Games in the browser” in https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md and the current SDK contract at https://hyperscrap.com/docs. Check cold start, input, pause and resume, local saves, recovery and the exact modes advertised. Try a real invitation with two clients if co-op is offered. Verify account transfer on a second device before promising it. Prepare the game locally and report what is still unverified.
+Read “Games in the browser” in https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md and the current SDK contract at https://hyperscrap.com/docs. Check cold start, input, pause and resume, local saves, recovery and the exact modes advertised. In shared play, test an invitation with two clients and a prank in both directions (GP36). Verify account transfer on a second device before promising it. Prepare the game locally and report what is still unverified.
 ```
 
 ### Install the skill
@@ -121,7 +124,7 @@ If it helps you, a ⭐ helps us. It is how other developers find it.
 
 ## What it is
 
-Version 1.13.1 includes 678 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
+Version 1.14.0 includes 679 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
 
 > **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.
 >
@@ -204,7 +207,7 @@ Use the first twelve for a physical co-op game. Keep only the questions that mat
 3. **Let the action carry a second turn.** Try the same move with the rewards off. (GP3)
 4. **Make skill visible.** Give a returning player a faster or more expressive route. (GP21)
 5. **Read the character.** Show what a friend is doing from a distance. (B1)
-6. **Protect agency.** Let someone opt out of a prank and return to play. (D2)
+6. **Let friends mess with each other.** Try the same move to help, get in the way and get even. Let either player get back to the job. (GP36, D2)
 7. **Change each other's plans.** Give both people a useful decision. (CO3)
 8. **Show the way.** Use shape, light and motion before a long explanation. Keep accessible prompts available. (W5)
 9. **Recover.** Let someone put a mistake right while they still understand what happened. (GP11)

@@ -1,4 +1,4 @@
-_The recipe · version 1.13.1 · 27 Dec 2026_
+_The recipe · version 1.14.0 · 27 Dec 2026_
 
 # The Game Recipe
 
@@ -10,25 +10,27 @@ Use this with one game at a time. Keep the rules that help a player do something
 
 A friend opens your link. What can they do before you have to speak? Start there.
 
+**For every Hyperscrap game, ask how friends can mess with each other.** One player winds up for a perfect throw. Their friend rolls the cart a little farther away. The thrower can bank the shot off the wall, then roll the cart away on the next turn. Give both people that chance in the first playable version of every shared mode (GP36).
+
 ### Improve an existing game today
 
 1. **Play the version people get.** Name the game, build, device and input. Start cold. Time the wait for control separately from the wait for a result.
 2. **Stop at the first surprise.** Write what the player tried, what happened and what they expected. If the game will not start, keep control or protect progress, fix that first.
 3. **Try one change.** Keep the same camera, route, reward and difficulty. Write down what would make you undo the change. Choose the test that can settle it from the problem list below.
-4. **Give someone else the controls.** A first try shows what they can learn. A return visit shows what stayed with them. For co-op, watch whether one player's decision changes the other's next move.
+4. **Give someone else the controls.** A first try shows what they can learn. A return visit shows what stayed with them. In shared play, watch what happens when the same move helps a friend and then spoils their plan (GP36).
 5. **Offer a clean stop.** Save, make the exit easy and stop prompting. Record who chose another turn and what they wanted to try. If nobody new played, leave that judgement open.
 
 For a one-day rework, spend the first hour finding the failure, the next few hours on the smallest change and the rest on the same route, an interruption and a return. Keep an example of what happened before and after. The useful result is a decision to keep, revise or drop the change.
 
 ### Try a new game
 
-Write one sentence about what players will do for each other. Make the shortest playable moment that could prove you wrong. Start with a familiar action. Let the surprise come from the world. Try an easy way and a daring way with the same controls. Give the player a second chance before building a shop, more levels or a long tutorial.
+Write one sentence about what players will do. If friends can play together, show how they can use that move to help each other and make trouble (GP36). Make the shortest playable moment that could prove you wrong. Start with a familiar action. Let the surprise come from the world. Try an easy way and a daring way with the same controls. Give the player a second chance before building a shop, more levels or a long tutorial.
 
 ### Choose the relevant checks
 
-- **Everyone** needs a way in, control, a legible consequence and a way out. Start with GP3, GP30, U1 and QA8.
+- **Everyone** needs a way in, control, a legible consequence and a way out. Start with GP3, GP30, U1 and QA8. Ask GP36 for every game. Skip the pair test for solo-only games.
 - **For a crew operating a vehicle**, choose a single handoff from [one flight with a crew](#one-flight-with-a-crew). Start with CO22 if one player has to trust another.
-- **For shared play**, add CO3, QA4 and QA5. Test the promised number of players and every advertised way to connect.
+- **For shared play**, test GP36 in co-op and competitive modes. Add CO3, QA4 and QA5. Test the promised number of players and every advertised way to connect.
 - **For a persistent world**, add QA2, QA3 and QA9. For a race, name what resets and what remains on the next run.
 - **For a 3D game**, test one real camera route with W4, LT1 to LT6 and PF14.
 - **For a browser port**, start with WB18. For downloadable games, add DX1 to DX3.
@@ -166,7 +168,7 @@ Use the first twelve for a physical co-op game. Keep only the questions that mat
 3. **Let the action carry a second turn.** Try the same move with the rewards off. (GP3)
 4. **Make skill visible.** Give a returning player a faster or more expressive route. (GP21)
 5. **Read the character.** Show what a friend is doing from a distance. (B1)
-6. **Protect agency.** Let someone opt out of a prank and return to play. (D2)
+6. **Let friends mess with each other.** Try the same move to help, get in the way and get even. Let either player get back to the job. (GP36, D2)
 7. **Change each other's plans.** Give both people a useful decision. (CO3)
 8. **Show the way.** Use shape, light and motion before a long explanation. Keep accessible prompts available. (W5)
 9. **Recover.** Let someone put a mistake right while they still understand what happened. (GP11)
@@ -236,6 +238,8 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "Buying it did nothing" | U16, F3, EC4, GP6 |
 | "Getting paid is boring" | EC2, U22, U29 |
 | "Boring after ten minutes" | GP3, GP9, GP12, GP21, GP16 |
+| "I can't mess with my friends" | GP36, D8, CO3, CO9 |
+| "My friend won't let me play" | GP36, D2, CO11, CO12 |
 | "My friend just stood there" | CO14, D4, CO2, CO10 |
 | "Took ages to get into a game together" | CO16, MP5, MP13 |
 | "It looks cheap", "it looks unfinished" | AS13, AR23, TX11, AR5, U46 |
@@ -420,6 +424,8 @@ The whole game should fit in one picture: one pile, one tool, one place to put i
 
 - **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.<br>*Test: Give the player thirty seconds with one object. Let them stop. Record what they tried and whether they start another attempt without a prompt.*
 
+- **GP36 · Friends can mess with each other.** Let players use an ordinary move to spoil a friend's plan on purpose. Roll the cart away just before a throw, bluff about the next card or splash a rival on the inside bend. The other player can see what changed, outplay the trick or pull one of their own.<br>*Test: Play one turn to help and one to make trouble with the same control. Swap roles. Repeat the trick as fast as possible while the other player tries to finish. Both can get even or carry on without permission, lost progress or a restart. Ask each player separately which turn they would play again.*
+
 - **GP30 · Obvious before clever.** Start with familiar actions for the genre. Keep surprises in the world, the route or the way two people combine familiar moves. Preserve help that someone needs to play.<br>*Test: From a cold start, watch a newcomer reach the first consequence unaided. Record hesitations and wrong actions. Try again on a different target after the prompt has faded.*
 
 - **GP4 · Three loops.** The 5 second loop: do the verb, get an answer.<br>The 10 minute loop: finish a job, get paid, buy one thing.<br>The 2 hour loop: the big build, the secret, the other game at the end.<br>Each loop has its own reward.<br>*Test: name the reward of each loop in one line.*
@@ -512,6 +518,8 @@ A co-op moment works when one person changes what another person decides to do. 
 - **CO8 · A route for the smallest crew.** If solo is offered, provide a cart, a latch, a helper or another trip where a partner would help. A two-player-only game should say so before launch.<br>*Test: Disconnect a partner halfway through a lift. The remaining player can continue alone where supported or hold the shared state until a partner returns.*
 
 ### Messing with each other
+
+Start with GP36 even when the game has no tools, shared wallet or physical characters.
 
 - **CO9 · Every tool works on a friend.** And does something funny. No damage that matters: dizzy, flat, painted, flying.<br>*Test: one clip per tool used on a player.*
 

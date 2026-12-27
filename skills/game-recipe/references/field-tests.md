@@ -1,4 +1,4 @@
-# Twenty playtests you can run today
+# Twenty-one playtests you can run today
 
 Choose a question someone playing your game can answer. Keep screenshots, timings and player observations separate. For a before and after comparison, use the same build settings and change one thing. A second attempt by the same person measures practice too.
 
@@ -11,6 +11,16 @@ AS13 · KIT3
 **Look for** a gap at the grip, a prop passing through the player or a jump on release. Watch the frame where the animation changes.
 
 **Keep the fix if** the object sits where the character holds it through the turn and interruption, releases once and lands at the same target as before. Leave aim and collision alone when only the drawing is wrong.
+
+## Let a friend get even
+
+GP36 · D2 · CO3 · CO11
+
+**Try it.** Get two friends into the first shared task. Let them try it once without suggesting a prank. Then ask one to use a normal move to help and again to get in the way. Roll a cart under a throw, then roll it out of reach. In a card game, offer good advice, then bluff. Swap roles. Finally have one repeat the trick as fast as the game allows while the other tries to finish.
+
+**Look for** the exact moment a friend changes their plan. Can they bank the throw, catch the bluff, pull a trick of their own or just carry on? Record both views, the time to the next useful move and any lost work. Try it with voice off and with the host on the receiving end.
+
+**Keep the fix if** either friend can start the mischief, answer it and finish playing without the other's permission. Reject a repeatable lockout or a trick that costs saved progress. Ask each person separately which moment they would repeat. Two scripted clients can show recovery. Only the players can tell you whether it was funny.
 
 ## A friend joined and stood still
 
