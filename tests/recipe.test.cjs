@@ -115,3 +115,31 @@ test('closing from pause protects each player and hold to talk stays local to th
     assert.ok(skill.includes('field-tests.md#' + anchor))
   }
 })
+
+test('a crew can follow one symptom from the guide to a matching playable test', () => {
+  const names = read('skills/game-recipe/references/field-tests.md')
+  const points = new Map(rows.map(([,id,,advice,proof]) => [id, advice + ' ' + proof]))
+  const covered = new Set()
+  const quick = readme.split('\n').filter(line => line.startsWith('| '))
+  const routes = recipe.split('## When it feels wrong\n')[1].split('\n## ')[0].split('\n')
+  for (const [name, target] of [
+    ['Check the same fault twice', /leak/], ['Walk away from the wheel', /autopilot/],
+    ['Serve the last drink', /tray/], ['Fit the spare from the shop', /module/],
+    ['Take the crew home', /crash/]
+  ]) {
+    const link = 'field-tests.md#' + name.toLowerCase().replaceAll(' ', '-')
+    const symptom = quick.find(line => line.includes(link)).split('|')[1].trim()
+    const [ids, ...steps] = names.split('## ' + name + '\n\n')[1].split('\n## ')[0].split('\n\n')
+    const route = routes.find(line => line.startsWith('| "' + symptom + '" |'))
+    assert.ok(skill.includes(link), name)
+    assert.match(steps.join(' '), target)
+    assert.deepEqual(route.split('|')[2].trim().split(', '), ids.split(' · '))
+    for (const id of ids.split(' · ')) covered.add(id)
+  }
+  for (const [n, word] of ['pump','lever','litres','drift','intake','draft','soda','oven','plunger','foam','cash','gear','stairs','retry'].entries()) {
+    const id = 'S' + (22 + n)
+    assert.ok(covered.has(id) && points.get(id).toLowerCase().includes(word), id)
+  }
+  assert.match(points.get('CO22'), /bluff.*false alarm/)
+  assert.match(points.get('CO23'), /decline voice.*muted listener/)
+})

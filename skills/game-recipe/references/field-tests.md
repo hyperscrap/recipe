@@ -1,4 +1,4 @@
-# Fifteen playtests you can run today
+# Twenty playtests you can run today
 
 Choose a question someone playing your game can answer. Keep screenshots, timings and player observations separate. For a before and after comparison, use the same build settings and change one thing. A second attempt by the same person measures practice too.
 
@@ -107,6 +107,56 @@ U47 · WB20 · WB16 · WB15 · WB5
 **Look for** a direct return to play with the same balance and inventory. Watch each frame for a flash of pause. Only the fresh press from play should pause. Try closing a confirmation first. You should land back in the shop. Repeat with Back on a controller, in fullscreen and inside the portal where supported.
 
 **Keep the fix if** each press goes back one step even when the pointer unlocks before or after the key or the host reports the same press late. If a click is needed to regain control, check that it only restores the mouse.
+
+## Check the same fault twice
+
+CO22 · CO4 · S22 · S23 · S24 · MP5
+
+**Try it.** Use two players in a private room on separate devices. One checks the fuel line while the other watches the panel. Ask whether it is safe. Tell the truth and fix the leak. Repeat the same departure, say everything is fine and leave it.
+
+**Look for** who knew what, who had a chance to check and how much fuel remained at the same landmark. Try with pings only. Load the last case, close the door and press each switch once.
+
+**Keep the fix if** the actual hose explains the difference. A lie about a sound plane has no effect. The crew can catch a lie by checking and can still rescue the trip.
+
+## Walk away from the wheel
+
+S25 · S26 · S27 · CO23 · MP14 · CO8
+
+**Try it.** Mark the aircraft position, heading and weather. Fly through a cloud by hand. Repeat on autopilot, walk back and call the crew over the speaker with a test tone. Time the return after a warning.
+
+**Look for** the cloud passing both views. Dodge the flock on one pass. On another, let it reach an engine. Open each door on the ground and in flight. Compare a cup with a strapped bag. Release the mic before changing stations.
+
+**Keep the fix if** the crew can see the trouble coming, name which side was hit and make a difference by taking over. A player without voice can still call for help. Nobody in a different room hears the call.
+
+## Serve the last drink
+
+S28 · S29 · S30 · AS13 · MP2 · CO17
+
+**Try it.** Reach for the last can at the same time. Brake the cart, open the fridge and pass a meal from the oven to a friend. Fill an empty cup at the coffee machine. Have another player join as the tray leaves.
+
+**Look for** one missing can, one owner and a tray resting on hands. Tip the trolley. Follow a dropped drink. Interrupt an order to clear the toilet, pass the plunger to a friend and place it back in its holder.
+
+**Keep the fix if** all players agree on the empty space, the served order and the returned tool. The passenger responds to the right dish and the crew earns one tip.
+
+## Fit the spare from the shop
+
+S31 · S32 · S16 · MP5 · QA2
+
+**Try it.** Find the part that matches a fault using the shelf label. Leave just enough shared cash for one. Press buy together, carry the part aboard and save. Reopen with a different player holding the extinguisher.
+
+**Look for** a single receipt, the same part and a clear target for the foam. Miss, hit, wait for the smoke to thin and remove the burnt module. Try the wrong part first.
+
+**Keep the fix if** the failed control stays dead until repaired. A friend can see when to fit the spare. Rejoining duplicates neither the cash nor the replacement. Check what the crew can do when the shelf is empty.
+
+## Take the crew home
+
+S33 · S34 · S35 · CO14 · MP8 · DX1
+
+**Try it.** Run an early and a late approach in the builds people receive. Try a landing through rain at night. Watch the person steering, the one with the spare and the one who brings the stairs. Repeat solo.
+
+**Look for** the runway behind the warnings, one recoverable mistake, a marked stop and wheels on the ground when the helper lets go. Force a crash on a separate attempt. Retry with the same crew.
+
+**Keep the fix if** both routes ask for a different decision. Each player can point to a result they caused. Check the crew is paid once and reopen each personal save. Record which devices and people actually played.
 
 ## Close the game from pause
 

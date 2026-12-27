@@ -53,9 +53,14 @@ Pick up one object, turn and drop it. Repeat while another action interrupts the
 | The radio steals my controls | [Walk up to the radio](skills/game-recipe/references/field-tests.md#walk-up-to-the-radio) |
 | Four players skip the fun part | [When friends arrive](skills/game-recipe/references/field-tests.md#when-friends-arrive) |
 | One click buys twice | [Hold confirm as the menu closes](skills/game-recipe/references/field-tests.md#one-click-buys-twice) |
+| My friend said the plane was fine | [Check the same fault twice](skills/game-recipe/references/field-tests.md#check-the-same-fault-twice) |
+| Everyone left the controls | [Walk away from the wheel](skills/game-recipe/references/field-tests.md#walk-away-from-the-wheel) |
+| The cart looks full but I cannot take anything | [Serve the last drink](skills/game-recipe/references/field-tests.md#serve-the-last-drink) |
+| We put the fire out and nothing works | [Fit the spare from the shop](skills/game-recipe/references/field-tests.md#fit-the-spare-from-the-shop) |
+| Every arrival feels the same | [Take the crew home](skills/game-recipe/references/field-tests.md#take-the-crew-home) |
 | We have an idea and no game yet | [Give one choice two outcomes](skills/game-recipe/references/field-tests.md#i-have-an-idea-but-no-game-yet) |
 
-[All fifteen short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
+[All twenty short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
 
 ### The one-liner
 
@@ -116,7 +121,7 @@ If it helps you, a ⭐ helps us. It is how other developers find it.
 
 ## What it is
 
-Version 1.12.4 includes 654 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
+Version 1.13.0 includes 670 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
 
 > **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.
 >

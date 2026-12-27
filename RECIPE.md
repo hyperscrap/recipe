@@ -1,4 +1,4 @@
-_The recipe · version 1.12.4 · 27 Dec 2026_
+_The recipe · version 1.13.0 · 27 Dec 2026_
 
 # The Game Recipe
 
@@ -27,6 +27,7 @@ Write one sentence about what players will do for each other. Make the shortest 
 ### Choose the relevant checks
 
 - **Everyone** needs a way in, control, a legible consequence and a way out. Start with GP3, GP30, U1 and QA8.
+- **For a crew operating a vehicle**, choose a single handoff from [one flight with a crew](#one-flight-with-a-crew). Start with CO22 if one player has to trust another.
 - **For shared play**, add CO3, QA4 and QA5. Test the promised number of players and every advertised way to connect.
 - **For a persistent world**, add QA2, QA3 and QA9. For a race, name what resets and what remains on the next run.
 - **For a 3D game**, test one real camera route with W4, LT1 to LT6 and PF14.
@@ -224,6 +225,11 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "I can’t tell how they feel" | CH6, CH9 |
 | "It looks like they’re holding thin air" | AS13, KIT3 |
 | "I joined halfway and had no idea what to do" | CO17, MP5, CO3 |
+| "My friend said the plane was fine" | CO22, CO4, S22, S23, S24, MP5 |
+| "Everyone left the controls" | S25, S26, S27, CO23, MP14, CO8 |
+| "The cart looks full but I cannot take anything" | S28, S29, S30, AS13, MP2, CO17 |
+| "We put the fire out and nothing works" | S31, S32, S16, MP5, QA2 |
+| "Every arrival feels the same" | S33, S34, S35, CO14, MP8, DX1 |
 | "It took forever to start" | U23, SY14, K19 |
 | "It feels like chores" | HB2, GP3, GP12, EC8 |
 | "I lost my progress" | K20, QA2, QA3, DX3 |
@@ -512,6 +518,10 @@ A co-op moment works when one person changes what another person decides to do. 
 - **CO20 · A fair stop when the host leaves.** Agree which progress belongs to the host and what guests keep. Show the last confirmed shared action on disconnect.<br>*Test: Leave during a purchase, then rejoin. The last confirmed balance and each player’s unlocks agree. A pending action has a clear outcome.*
 
 - **CO21 · A way out with strangers.** A vote to remove a player, and no way for a guest to ruin the host’s saved home.<br>*Test: a guest cannot delete or sell what the host owns.*
+
+- **CO22 · Let the inspector choose what to say.** A mechanic sees a split hose. The pilot can ask for the all clear. Let the mechanic tell the truth, keep quiet or bluff. A second look can catch the mistake. The hose decides what leaks.<br>*Test: Run the same fault twice. Report it and fix it once. Call it good and leave it once. Compare the two players’ views and the failed part. Then give a false alarm on a sound machine.*
+
+- **CO23 · Give the crew a loudspeaker.** At a shared microphone, show the speaker, the audience and when the line is live. Let a passenger react to a chime or a call even when players decline voice. Keep mute and block in force.<br>*Test: Send a test tone from the station to the far end of one vehicle. Try another room, a muted listener, leaving the station, losing focus and pausing before permission arrives. Check for silence and try the call without a mic.*
 
 ## Features: what a game ships with
 _Part 7_
@@ -1095,6 +1105,38 @@ For a game about a shared job, choose one useful action from S08 to S13. Give it
 - **S20 · The home yard.** The big build and the next purchase can be seen from the room every time you come home.<br>*Test: the same view on three different visits.*
 
 - **S21 · Protect the space around the action.** Place labels where they belong. Prioritise an immediate warning over an optional purchase and give every seat its own signal.<br>*Test: Combine a reward, a second player and an urgent warning. The warning arrives in time and neither the friend nor the result is hidden.*
+
+### One flight with a crew
+
+Take the part that matches your game. In a rescue boat the mechanic can still hide a fault. On a train two players can still reach for the last drink. Use CO22 for the report and CO23 for the loudspeaker. Record the result only after you play it.
+
+- **S22 · A quiet start with work in reach.** Give the crew a moment to learn the plane. One friend loads cases, one runs the pump, one inspects and one gets the cockpit ready. Show which task still keeps them here.<br>*Test: Watch a first departure solo and with a full crew. Count idle time and interruptions before takeoff. Leave a bag off and a friend outside. Can they find both and get going without a restart?*
+
+- **S23 · Let each switch answer.** Power lights the instruments. An engine winds up before it takes the load. A lever stays where you left it. Match the hand, sound and gauge to what the machine actually did.<br>*Test: Try the wrong order, hold one press through a change and interrupt the start. A second player can tell which step stuck with the sound off. A fresh press gets them moving.*
+
+- **S24 · Use what went into the tank.** Keep one fuel balance from pump to landing. Show units, the minimum and what a short fill risks. A leak, a climb and a refill change what the crew can afford to do.<br>*Test: Stop filling halfway. Save and return. Fly the same leg with a full tank and a short fill. Compare the litres used, the warning and the cost of any rescue.*
+
+- **S25 · Make time away from the wheel a choice.** Show what the autopilot holds and how to take over. Give the pilot time to reach another job and a warning they can hear there. Weather still passes the windows in either mode.<br>*Test: Cross the same cloud by hand and on autopilot. Time the walk back from the galley after drift begins. Recover with the wheel, then ignore the warning and compare the paths.*
+
+- **S26 · Let a moving hazard miss.** Give a flock a path through the world. Check what each bird crosses between frames. Its speed and point of contact decide whether it glances off, hits glass or reaches an engine.<br>*Test: Replay the crossing at two frame rates. Steer clear, clip a wing and hit each intake separately. Check the mark, sound and failed side on the second player’s screen.*
+
+- **S27 · Open either door under load.** A latch changes the space, sound and forces immediately. Air catches a paper cup more easily than a packed case. Straps, brakes and a handhold give the crew choices.<br>*Test: Open each side while parked and at speed. Watch a secured bag, loose cup, trolley and crew member. Close the door, check the draft stops and bring a stranded player back. Walk beneath the wing and along its top.*
+
+- **S28 · Take the last can.** Stock a cart with distinct items a player can point to. Show which one will leave, how many remain and whether the brake is on. A loose item can fall off, roll away and be picked up again.<br>*Test: Have two players reach for the last soda together. Join late and compare hands, shelf and count. Turn hard with the cart free and again with it parked. Account for every can.*
+
+- **S29 · Follow one order through the kitchen.** Open the fridge, put a burger in the oven and start it. Place an empty cup under water or coffee. A stream should land inside the cup. Let a friend finish the order.<br>*Test: Try serving a cold burger, an empty cup and the wrong drink. Interrupt a pour. Repeat with a hot meal and a full cup. Check the tray, passenger, tip and remaining stock agree.*
+
+- **S30 · Show where the tool goes back.** Give the tool a home, a point of contact and a visible effect. A plunger moves against a blocked toilet as the water falls. Mark the empty holder when the job is done.<br>*Test: Stop pumping halfway. Let a friend finish, flush and return the tool. Compare the strokes, progress and bowl. A second press at the holder must find exactly one plunger.*
+
+- **S31 · Separate putting out a fire from fixing the damage.** Trace the foam from the nozzle. As smoke clears, leave a scorched module and a dead indicator. Let the crew remove the bad part, fit a spare and test the circuit.<br>*Test: Spray beside the cabinet, then into it. Swap players after the flames die. Try a wrong part and a good one. Power returns only after the right repair. Check the original part is accounted for.*
+
+- **S32 · Buy the spare you can use.** A shelf shows the part, price and fault it fixes before money changes hands. Let the buyer carry the battery, oil can or engine kit aboard. Show who pays and where unused stock goes.<br>*Test: Spend the last shared coins on one spare from two clients at once. Try with too little money, then take the purchase aboard, hand it over and repair the fault. Rejoin and compare cash and stock.*
+
+- **S33 · Keep the approach in view.** Put the runway and approach markers where the pilot is looking. Keep speed, height, climb rate, fuel, distance and arrival time legible. Show the next urgent action ahead of routine faults.<br>*Test: Approach through haze with several faults. Cut power, interrupt a held restart and try again. Reduce excess speed, set flaps and lower the gear. Can the pilot still see the ground and tell what changed?*
+
+- **S34 · Finish the job at the stand.** Let the pilot taxi to a marked stop while a friend gets the stairs. Keep both hands on the handles and the wheels on the ground. Show when the stairs fit and when a player can let go.<br>*Test: Try an angled approach in rain at night. Stop short, release and correct. Walk through the door and check the handoff from both sides. Repeat solo and check the crew gets paid once.*
+
+- **S35 · Give the next trip a different decision.** Vary the route, terrain, weather, faults and available repairs. Give a later crew a reason to pack a different spare or choose a different upgrade. A crash should explain what went wrong and offer a quick retry.<br>*Test: Compare an early, middle and final run. Name the new decision at each destination. Save a rough approach once, crash once and retry. Check crew, cash, gear and route before taking off again.*
 
 Not yet set: start menu and settings, dressing the character and furnishing, mini games in use, driving, death and return, how hard it gets, how long a job takes. Until they are, they follow the rest of this recipe and the habits of the genre.
 

@@ -14,6 +14,8 @@ For a specific symptom, start with [the short playtests](references/field-tests.
 
 [Close the game from pause](references/field-tests.md#close-the-game-from-pause) and reload each player's own save. If the game has voice chat, [hold to talk nearby](references/field-tests.md#hold-to-talk-nearby) and check who hears it.
 
+For a crew working on a moving vehicle, try one decision. [Check the same fault twice](references/field-tests.md#check-the-same-fault-twice) or [walk away from the wheel](references/field-tests.md#walk-away-from-the-wheel). For a handoff, [serve the last drink](references/field-tests.md#serve-the-last-drink), [fit the spare from the shop](references/field-tests.md#fit-the-spare-from-the-shop) or [take the crew home](references/field-tests.md#take-the-crew-home).
+
 For a music player in the world, [walk up to the radio](references/field-tests.md#walk-up-to-the-radio). Check the live song, the controls and the point where they return to the game.
 
 For other questions or a wider review, read the relevant sections of [the full Game Recipe](https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md). In a full Hyperscrap recipe checkout the same file is at `../../RECIPE.md` relative to this skill. If neither copy is available, use the bundled tests that fit and identify what remains unchecked. Credit The Game Recipe by Hyperscrap (github.com/hyperscrap/recipe).

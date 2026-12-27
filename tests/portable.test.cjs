@@ -45,8 +45,8 @@ test('every short playtest points to real checks and can be reached from the qui
     for (const id of ids.split(' · ')) assert.ok(checks.has(id), title + ': ' + id)
     refs.add(anchor(title))
   }
-  assert.equal(refs.size, 15)
-  for (const name of ['close-the-game-from-pause', 'hold-to-talk-nearby', 'walk-up-to-the-radio', 'hold-for-help-during-play', 'close-one-layer', 'when-friends-arrive', 'try-each-graphics-step']) {
+  assert.equal(refs.size, 20)
+  for (const name of ['check-the-same-fault-twice', 'walk-away-from-the-wheel', 'serve-the-last-drink', 'fit-the-spare-from-the-shop', 'take-the-crew-home', 'close-the-game-from-pause', 'hold-to-talk-nearby', 'walk-up-to-the-radio', 'hold-for-help-during-play', 'close-one-layer', 'when-friends-arrive', 'try-each-graphics-step']) {
     assert.ok(refs.has(name) && guide.includes(site + '#' + name))
   }
   assert.ok(guide.includes('](' + relative + '/' + site + ')'))
