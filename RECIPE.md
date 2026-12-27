@@ -1,4 +1,4 @@
-_The recipe · version 1.12.2 · 26 Dec 2026_
+_The recipe · version 1.12.3 · 27 Dec 2026_
 
 # The Game Recipe
 
@@ -211,7 +211,7 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "It feels slow", "heavy", "floaty", "it slides" | PF13, WB1, WB2, PF1 |
 | "Hits feel weak", "nothing happens when I hit it" | FX1, L4, SN1, SN3, C2 |
 | "I don't know what to do" | GP30, G4, U24, K17, GP18, U27 |
-| "What does this button do?", "which key?" | GP7, G4, K3 |
+| "What does this button do?", "which key?" | G3, GP7, G4, K3 |
 | "I didn't see that coming", "that was cheap" | W7, FX2 |
 | "How much is left?" | GP1, W5 |
 | "Buying it did nothing" | U16, F3, EC4, GP6 |
@@ -238,6 +238,7 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "The alarm keeps going off" | FX13, FX15, SN12 |
 | "I had no time to hit back" | GP32, W27, FX2 |
 | "I pressed once and it did two things", "it ignored my jump" | U47, GP31 |
+| "I cannot read the settings", "what does High change?" | U43, U62, U63, G3 |
 | "It stutters" though the frame rate looks fine | PF17, PF18, PF1 |
 | "I fell through", "I slid off the raft" | PF16, PF15, CH20 |
 
@@ -336,7 +337,7 @@ Nine groups. Each point has a name, a rule and a test.
 
 - **G2 · One visual language.** Choose shapes, surface detail and light that suit this world. Carry them through from the menu to the first action.<br>*Test: Show a title view, a playable close-up and a wide shot in random order. A viewer can link them by a recurring shape or material without a logo.*
 
-- **G3 · Keep the work in view.** Keep names, prices and help close to the object they describe. Keep captions, warnings and accessibility controls available.<br>*Test: Play at the smallest supported width with long labels and captions. The goal and the player’s next move remain visible.*
+- **G3 · Keep the work in view.** Hold H (the default help key) to see what you can do here. Show each action and its current key beside the object you can use. Update the hints as you move. Clear them on release, focus loss or opening a menu or chat. Keep movement, warnings, captions and accessibility controls available. In co-op, include names, directions and distances to friends behind you. Offer the same help on the supported pad or touch controls.<br>*Test: At the smallest supported width, hold help while walking from a tool to a door with captions on. In co-op, find a friend who rejoins behind you. Release help and use the door without opening a menu. No label obscures the action or sticks after switching windows.*
 
 - **G4 · White edge on what you aim at.** Only on what can be used right now.<br>*Test: the edge shows against every background.*
 
@@ -500,7 +501,7 @@ A co-op moment works when one person changes what another person decides to do. 
 
 - **CO17 · Drop in during a job.** A late arrival can see what the group has done, make a useful choice and leave without stopping everyone else.<br>*Test: Invite a newcomer halfway through a task. Let the host keep going without coaching. Time the wait for control and the guest's first choice that changes the host's next move separately. Ask what was already done. Record any help or a job finished without the guest. After they leave, the host can continue. With bots alone, understanding stays unknown.*
 
-- **CO18 · It scales with the crew.** The quota, the load or the place grows with two, three and four players, so four is not four times easier.<br>*Test: job time for one, two and four players stays inside the 5 to 15 minute window.*
+- **CO18 · It scales with the crew.** When extra hands skip the interesting part, adjust upcoming work automatically for the active crew. Try a second task or another route before adding more hits. Keep a payoff for good teamwork. Count each player once. Preserve finished work, purchases and rewards when the crew changes.<br>*Test: Run the same job with one, two, three and four players where supported. Compare time to first upgrade, idle time and completion against the target for that job. For a short job aim for 5 to 15 minutes. Join late, leave and reconnect during a task. Check that the remaining crew can finish and every screen agrees.*
 
 - **CO19 · Voice that sits in the world.** Voice gets quieter with distance. Music and effects duck under it.<br>*Test: you can tell where a friend is by ear.*
 
@@ -1230,7 +1231,7 @@ New findings are written in with their source. A number without a source is mark
 
 - **PF13 · Tune a stop against a real task.** Use the movement curve to set a target for each surface. Try a short stop on dry ground and a longer slide on ice. Check GP8a and GP8b alongside the numbers.<br>*Test: Enter a doorway at speed, stop at a mark and reverse. Repeat on the second surface and compare stopping distance with the visible boundary.*
 
-- **PF14 · Next-gen by default on supported devices.** Start a fresh compatible device on Next-gen. Store a deliberate manual choice per device. If the measured rate stays low, offer a preview and a way back. Give an unsupported device a clear explanation and a suitable profile.<br>*Test: Compare the same busy route across levels. Log the active settings, actual pixels and frame times. Target at least 60 distinct frames per second on the minimum supported machine at its recommended level. Reopen and check the saved choice.*
+- **PF14 · Match graphics to the device.** On first launch, recommend a graphics level the device can sustain (U63). Store a deliberate manual choice per device. If the measured rate stays low, offer a preview and a way back. Give an unsupported device a clear explanation and a suitable profile.<br>*Test: Compare the same busy route across levels. Log the active settings, actual pixels and frame times. Target at least 60 distinct frames per second on the minimum supported machine at its recommended level. Reopen and check the saved choice.*
 
 - **PF15 · Ride what moves.** A body on a raft, a lift or a swinging deck is drawn from the same moment as the thing it stands on. A different display rate or physics step must not open a gap between them.<br>*Test: Stand on a moving platform at 60 and 144 Hz. Step through the frames. The feet stay in the same place on the deck and nothing shakes.*
 
@@ -1366,9 +1367,9 @@ When something has to be a menu, it follows this layout.
 
 - **U38 · Locked things are shadows with question marks.** Tools and upgrades you can't get yet show as dark silhouettes with ???, so you see that there is more and roughly what shape, but not what. Each one turns into a real picture the moment it unlocks.<br>*Test: at the start, the shop shows at least three silhouettes; players guess what they are.*
 
-- **U39 · Hints leave once you have got them.** A control hint or a tutorial line fades out within a second after you have done the thing, or after you have clearly looked at it for about two seconds. It does not come back, unless the game sees you are stuck (K17).<br>*Test: do each hinted action once; every hint is gone within a second and does not return in the next ten minutes of normal play.*
+- **U39 · Hints leave once you have got them.** An automatic control hint or tutorial line fades out within a second after you have done the thing, or after you have clearly looked at it for about two seconds. It returns only if the game sees you are stuck (K17) or you ask for help (G3).<br>*Test: Do each hinted action once. The automatic hints disappear within a second and stay hidden during ten minutes of normal play. Hold H to see the actions still available, then release it.*
 
-- **U47 · One press does one thing.** A press that confirms a menu or ends a scene is used up. It does not also start the next scene, jump or buy something.<br>*Test: Hold confirm through every scene change and menu close. Each press causes exactly one action.*
+- **U47 · One press does one thing.** Use each press once. Esc in a shop closes the shop and returns control to the player. A fresh press opens pause. Apply the same rule to Back on a controller and to nested panels. Treat a matching pointer release as part of the same action.<br>*Test: Hold Esc in the shop, release it and move. The shop closes, movement works and pause stays shut. Press again to pause. Repeat with Back and hold confirm through a scene change. Check for an extra jump or purchase.*
 
 - **U48 · Help shows the key you actually use.** A hint or demonstration uses the player's current bindings and device. If the player has already solved the step when the hint becomes due, it never appears.<br>*Test: Rebind the main action, switch to a controller and play the first minute. Every prompt shows the new key. Solve a step early and check that its hint stays away.*
 
@@ -1389,6 +1390,10 @@ When something has to be a menu, it follows this layout.
 - **U30 · Field of view is a setting in every game.** A field of view slider sits in the picture settings of every game with a 3D camera, from about 60° to 110°, with the game's own value as the default (AR24 for first person). It changes at once while you drag it, is saved, and follows the player to the next session. The hands and the tool in first person keep their own fixed view, so they never stretch.<br>*Test: drag the slider from end to end during play; the view changes live, nothing breaks or clips at either end, and the value is still there after a restart.*
 
 - **U43 · Make settings usable during play.** Give sound, controls, display, captions and motion clear names. Offer remapping for actions, a way to recover defaults and a preview for disruptive display changes.<br>*Test: Change a control and a sound level. Reopen the game and verify the values, the prompts and an accessible way back to defaults.*
+
+- **U62 · One list for settings.** Keep the game visible behind a dark panel. Keep the five labelled Graphics steps together on one row where supported (U63). Use a separate UI size row for 75%, 100%, 125% and 150%. Show the selected step in a solid light shape. Put a plain sentence below Graphics that describes what actually changes. Keep Keys easy to find and a large Back button in reach. Let the list scroll when space is tight. Only show options the game supports.<br>*Test: On the smallest supported screen, select 150%, open Keys, rebind an action, return and hold H. Check that labels, prices and hints fit, focus follows the visible control and the game still accepts the new key. Restart and check the saved values.*
+
+- **U63 · Graphics steps earn their names.** In a 3D game use Potato, Low, Medium, High and Ultra when you can deliver five distinct costs. Start from measured device capability and keep manual choices on this device. Reduce distant detail and costly effects first. For example, Potato can turn off shadows, Low can bring back short shadows, Medium can add reflections, High can soften shadows and Ultra can extend their range. Keep hazards, aim, interaction distances and other players equally readable.<br>*Test: Replay the same busy scene at every setting. Record frame times, memory and a screenshot for each step. Verify each description against the picture, check the slowest supported device and confirm that switching during play preserves the room, controls and progress.*
 
 - **U44 · A few languages from the start.** Every word the player reads comes from one table, never from the code. English is written first (N13). The game ships with at least five languages, picks the browser's on the first start, and has the choice in Settings. The font has every letter those languages need, and the panels hold the longest one.<br>*Test: play the first ten minutes in each language; nothing is cut off, nothing is left in English, and no letter shows as an empty box.*
 

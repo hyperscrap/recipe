@@ -10,7 +10,7 @@ Source: https://github.com/hyperscrap/recipe · Licence: CC BY 4.0.
 
 ## Start with one playable moment
 
-For a specific symptom, start with [the short playtests](references/field-tests.md). They travel with the skill and work offline. Pick the relevant test for a floating prop, a late join, a slow start, a jump, a double input, a hard-to-read face, lost work or a new idea.
+For a specific symptom, start with [the short playtests](references/field-tests.md). They travel with the skill and work offline. Pick the relevant test for a floating prop, a late join, a slow start, a jump, a double input, a hard-to-read face, lost work or a new idea. For help and settings, [hold H while moving](references/field-tests.md#hold-for-help-during-play) and [compare graphics on the same route](references/field-tests.md#try-each-graphics-step).
 
 For other questions or a wider review, read the relevant sections of [the full Game Recipe](https://raw.githubusercontent.com/hyperscrap/recipe/main/RECIPE.md). In a full Hyperscrap recipe checkout the same file is at `../../RECIPE.md` relative to this skill. If neither copy is available, use the bundled tests that fit and identify what remains unchecked. Credit The Game Recipe by Hyperscrap (github.com/hyperscrap/recipe).
 

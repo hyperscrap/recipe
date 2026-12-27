@@ -45,10 +45,14 @@ Pick up one object, turn and drop it. Repeat while another action interrupts the
 | --- | --- |
 | My friend joined and stood still | [Time the first useful choice](skills/game-recipe/references/field-tests.md#a-friend-joined-and-stood-still) |
 | The jump feels late | [Replay the same presses at two rates](skills/game-recipe/references/field-tests.md#the-jump-feels-late) |
+| I forgot the controls | [Hold for help during play](skills/game-recipe/references/field-tests.md#hold-for-help-during-play) |
+| The settings do not fit | [Try each graphics step](skills/game-recipe/references/field-tests.md#try-each-graphics-step) |
+| Esc opens another menu | [Close one layer](skills/game-recipe/references/field-tests.md#close-one-layer) |
+| Four players skip the fun part | [When friends arrive](skills/game-recipe/references/field-tests.md#when-friends-arrive) |
 | One click buys twice | [Hold confirm as the menu closes](skills/game-recipe/references/field-tests.md#one-click-buys-twice) |
 | We have an idea and no game yet | [Give one choice two outcomes](skills/game-recipe/references/field-tests.md#i-have-an-idea-but-no-game-yet) |
 
-[All eight short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
+[All twelve short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
 
 ### The one-liner
 
@@ -82,7 +86,7 @@ Read “Games in the browser” in https://raw.githubusercontent.com/hyperscrap/
 $skill-installer install https://github.com/hyperscrap/recipe/tree/main/skills/game-recipe
 ```
 
-Restart Codex and open your game project. For a project-local install, copy [the whole game-recipe folder](skills/game-recipe) into `.agents/skills/` in the game project. Keep the `references` folder with it. The eight short tests work offline.
+Restart Codex and open your game project. For a project-local install, copy [the whole game-recipe folder](skills/game-recipe) into `.agents/skills/` in the game project. Keep the `references` folder with it. The short playtests work offline.
 
 ```text
 $game-recipe My friend joins halfway through and just stands there. Check the first useful choice. Separate what two clients show from what needs a new player.
@@ -109,7 +113,7 @@ If it helps you, a ⭐ helps us. It is how other developers find it.
 
 ## What it is
 
-Version 1.12.2 includes 651 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
+Version 1.12.3 includes 653 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
 
 > **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.
 >
