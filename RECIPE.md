@@ -1,4 +1,4 @@
-_The recipe · version 1.14.1 · 27 Dec 2026_
+_The recipe · version 1.14.2 · 27 Dec 2026_
 
 # The Game Recipe
 
@@ -147,6 +147,14 @@ These are design options for this farm. Record what people actually did before c
 
 - **HB39 · Tell a helper monkey from a thief.** Four hypnotised pickers have spiral eyes, numbered baskets and a regular route between the bushes and the tray. Keep the playful look visible as they reach, run and tip the basket.<br>*Test: Follow a picker for a full circuit with a thief nearby. Ask which one helps before showing any names. A shot meant for the thief leaves the picker working. Only the host credits the load, once.*
 
+- **HB40 · Shoot early or run for the catch.** A thief knocked over on the way in can get back up and try a different angle. Move the bag during the stumble, interrupt the second charge or jump at the thief carrying it away.<br>*Test: Fire once before the grab and put the weapon away. Leave the bag there, then repeat and take it first. Jump at a fleeing carrier. Check one drop and one credit even if a friend shoots at the same instant.*
+
+- **HB41 · Make the patrol remember the shooter.** A shot buys room to run. The patrol follows the shooter and searches the last place anyone saw them. Show the pursuit fading as they leave the light and break sight. A quiet inspection earns the coffee money.<br>*Test: Shoot just before the search ends and release the button. Compare standing still under continuous fire with sprinting behind cover. Repeat as the guest. Check the innocent farmer, the quiet reward and a firm end to the visit.*
+
+- **HB42 · Give each attack a different answer.** A carrier drops the bag and cuts sideways. A guard covers the getaway. The big one exposes his back when he reaches. A snake that misses leaves its mouth open. Show the difference between a glancing shot and a hit.<br>*Test: Aim at the same spot through each attack. Then flank the guard, dodge the bite and shoot into the open mouth. Rescue a swallowed friend during the damage cooldown. Count rescues and check when the last attacker leaves.*
+
+- **HB43 · Keep the face at playing distance.** Give each farmer a clear colour and one readable expression. Remove decoration that flickers at a distance. Keep the hand on the handle and the hat moving with the turn.<br>*Test: Hide names and compare two players at arm’s length and across the belt. Watch each face turn, jump, land and pick up a bag. Cross the distance where the model changes and check for a sudden change of outfit.*
+
 ### Six questions to ask after one trip
 
 Run the comparison at the same pay. Keep the easier version if the extra step adds work without giving anyone a decision.
@@ -254,6 +262,7 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "Every arrival feels the same" | S33, S34, S35, CO14, MP8, DX1 |
 | "It took forever to start" | U23, SY14, K19 |
 | "It feels like chores" | HB2, GP3, GP12, EC8 |
+| "I shoot once and every danger goes away" | HB40, HB41, HB42 |
 | "My friend kept shooting and I could not move" | HB32, HB33, HB13 |
 | "The monkey keeps getting up" | HB34, HB29 |
 | "I want to ride the plane" | HB35, HB36, W4 |

@@ -196,3 +196,11 @@ test('a desktop launch respects window size through a save and a room', () => {
   assert.match(proof, /macOS and Windows.*new profile.*fullscreen session.*first frame.*save.*smaller window.*friend moves/)
   assert.match(recipe, /"The game took over my screen" \| U49, WB5/)
 })
+
+test('one shot has different consequences for each hazard', () => {
+  const point = new Map(rows.map(([line, id]) => [id, line]))
+  assert.match(point.get('HB40'), /once before the grab.*repeat and take it first.*one drop/)
+  assert.match(point.get('HB41'), /just before the search ends.*standing still.*behind cover.*guest.*quiet reward/)
+  assert.match(point.get('HB42'), /same spot.*dodge the bite.*open mouth.*swallowed friend/)
+  assert.match(point.get('HB43'), /Hide names.*across the belt.*jump.*model changes/)
+})
