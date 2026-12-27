@@ -124,7 +124,7 @@ S25 · S26 · S27 · CO23 · MP14 · CO8
 
 **Try it.** Mark the aircraft position, heading and weather. Fly through a cloud by hand. Repeat on autopilot, walk back and call the crew over the speaker with a test tone. Time the return after a warning.
 
-**Look for** the cloud passing both views. Dodge the flock on one pass. On another, let it reach an engine. Open each door on the ground and in flight. Compare a cup with a strapped bag. Release the mic before changing stations.
+**Look for** the cloud passing both views. Dodge the flock on one pass. On another, let it reach an engine. Open each door on the ground and in flight. Compare a cup with a strapped bag. Try a rescue from each side. Watch for a rope pulling a friend through the wall. Release the mic before changing stations.
 
 **Keep the fix if** the crew can see the trouble coming, name which side was hit and make a difference by taking over. A player without voice can still call for help. Nobody in a different room hears the call.
 
@@ -134,7 +134,7 @@ S28 · S29 · S30 · AS13 · MP2 · CO17
 
 **Try it.** Reach for the last can at the same time. Brake the cart, open the fridge and pass a meal from the oven to a friend. Fill an empty cup at the coffee machine. Have another player join as the tray leaves.
 
-**Look for** one missing can, one owner and a tray resting on hands. Tip the trolley. Follow a dropped drink. Interrupt an order to clear the toilet, pass the plunger to a friend and place it back in its holder.
+**Look for** one missing can, one owner and a tray resting on hands. Approach the oven at an angle. Watch the highlight, read the prompt and press its key. If the crew picks up the extinguisher, record the view that caused it. Tip the trolley and follow a dropped drink. Interrupt an order to clear the toilet, pass the plunger to a friend and place it back in its holder.
 
 **Keep the fix if** all players agree on the empty space, the served order and the returned tool. The passenger responds to the right dish and the crew earns one tip.
 
@@ -154,7 +154,7 @@ S33 · S34 · S35 · CO14 · MP8 · DX1
 
 **Try it.** Run an early and a late approach in the builds people receive. Try a landing through rain at night. Watch the person steering, the one with the spare and the one who brings the stairs. Repeat solo.
 
-**Look for** the runway behind the warnings, one recoverable mistake, a marked stop and wheels on the ground when the helper lets go. Force a crash on a separate attempt. Retry with the same crew.
+**Look for** the runway behind the warnings, one recoverable mistake, a marked stop and wheels on the ground when the helper lets go. Trade places at the handles. Check the old driver can walk away while the new one steers. Force a crash on a separate attempt. Retry with the same crew.
 
 **Keep the fix if** both routes ask for a different decision. Each player can point to a result they caused. Check the crew is paid once and reopen each personal save. Record which devices and people actually played.
 
