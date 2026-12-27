@@ -1092,7 +1092,7 @@ For a game about a shared job, choose one useful action from S08 to S13. Give it
 
 - **S01 · Hands.** Hands show in every state: empty, holding, carrying, using, running. No action happens without a hand moving.<br>*Test: five stills, one per state.*
 
-- **S02 · Aim and mark.** The edge shows exactly what the next press affects. One word and one key, next to the thing, not in a corner. The word shows only the first few times; after that the edge is enough.<br>*Test: aim at ten different things; edge and word are right for all of them.*
+- **S02 · Aim and mark.** Show one word and one key by the object for the first few tries. Then the outline can stand on its own. A press takes the highlighted item while it is still free and within reach. If a friend gets there first, leave the next item alone.<br>*Test: Aim at ten objects. Sweep across two touching bags and press as the outline changes. Compare the last frame before the press with what lands in your hand. Repeat while a friend grabs the same bag.*
 
 - **S03 · Take, carry, drop, throw.** Everything loose can be taken. What you carry shows in your hands and bumps into the world.<br>*Test: 20 different things in one level carried and thrown.*
 

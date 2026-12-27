@@ -152,9 +152,9 @@ S28 · S29 · S30 · AS13 · MP2 · CO17
 
 S31 · S32 · S16 · MP5 · QA2
 
-**Try it.** Start on the ramp in daylight, then try again on a wet night. Find the entrance through the windows, walk past a friend at the counter and find the part that fixes a fault. Aim at the part and then at its label from both ends of the aisle. Leave just enough shared cash for one. Press buy together, carry the part aboard and save. Reopen with a different player holding the extinguisher.
+**Try it.** Start on the ramp in daylight, then try again on a wet night. Find the entrance through the windows, walk past a friend at the counter and find the part that fixes a fault. Aim at the part and then at its label from both ends of the aisle. Slide from one price tag to the next as you press buy (S02). Compare the last highlighted part with the one you paid for. Leave just enough shared cash for one. Press buy together, carry the part aboard and save. Reopen with a different player holding the extinguisher.
 
-**Look for** a clear view at player height. Can you see the clerk, tell repairs from drinks and read the price without the prompt covering the part? Compare the label, prompt and single debit on both screens. Check what remains on the shelf, whose hands hold the part and whether another copy is for sale. If a bell invites a press, try it and check who hears it. Back aboard, aim the foam. Miss, hit, wait for the smoke to thin and remove the burnt module. Try the wrong part first.
+**Look for** a clear view at player height. Can you see the clerk, tell repairs from drinks and read the price without the prompt covering the part? Compare the label, prompt and single debit on both screens. Check what remains on the shelf, whose hands hold the part and whether another copy is for sale. A second buyer must never pay for the item next to it. If a bell invites a press, try it and check who hears it. Back aboard, aim the foam. Miss, hit, wait for the smoke to thin and remove the burnt module. Try the wrong part first.
 
 **Keep the fix if** the failed control stays dead until repaired. A friend can see when to fit the spare. Rejoining duplicates neither the cash nor the replacement. Check what the crew can do when the shelf is empty.
 
