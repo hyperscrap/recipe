@@ -146,3 +146,13 @@ test('a crew can follow one symptom from the guide to a matching playable test',
   assert.match(points.get('CO22'), /bluff.*false alarm/)
   assert.match(points.get('CO23'), /decline voice.*muted listener/)
 })
+
+test('the farm trip covers both players, the animal, the runway and the actual builds', () => {
+  const point = new Map(rows.map(([line, id]) => [id, line]))
+  assert.match(point.get('HB32'), /Swap shooter.*cover.*purchase.*escape.*one debit/)
+  assert.match(point.get('HB33'), /eyes.*recoil.*Hide names.*both grips/)
+  assert.match(point.get('HB34'), /three shots.*same monkey.*two monkeys.*once.*jump.*police/)
+  assert.match(point.get('HB35'), /join in flight.*jump off.*partial.*full.*earns nothing/)
+  assert.match(point.get('HB36'), /turn back.*invisible wall.*loses the load/)
+  assert.match(point.get('HB37'), /browser, macOS and Windows.*one revision.*reload.*unplayed/)
+})

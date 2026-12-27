@@ -1,4 +1,4 @@
-_The recipe · version 1.13.0 · 27 Dec 2026_
+_The recipe · version 1.13.1 · 27 Dec 2026_
 
 # The Game Recipe
 
@@ -127,6 +127,20 @@ These are design options for this farm. Record what people actually did before c
 
 - **HB31 · Write it down for the next one.** The handoff says what was built, what was measured, and what nobody has tried.<br>*Test: a new session can go on without asking.*
 
+### From the hatch to the runway
+
+- **HB32 · Let friends shoot back.** A slingshot can bounce a crewmate while they steer. Give them time to recover before another hit can move them. Protect a player buying something or using a menu.<br>*Test: Swap shooter and target. Fire through open air, into cover and during a purchase. Check both views for one reaction per hit, a clean escape from rapid fire, one debit and the same cargo.*
+
+- **HB33 · Recognise a friend by the way they move.** Keep the hat, eyes, hands and tool readable through a turn. Let the body brace, recoil and settle with the shot.<br>*Test: Hide names and mute sound. From the other side of the belt, ask who aimed, who fired and who got hit. Watch both grips through the jump and landing.*
+
+- **HB34 · Separate a rescue from a kill.** One jump or shot can save the sack. In Hot Beans, three shots at the same monkey kill it. Show progress on that animal and let the final fall end the chase.<br>*Test: Split shots between two monkeys, then finish one during its fall. It stays down, the other keeps its own count and the sack returns once. Repeat with a jump and check that the police still follow their own rule.*
+
+- **HB35 · Ride the delivery plane.** Let someone board at the wing while a friend loads the hatch. Show departure and the jump control. Keep the farm in view through the turn.<br>*Test: Ride solo, ride together, join in flight and jump off. Land with a partial load, then a full one. Check seats, sacks, pay and trip count on both screens. An empty lap earns nothing.*
+
+- **HB36 · Walk the entire runway.** Follow the visible surface to its end. Beyond it, rustling leaves or moving water give time to turn back. Give a stranded player a way home with their cargo.<br>*Test: Sprint beyond the old boundary, reverse at the warning, then keep going on a second attempt. Also jump from the plane. Reject an invisible wall, a fall through the ground or a rescue that loses the load.*
+
+- **HB37 · Play the same trip on each platform.** Build the browser, macOS and Windows editions from one revision. Keep each save isolated and record which package actually ran.<br>*Test: On each target, start cold, deliver, ride, jump, quit and reload. Compare input, the saved delivery and the slowest frame on landing. Mark a built package unplayed until it runs there.*
+
 ### Six questions to ask after one trip
 
 Run the comparison at the same pay. Keep the easier version if the extra step adds work without giving anyone a decision.
@@ -232,6 +246,10 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "Every arrival feels the same" | S33, S34, S35, CO14, MP8, DX1 |
 | "It took forever to start" | U23, SY14, K19 |
 | "It feels like chores" | HB2, GP3, GP12, EC8 |
+| "My friend kept shooting and I could not move" | HB32, HB33, HB13 |
+| "The monkey keeps getting up" | HB34, HB29 |
+| "I want to ride the plane" | HB35, HB36, W4 |
+| "We only tried the browser build" | HB37, QA1 |
 | "I lost my progress" | K20, QA2, QA3, DX3 |
 | "We cannot play together" | CO16, WB8, QA5, DX1 |
 | "The browser version feels like a different game" | WB18, QA1, Q17 |
