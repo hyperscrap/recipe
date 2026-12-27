@@ -101,3 +101,17 @@ test('the shop, fullscreen and browser checks all route Escape to the top panel 
   for (const id of ['U47', 'WB20']) assert.match(points.get(id).advice, /fresh press.*pause/i)
   for (const check of [/hold Esc/i, /balance/, /pause/, /pointer/, /host/, /controller/]) assert.match(exercise, check)
 })
+
+test('closing from pause protects each player and hold to talk stays local to the room', () => {
+  const point = id => checks.find(s => s.startsWith('- **' + id + ' · '))
+  for (const item of [/Continue first/, /Close game last/, /without scrolling/, /guest/, /host/, /failed save/, /fullscreen/]) {
+    assert.match(point('U41'), item)
+  }
+  assert.match(point('WB13'), /Hyperscrap\.quit\(\).*final save request/)
+  for (const item of [/microphone off/, /hold to talk by default/, /rebinding/, /room server/, /distance/, /mute/, /block/, /release/, /loss of focus/, /different room/]) {
+    assert.match(point('MP14'), item)
+  }
+  for (const anchor of ['close-the-game-from-pause', 'hold-to-talk-nearby']) {
+    assert.ok(skill.includes('field-tests.md#' + anchor))
+  }
+})
