@@ -47,13 +47,15 @@ Pick up one object, turn and drop it. Repeat while another action interrupts the
 | The jump feels late | [Replay the same presses at two rates](skills/game-recipe/references/field-tests.md#the-jump-feels-late) |
 | I forgot the controls | [Hold for help during play](skills/game-recipe/references/field-tests.md#hold-for-help-during-play) |
 | The settings do not fit | [Try each graphics step](skills/game-recipe/references/field-tests.md#try-each-graphics-step) |
+| I cannot find Close game | [Close the game from pause](skills/game-recipe/references/field-tests.md#close-the-game-from-pause) |
+| Friends across the map can hear me | [Hold to talk nearby](skills/game-recipe/references/field-tests.md#hold-to-talk-nearby) |
 | Esc opens another menu | [Close one layer](skills/game-recipe/references/field-tests.md#close-one-layer) |
 | The radio steals my controls | [Walk up to the radio](skills/game-recipe/references/field-tests.md#walk-up-to-the-radio) |
 | Four players skip the fun part | [When friends arrive](skills/game-recipe/references/field-tests.md#when-friends-arrive) |
 | One click buys twice | [Hold confirm as the menu closes](skills/game-recipe/references/field-tests.md#one-click-buys-twice) |
 | We have an idea and no game yet | [Give one choice two outcomes](skills/game-recipe/references/field-tests.md#i-have-an-idea-but-no-game-yet) |
 
-[All thirteen short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
+[All fifteen short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
 
 ### The one-liner
 
@@ -114,7 +116,7 @@ If it helps you, a ⭐ helps us. It is how other developers find it.
 
 ## What it is
 
-Version 1.12.3 includes 653 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
+Version 1.12.4 includes 654 individually named checks. Choose the ones that can change a decision in your game. The coffee farm is one case study. A short race, a quiet exploration game and a long co-op project need different evidence.
 
 > **GP3 · One move first.** Let someone play with the main action before asking them to earn anything. A second attempt should leave room to try something different.
 >

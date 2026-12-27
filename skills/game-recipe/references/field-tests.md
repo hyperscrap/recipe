@@ -1,4 +1,4 @@
-# Thirteen playtests you can run today
+# Fifteen playtests you can run today
 
 Choose a question someone playing your game can answer. Keep screenshots, timings and player observations separate. For a before and after comparison, use the same build settings and change one thing. A second attempt by the same person measures practice too.
 
@@ -107,6 +107,26 @@ U47 · WB20 · WB16 · WB15 · WB5
 **Look for** a direct return to play with the same balance and inventory. Watch each frame for a flash of pause. Only the fresh press from play should pause. Try closing a confirmation first. You should land back in the shop. Repeat with Back on a controller, in fullscreen and inside the portal where supported.
 
 **Keep the fix if** each press goes back one step even when the pointer unlocks before or after the key or the host reports the same press late. If a click is needed to regain control, check that it only restores the mouse.
+
+## Close the game from pause
+
+U41 · U47 · WB13 · MP13
+
+**Try it.** Give two test profiles different progress. Start a room, join and pause. Try a short window with the largest UI size, then fullscreen. Press Esc to resume. Open pause again. Use each supported input to reach Close game.
+
+**Look for** Continue selected first and Close game visible last without scrolling. Cancel the host's warning if closing would end the room. Both players can continue. Let the guest close first. Interrupt the host's last save, then retry.
+
+**Keep the fix if** closing returns to the game page on the web or closes just the game on desktop. The guest leaves without interrupting the host. Each profile reopens with its own progress. No one has to go through the main menu.
+
+## Hold to talk nearby
+
+MP14 · MP7 · MP8 · U48
+
+**Try it.** Use a generated tone and three test profiles with voice enabled. Start with the microphone off. Put a listener nearby and another in a separate room. Hold the talk key, move the listener away, then release and walk back.
+
+**Look for** the speaking icon, falling volume and silence outside the hearing range. Rebind the key. Try the old key, a chat field, mute, block, a cancelled touch, a disconnected controller, pause and switching tabs. Release the key before accepting a delayed permission prompt.
+
+**Keep the fix if** only an eligible nearby listener hears the held key. No sound resumes without a fresh press. No audio goes to the other room. Decline voice on a fresh visit and solve the same step with a ping.
 
 ## When friends arrive
 
