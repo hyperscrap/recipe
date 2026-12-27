@@ -122,9 +122,9 @@ CO22 · CO4 · S22 · S23 · S24 · MP5
 
 S25 · S26 · S27 · CO23 · MP14 · CO8
 
-**Try it.** Mark the aircraft position, heading and weather. Fly through a cloud by hand. Repeat on autopilot, walk back and call the crew over the speaker with a test tone. Time the return after a warning.
+**Try it.** Mark the aircraft position, heading and weather. Fly through a cloud by hand. Repeat on autopilot, walk back and call the crew over the speaker with a test tone. Time the return after a warning. Compare that time with the seconds left to clear a ridge on the actual course. Turn away and check the warning clears.
 
-**Look for** the cloud passing both views. Dodge the flock on one pass. On another, let it reach an engine. Open each door on the ground and in flight. Compare a cup with a strapped bag. Try a rescue from each side. Watch for a rope pulling a friend through the wall. Release the mic before changing stations.
+**Look for** the cloud passing both views. Dodge the flock on one pass. On another, let it reach an engine. Open each door on the ground and in flight. Compare a cup with a strapped bag. Try a rescue from each side. Check the rope leads through the open door and the friend can get a foothold inside before the next gust. Release the mic before changing stations.
 
 **Keep the fix if** the crew can see the trouble coming, name which side was hit and make a difference by taking over. A player without voice can still call for help. Nobody in a different room hears the call.
 
@@ -132,7 +132,7 @@ S25 · S26 · S27 · CO23 · MP14 · CO8
 
 S28 · S29 · S30 · AS13 · MP2 · CO17
 
-**Try it.** Reach for the last can at the same time. Brake the cart, open the fridge and pass a meal from the oven to a friend. Fill an empty cup at the coffee machine. Have another player join as the tray leaves.
+**Try it.** Reach for the last can at the same time. Brake the cart, open the fridge and pass a meal from the oven to a friend. Use up the ready drinks. Follow the next order to an empty cup and make a coffee. Repeat with water. Have another player join as the tray leaves.
 
 **Look for** one missing can, one owner and a tray resting on hands. Approach the oven at an angle. Watch the highlight, read the prompt and press its key. If the crew picks up the extinguisher, record the view that caused it. Tip the trolley and follow a dropped drink. Interrupt an order to clear the toilet, pass the plunger to a friend and place it back in its holder.
 
@@ -142,9 +142,9 @@ S28 · S29 · S30 · AS13 · MP2 · CO17
 
 S31 · S32 · S16 · MP5 · QA2
 
-**Try it.** Find the part that matches a fault using the shelf label. Leave just enough shared cash for one. Press buy together, carry the part aboard and save. Reopen with a different player holding the extinguisher.
+**Try it.** Start on the ramp in daylight, then try again on a wet night. Find the entrance through the windows, walk past a friend at the counter and find the part that fixes a fault. Aim at the part and then at its label from both ends of the aisle. Leave just enough shared cash for one. Press buy together, carry the part aboard and save. Reopen with a different player holding the extinguisher.
 
-**Look for** a single receipt, the same part and a clear target for the foam. Miss, hit, wait for the smoke to thin and remove the burnt module. Try the wrong part first.
+**Look for** a clear view at player height. Can you see the clerk, tell repairs from drinks and read the price without the prompt covering the part? Compare the label, prompt and single debit on both screens. Check what remains on the shelf, whose hands hold the part and whether another copy is for sale. If a bell invites a press, try it and check who hears it. Back aboard, aim the foam. Miss, hit, wait for the smoke to thin and remove the burnt module. Try the wrong part first.
 
 **Keep the fix if** the failed control stays dead until repaired. A friend can see when to fit the spare. Rejoining duplicates neither the cash nor the replacement. Check what the crew can do when the shelf is empty.
 

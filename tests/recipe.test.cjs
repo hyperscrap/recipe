@@ -140,6 +140,9 @@ test('a crew can follow one symptom from the guide to a matching playable test',
     const id = 'S' + (22 + n)
     assert.ok(covered.has(id) && points.get(id).toLowerCase().includes(word), id)
   }
+  assert.match(points.get('S32'), /ramp.*one price.*cash and stock/)
+  const store = names.split('## Fit the spare from the shop\n')[1].split('\n## ')[0]
+  assert.match(store, /player height.*label, prompt and single debit.*whose hands/s)
   assert.match(points.get('CO22'), /bluff.*false alarm/)
   assert.match(points.get('CO23'), /decline voice.*muted listener/)
 })
