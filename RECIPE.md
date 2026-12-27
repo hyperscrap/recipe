@@ -141,6 +141,10 @@ These are design options for this farm. Record what people actually did before c
 
 - **HB37 · Play the same trip on each platform.** Build the browser, macOS and Windows editions from one revision. Keep each save isolated and record which package actually ran.<br>*Test: On each target, start cold, deliver, ride, jump, quit and reload. Compare input, the saved delivery and the slowest frame on landing. Mark a built package unplayed until it runs there.*
 
+- **HB38 · Buy a bigger plane you can measure.** The cargo upgrade changes the aircraft at the stand. Show the difference in its shape, load and time away. Keep the wing, hatch and ramp usable.<br>*Test: Buy during a flight and reload an older farm. Compare 18 sacks with 27, and time the same route at 50% higher speed. Check one charge, a steady flight, the next departure and a guest joining late.*
+
+- **HB39 · Tell a helper monkey from a thief.** Four hypnotised pickers have spiral eyes, numbered baskets and a regular route between the bushes and the tray. Keep the playful look visible as they reach, run and tip the basket.<br>*Test: Follow a picker for a full circuit with a thief nearby. Ask which one helps before showing any names. A shot meant for the thief leaves the picker working. Only the host credits the load, once.*
+
 ### Six questions to ask after one trip
 
 Run the comparison at the same pay. Keep the easier version if the extra step adds work without giving anyone a decision.

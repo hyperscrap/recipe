@@ -154,5 +154,7 @@ test('the farm trip covers both players, the animal, the runway and the actual b
   assert.match(point.get('HB34'), /three shots.*same monkey.*two monkeys.*once.*jump.*police/)
   assert.match(point.get('HB35'), /join in flight.*jump off.*partial.*full.*earns nothing/)
   assert.match(point.get('HB36'), /turn back.*invisible wall.*loses the load/)
+  assert.match(point.get('HB38'), /during a flight.*18 sacks with 27.*50% higher speed.*one charge/)
+  assert.match(point.get('HB39'), /hypnotised pickers.*spiral eyes.*thief nearby.*host credits the load, once/)
   assert.match(point.get('HB37'), /browser, macOS and Windows.*one revision.*reload.*unplayed/)
 })
