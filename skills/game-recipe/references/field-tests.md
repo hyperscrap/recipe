@@ -1,4 +1,4 @@
-# Eight playtests you can run today
+# Thirteen playtests you can run today
 
 Choose a question someone playing your game can answer. Keep screenshots, timings and player observations separate. For a before and after comparison, use the same build settings and change one thing. A second attempt by the same person measures practice too.
 
@@ -87,6 +87,56 @@ N1 · GP3 · QA10
 **Look for** the first thing someone tries again when free to stop. Ask what they expected to change on the second attempt. If they stop, keep the reason in their own words.
 
 **Keep the idea if** someone can explain the decision and deliberately change the outcome. A working prototype proves a choice is possible. Whether someone wants another turn needs a player.
+
+## Hold for help during play
+
+G3 · GP7
+
+**Try it.** Let a returning player take a new tool. Hold H while moving between two objects. Move the camera and release H. Rebind the action and try again. While holding help, open a menu, open chat or switch windows. Try each interruption separately where supported. Use the equivalent input on each supported device.
+
+**Look for** hints next to the right objects, a visible target and uninterrupted control. No label should cover the next action or remain after release or an interruption. In co-op, let a guest rejoin behind the player. Ask the player to find them using the name, distance and arrow. A solo player should see no empty roster.
+
+**Keep the fix if** the returning player can release help and use the tool without losing any input. In co-op they can also find their friend.
+
+## Close one layer
+
+U47 · WB20 · WB16 · WB15 · WB5
+
+**Try it.** Open the shop from play and focus an item you can afford. Note the price and your balance. Tap Esc, walk and turn. Open it again, hold Esc through key repeat, release and walk. Now press Esc once more.
+
+**Look for** a direct return to play with the same balance and inventory. Watch each frame for a flash of pause. Only the fresh press from play should pause. Try closing a confirmation first. You should land back in the shop. Repeat with Back on a controller, in fullscreen and inside the portal where supported.
+
+**Keep the fix if** each press goes back one step even when the pointer unlocks before or after the key or the host reports the same press late. If a click is needed to regain control, check that it only restores the mouse.
+
+## When friends arrive
+
+CO18 · MP12
+
+**Try it.** Repeat the same route and seed with each supported crew size from one to four. Record time to first upgrade and finish, what each player did, and any stretch with nothing to do. Join halfway through a delivery, drop a player and reconnect. Check a saved game too.
+
+**Look for** a decision for everyone. A coordinated group keeps a useful lead. If a full crew skips a decision, change one future task and replay.
+
+**Keep the fix if** each seat counts once. A disconnect must never erase progress, double a payout, change an accepted price or strand the last player.
+
+## Try each graphics step
+
+U43 · U62 · U63 · G3
+
+**Try it.** Face a busy scene. In Settings, try Potato, Low, Medium, High and Ultra on the Graphics row where supported. Keep the view still. On a small screen try 75%, 100%, 125% and 150% on the separate UI size row. At 150%, use Keys to change the interact key. Go Back one step at a time, then approach a usable object while holding H.
+
+**Look for** a light highlight on each selection and a line under Graphics that describes the visible change. Compare screenshots, frame times and memory use. Check that you can reach every row and that the new key appears beside the target. In co-op, check a moving friend’s name, direction and distance.
+
+**Keep the fix if** the weakest supported device stays playable, the menu fits at each UI size and the player can change one thing and get straight back to the same room. Reopen the game and verify the manual choice survives. Skip graphics steps the game cannot distinguish.
+
+## Walk up to the radio
+
+MU13 · MU1 · MU15
+
+**Try it.** Approach from the side while moving. Change tracks twice, pause and lower Music. Try remapped controls, a controller and a phone where supported. Let a friend join halfway through the song, then leave the radio, open a shop and come back.
+
+**Look for** one card near the set. At desktop size use a 372 px navy panel (#141c4d), 22 px from the lower left, with 18 px padding and 22 px corners. Put the track’s own 84 px square cover next to a cream 22 px title and a quieter 16 px genre. Draw 56 rounded bars from the recording, fill the played part in yellow (#ffd400) and put elapsed and total time below. Show previous, play or pause, next and volume as icons alongside the actual keys. Keep credits below a divider. Match them to the music you have permission to play.
+
+**Keep the fix if** a long title fits, the wave follows the audio and the controls work without precise aiming. On a phone avoid the movement stick and let fingers tap the controls. Respect reduced motion. Friends hear the same song at the same position. Pausing or changing Music affects only you. Away from the set the card is gone, its drawing stops and the keys and wheel work normally. Compare a frame beside the radio with one after leaving it.
 
 ## Record a result
 

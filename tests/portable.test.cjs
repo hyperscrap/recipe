@@ -45,7 +45,13 @@ test('every short playtest points to real checks and can be reached from the qui
     for (const id of ids.split(' · ')) assert.ok(checks.has(id), title + ': ' + id)
     refs.add(anchor(title))
   }
-  assert.equal(refs.size, 8)
+  assert.equal(refs.size, 13)
+  for (const name of ['walk-up-to-the-radio', 'hold-for-help-during-play', 'close-one-layer', 'when-friends-arrive', 'try-each-graphics-step']) {
+    assert.ok(refs.has(name) && guide.includes(site + '#' + name))
+  }
   assert.ok(guide.includes('](' + relative + '/' + site + ')'))
-  for (const m of guide.matchAll(/field-tests\.md#([a-z-]+)/g)) assert.ok(refs.has(m[1]), m[1])
+  const skill = read(path.join(root, relative, 'SKILL.md'))
+  for (const doc of [guide, skill]) {
+    for (const m of doc.matchAll(/field-tests\.md#([a-z-]+)/g)) assert.ok(refs.has(m[1]), m[1])
+  }
 })
