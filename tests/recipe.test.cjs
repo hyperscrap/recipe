@@ -189,3 +189,10 @@ test('the farm trip covers both players, the animal, the runway and the actual b
   assert.match(point.get('HB39'), /hypnotised pickers.*spiral eyes.*thief nearby.*host credits the load, once/)
   assert.match(point.get('HB37'), /browser, macOS and Windows.*one revision.*reload.*unplayed/)
 })
+
+test('a desktop launch respects window size through a save and a room', () => {
+  const [, , , advice, proof] = rows.find(([, id]) => id === 'U49')
+  assert.match(advice, /resizable window.*launcher.*fullscreen.*Settings.*previous window/)
+  assert.match(proof, /macOS and Windows.*new profile.*fullscreen session.*first frame.*save.*smaller window.*friend moves/)
+  assert.match(recipe, /"The game took over my screen" \| U49, WB5/)
+})

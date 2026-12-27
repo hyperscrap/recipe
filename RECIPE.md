@@ -1,4 +1,4 @@
-_The recipe · version 1.14.0 · 27 Dec 2026_
+_The recipe · version 1.14.1 · 27 Dec 2026_
 
 # The Game Recipe
 
@@ -270,6 +270,7 @@ Find the closest sentence. Test the suspected cause on the same route before cha
 | "The alarm keeps going off" | FX13, FX15, SN12 |
 | "I had no time to hit back" | GP32, W27, FX2 |
 | "I can still change the song across the room" | MU13, MU1, MU15 |
+| "The game took over my screen" | U49, WB5 |
 | "Where is Close game?" | U41, U47, WB13 |
 | "Everyone can hear me across the map" | MP14, MP7, MP8 |
 | "Esc closed the shop and opened pause" | U47, WB20, WB16, WB5 |
@@ -1454,6 +1455,8 @@ When something has to be a menu, it follows this layout.
 ### Other menus
 
 - **U19 · Few choices, grouped.** For example Continue, Play, Online, Settings, Close game, with the modes one step down. Never a long list of every mode.<br>*Test: Ask a returning player to resume a save and a new player to find their preferred mode. Both can get there from the first screen, with the mode list inside Play.*
+
+- **U49 · Open the desktop game in a window.** Start in a resizable window that fits the display. Respect the launcher's window size, even with an older fullscreen preference. Let the player choose fullscreen in Settings and return to the previous window without leaving the room.<br>*Test: launch on macOS and Windows with a new profile and again after a fullscreen session. Verify the first frame, the menu and the loaded save in a window. Request a smaller window from the launcher. Check its size after the save loads. Switch to fullscreen and back while a friend moves. Both players keep control and see the same progress.*
 
 - **U41 · Close game is on the first pause screen.** Put Continue first and select it. Follow with Play with a friend where available, Settings, Report a bug where supported and Close game last. Keep the last button visible without scrolling at every supported size. Keep the progress and last save visible above the buttons. Esc resumes play (U47). Main menu and Leave room are separate actions. If closing ends a room for friends, say so before the host confirms. Finish the player's own save, stop voice and leave the room. Return to the game page on the web or close the game window on desktop. A failed save offers a retry and a way to keep playing.<br>*Test: Open pause as a solo player, a host and a guest where supported. Find Close game at the largest UI size in the shortest window and in fullscreen. Try each input device. Cancel as host and check that everyone can still move. Close as a guest, check the host can continue, then close and reopen both games. Each player keeps their own progress. Interrupt a save and try again.*
 
