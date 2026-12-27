@@ -1,4 +1,4 @@
-# Twelve playtests you can run today
+# Thirteen playtests you can run today
 
 Choose a question someone playing your game can answer. Keep screenshots, timings and player observations separate. For a before and after comparison, use the same build settings and change one thing. A second attempt by the same person measures practice too.
 
@@ -100,13 +100,13 @@ G3 · GP7
 
 ## Close one layer
 
-U47 · WB15 · WB16
+U47 · WB20 · WB16 · WB15 · WB5
 
-**Try it.** Open the shop in the actual game window. Hold Esc while standing beside a purchasable item. Release it and walk away.
+**Try it.** Open the shop from play and focus an item you can afford. Note the price and your balance. Tap Esc, walk and turn. Open it again, hold Esc through key repeat, release and walk. Now press Esc once more.
 
-**Look for** a single change. Check that the purchase count stays put, the camera follows and no pause page appears. A second press can pause. Repeat from a nested confirmation, with a controller and inside the portal where supported. Test pointer release just before and just after the key.
+**Look for** a direct return to play with the same balance and inventory. Watch each frame for a flash of pause. Only the fresh press from play should pause. Try closing a confirmation first. You should land back in the shop. Repeat with Back on a controller, in fullscreen and inside the portal where supported.
 
-**Keep the fix if** each press goes back a single step. If the browser requires a click to regain control, check that this click does nothing else.
+**Keep the fix if** each press goes back one step even when the pointer unlocks before or after the key or the host reports the same press late. If a click is needed to regain control, check that it only restores the mouse.
 
 ## When friends arrive
 
@@ -127,6 +127,16 @@ U43 · U62 · U63 · G3
 **Look for** a light highlight on each selection and a line under Graphics that describes the visible change. Compare screenshots, frame times and memory use. Check that you can reach every row and that the new key appears beside the target. In co-op, check a moving friend’s name, direction and distance.
 
 **Keep the fix if** the weakest supported device stays playable, the menu fits at each UI size and the player can change one thing and get straight back to the same room. Reopen the game and verify the manual choice survives. Skip graphics steps the game cannot distinguish.
+
+## Walk up to the radio
+
+MU13 · MU1 · MU15
+
+**Try it.** Approach from the side while moving. Change tracks twice, pause and lower Music. Try remapped controls, a controller and a phone where supported. Let a friend join halfway through the song, then leave the radio, open a shop and come back.
+
+**Look for** one card near the set. At desktop size use a 372 px navy panel (#141c4d), 22 px from the lower left, with 18 px padding and 22 px corners. Put the track’s own 84 px square cover next to a cream 22 px title and a quieter 16 px genre. Draw 56 rounded bars from the recording, fill the played part in yellow (#ffd400) and put elapsed and total time below. Show previous, play or pause, next and volume as icons alongside the actual keys. Keep credits below a divider. Match them to the music you have permission to play.
+
+**Keep the fix if** a long title fits, the wave follows the audio and the controls work without precise aiming. On a phone avoid the movement stick and let fingers tap the controls. Respect reduced motion. Friends hear the same song at the same position. Pausing or changing Music affects only you. Away from the set the card is gone, its drawing stops and the keys and wheel work normally. Compare a frame beside the radio with one after leaving it.
 
 ## Record a result
 

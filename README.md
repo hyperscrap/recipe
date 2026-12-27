@@ -48,11 +48,12 @@ Pick up one object, turn and drop it. Repeat while another action interrupts the
 | I forgot the controls | [Hold for help during play](skills/game-recipe/references/field-tests.md#hold-for-help-during-play) |
 | The settings do not fit | [Try each graphics step](skills/game-recipe/references/field-tests.md#try-each-graphics-step) |
 | Esc opens another menu | [Close one layer](skills/game-recipe/references/field-tests.md#close-one-layer) |
+| The radio steals my controls | [Walk up to the radio](skills/game-recipe/references/field-tests.md#walk-up-to-the-radio) |
 | Four players skip the fun part | [When friends arrive](skills/game-recipe/references/field-tests.md#when-friends-arrive) |
 | One click buys twice | [Hold confirm as the menu closes](skills/game-recipe/references/field-tests.md#one-click-buys-twice) |
 | We have an idea and no game yet | [Give one choice two outcomes](skills/game-recipe/references/field-tests.md#i-have-an-idea-but-no-game-yet) |
 
-[All twelve short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
+[All thirteen short playtests](skills/game-recipe/references/field-tests.md) · [Install the skill](#install-the-skill) · [Find a check by symptom](RECIPE.md#when-it-feels-wrong)
 
 ### The one-liner
 

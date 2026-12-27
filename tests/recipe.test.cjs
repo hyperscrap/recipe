@@ -48,6 +48,20 @@ test('a port review is reachable from the guide, skill and player complaints', (
   }
 })
 
+test('the radio exercise travels with the recipe and describes real controls and sound', () => {
+  const radio = rows.find(([, id]) => id === 'MU13')
+  const guide = read('skills/game-recipe/references/field-tests.md')
+    .split('## Walk up to the radio\n')[1].split('\n## ')[0]
+  for (const phrase of ['cover art', 'title and genre', 'waveform', 'elapsed and total time', 'bound keys', 'Music setting', 'Walking away']) {
+    assert.ok(radio[3].includes(phrase), phrase)
+  }
+  for (const phrase of ['372 px', '84 px', '56 rounded bars', 'reduced motion', 'changing Music affects only you', 'its drawing stops']) {
+    assert.ok(guide.includes(phrase), phrase)
+  }
+  assert.match(skill, /field-tests\.md#walk-up-to-the-radio/)
+  assert.match(recipe, /\| "I can still change the song across the room" \| MU13, MU1, MU15 \|/)
+})
+
 test('release, agent prompts and published check count agree', () => {
   const version = recipe.match(/^_The recipe · version (\d+\.\d+\.\d+) · /)?.[1]
   assert.ok(version)
@@ -70,4 +84,20 @@ test('local quick-start links, anchors and the twelve questions stay in sync', (
   const twelve = doc => doc.split('## The first twelve\n')[1].split('\n## ')[0].match(/^\d+\. .+$/gm)
   assert.equal(twelve(recipe).length, 12)
   assert.deepEqual(twelve(readme), twelve(recipe))
+})
+
+test('the shop, fullscreen and browser checks all route Escape to the top panel first', () => {
+  const points = new Map(rows.map(([, id, title, advice, proof]) => [id, {title, advice, proof}]))
+  const ids = ['U47', 'WB20', 'WB16', 'WB5']
+  const route = recipe.split('\n').find(line => line.startsWith('| "Esc closed the shop'))
+  const exercise = read('skills/game-recipe/references/field-tests.md').split('## Close one layer\n')[1].split('\n## ')[0]
+  for (const id of ids) {
+    assert.ok(route?.includes(id) && exercise.includes(id), id)
+    const point = points.get(id)
+    assert.match(point.advice, /Esc/)
+    assert.match(point.proof, /shop|affordable item/i)
+    if (id !== 'U47') assert.match(point.advice, /\bU47\b/)
+  }
+  for (const id of ['U47', 'WB20']) assert.match(points.get(id).advice, /fresh press.*pause/i)
+  for (const check of [/hold Esc/i, /balance/, /pause/, /pointer/, /host/, /controller/]) assert.match(exercise, check)
 })
